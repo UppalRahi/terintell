@@ -1,0 +1,362 @@
+OK    13.5 km  Kishtwar  Sarthal forest area, bus hijacked en route Kishtwa -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     5.5 km  Doda      Chapnari (Champnagri), returning wedding party     -> Doda | Doda, Jammu and Kashmir, India
+OK    12.1 km  Doda      Thakrai and Sarwan villages                        -> Doda | Doda, Jammu and Kashmir, India
+OK     6.8 km  Kishtwar  Ladder village (Kishtwar/Doda border area)         -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    10.7 km  Doda      Kulhand and Tharwa (Thawa) hamlets, seven hamlets  -> Doda | Doda, Jammu and Kashmir, India
+OK     3.2 km  Ramban    Batote town, house standoff on NH-244              -> Batote | Batote, Ramban, Ramban district, Jammu and Kashmir, 182143, 
+OK     0.2 km  Doda      Chattergalla pass, joint RR-police checkpost on Bh -> Bhaderwah | Bhaderwah, Doda, Jammu and Kashmir, 182222, India
+OK    33.5 km  Doda      Bajaad village, Gandoh area (Sinoo dhok)           -> Gandoh | Gandoh, Doda, Jammu and Kashmir, India
+OK    17.0 km  Doda      Desa forest, Dhari Gote Urarbagi (about 55 km from -> Desa | Lidar Nala, Panjan, Doda, Jammu and Kashmir, India
+OK    16.3 km  Kishtwar  Chatroo area, Pingnal Dugadda forest (upper Naidga -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     8.3 km  Kishtwar  Keshwan forest near Kuntwara                       -> Keshwan | Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India
+OK    16.3 km  Kishtwar  Chatroo forest area, upper Naidgam                 -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    16.3 km  Kishtwar  Chatroo forested area                              -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    15.8 km  Kishtwar  Singhpora/Sonnar forest, Chatroo belt              -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    16.3 km  Kishtwar  Chatroo belt, Op Trashi-I area                     -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.9 km  Jammu     Jammu city market near a Hindu temple              -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     2.1 km  Jammu     Jammu Tawi railway station                         -> Jammu Tawi railway station | Jammu Tawi Railway Station, Trikuta Nagar, Jammu, Jammu dist
+OK     0.5 km  Jammu     Raghunath Temple, Raghunath Bazar, Jammu           -> Raghunath Temple | Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, 
+OK     5.7 km  Jammu     Kaluchak: Himachal Roadways bus and army family qu -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     2.8 km  Jammu     Qasim Nagar slum, outskirts of Jammu city          -> Qasim Nagar | Qasim Nagar Road, Prem Nagar, Jammu, Jammu district, Jammu a
+OK     0.5 km  Jammu     Raghunath Temple, Jammu                            -> Raghunath Temple | Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, 
+OK     6.2 km  Jammu     Sunjwan army camp                                  -> Sunjwan | سنجوان, Jammu, Jammu district, Jammu and Kashmir, 180015, In
+OK     3.3 km  Jammu     Army camp (Tanda garrison) near Akhnoor town       -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     0.9 km  Jammu     Jammu court complex                                -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+MISS      - km  Jammu     Kathaar village, Arnia sector near the Internation -> ['Kathaar', 'Arnia', 'International Border']
+OK     5.8 km  Jammu     166 Field Regiment army camp, Nagrota (about 3 km  -> Nagrota | Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and 
+OK     0.4 km  Jammu     Jammu general bus stand                            -> Jammu bus stand | General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, J
+OK     4.4 km  Jammu     Ban toll plaza, Jammu-Srinagar highway, Nagrota    -> Ban toll plaza | Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashm
+OK     3.8 km  Jammu     Jammu Air Force Station (technical area)           -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     8.2 km  Jammu     Battal village near Assan temple, Akhnoor sector ( -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     8.2 km  Jammu     Keri Battal, LoC, Akhnoor sector                   -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+MISS      - km  Jammu     Kathar village, Arnia sector (militants occupied v -> ['Kathar', 'Arnia', 'militants occupied vacant army bunker', 'Pindi Khattar']
+OK    14.1 km  Jammu     Ban toll plaza, Jammu-Srinagar national highway, N -> Ban toll plaza | Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashm
+OK    14.1 km  Jammu     Ban toll plaza area, Nagrota, Jammu-Srinagar highw -> Ban toll plaza | Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashm
+OK     3.8 km  Jammu     Jammu Air Force Station, technical area (ATC build -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK    10.2 km  Jammu     Sidhra, near Tawi bridge, Jammu-Srinagar highway ( -> Sidhra | Sidhra, Jammu, Jammu district, Jammu and Kashmir, 180017, In
+OK     4.9 km  Jammu     Narwal area, Transport Nagar (vehicle at repair sh -> Narwal | Narwal, Jammu, Jammu district, Jammu and Kashmir, 180010, In
+OK    22.0 km  Jammu     Jogwan / Battal village near Asan temple, Khour (A -> Khour | Khour, Akhnoor, Jammu district, Jammu and Kashmir, 181203, I
+OK     0.5 km  Jammu     Jammu bus stand, B.C. Road (grenade thrown at poli -> Jammu bus stand | General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, J
+OK     1.1 km  Jammu     Jammu main bus stand (explosion, police station vi -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     2.6 km  Jammu     Main Jammu bus station, entrance (car bomb)        -> Main Jammu bus station | Kargil House Jammu, Trikuta Nagar Main Street, Trikuta Nagar
+OK    22.4 km  Kathua    Hiranagar police station                           -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK     0.4 km  Samba     16 Cavalry army camp, Mehsar (about 2 km from Samb -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     0.6 km  Kathua    Rajbagh police station, Jammu-Pathankot highway    -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     0.4 km  Samba     81 Armoured Regiment army camp, Jammu-Pathankot hi -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    22.4 km  Kathua    Seda Sohal / Saida Sukhal village near Koota Mode, -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+MISS      - km  Kathua    Badnota village, Machedi area (Lohai Malhar belt)  -> ['Badnota', 'Machedi', 'Lohai Malhar']
+OK    21.2 km  Kathua    Kog-Mandli village, Billawar                       -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK     9.8 km  Kathua    Sufain forest / Ghati Juthana area, near Jakhole v -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK    14.0 km  Kathua    Parhetar area, Billawar                            -> Parhetar | Parhetar, Billawar, Kathua district, Jammu and Kashmir, Indi
+OK    24.5 km  Kathua    Saida Sukhal village (Kootah area), Hiranagar      -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK    24.5 km  Kathua    Saniyal (Sanyal) village, Hiranagar border belt    -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK    45.2 km  Kathua    Ramkot area (Panjtirthi belt), Kathua              -> Panjtirthi | Panjtirthi, Billawar, Kathua district, Jammu and Kashmir, In
+OK    21.7 km  Kathua    Panjtirthi area, near temple (12-day Kathua operat -> Panjtirthi | Panjtirthi, Billawar, Kathua district, Jammu and Kashmir, In
+OK    33.1 km  Kathua    Khandara Top area, Basantgarh/Machedi border (Kath -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK     1.5 km  Kathua    Dayal Chak (Jammu-Pathankot highway) and Kalibari- -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK    18.0 km  Samba     Chamliyal area, Ramgarh sector (IB), Samba         -> Ramgarh | Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, I
+OK    15.7 km  Samba     International Border, Samba sector (Dhandhar post  -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     0.4 km  Samba     Samba district (packet recovered; exact village no -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+MISS      - km  Samba     Hiranagar sector, International Border (Kathua dis -> ['Hiranagar', 'International Border', 'Kathua side']
+OK     0.4 km  Samba     Samba sector, International Border                 -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    21.1 km  Kathua    Ishu nullah, Lohai Malhar (near waterfall, higher  -> waterfall | Kindli waterfall, Chau Forest to Kadwah, Kudvah, Khaned, Bil
+OK     0.9 km  Jammu     Jammu city                                         -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     0.3 km  Rajouri   Rajouri (area not named in source)                 -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     4.4 km  Doda      Doda                                               -> Doda | Doda, Jammu and Kashmir, India
+OK     0.5 km  Kishtwar  Kishtwar                                           -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     2.4 km  Jammu     Jammu railway station                              -> Jammu railway station | Jammu Railway Station, Railhead Road, Vaishnavi Dham, Trikut
+OK     0.5 km  Poonch    Poonch                                             -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     4.0 km  Jammu     Kaluchak                                           -> Kaluchak | Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu dist
+OK     0.5 km  Poonch    Poonch (Muharram procession)                       -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     1.3 km  Udhampur  Udhampur                                           -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     0.3 km  Rajouri   Rajouri                                            -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    13.2 km  Jammu     Sunjwan military base                              -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     4.2 km  Jammu     Akhnoor army base                                  -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK    16.4 km  Poonch    Surankote                                          -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     1.3 km  Udhampur  Village in Udhampur (not named in source)          -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     0.8 km  Kathua    Kathua                                             -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     0.8 km  Kathua    Kathua police station                              -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     5.3 km  Jammu     Nagrota military camp                              -> Nagrota | Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and 
+OK    13.2 km  Jammu     Sunjuwan Military Station                          -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK    10.2 km  Rajouri   Dhangri, Rajouri                                   -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    12.2 km  Poonch    Poonch (Bhata Dhurian area)                        -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    31.0 km  Reasi     Near Teryath village, Shiv Khori–Katra road        -> Teryath | Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and 
+OK     0.8 km  Kathua    Kathua (convoy site per list)                      -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK    10.3 km  Kishtwar  Chatroo forest area                                -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     5.6 km  Kishtwar  Singhpora, Chatroo                                 -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     4.5 km  Doda      Nagri, outside his residence (Doda town)           -> Doda | Doda, Jammu and Kashmir, India
+OK    52.9 km  Doda      Batholi village, Gandoh                            -> Gandoh | Gandoh, Doda, Jammu and Kashmir, India
+OK     4.5 km  Doda      Sarwadhar, Doda                                    -> Doda | Doda, Jammu and Kashmir, India
+OK    13.7 km  Rajouri   Swarni (Swari) village, about 15 km north of Rajou -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    10.9 km  Poonch    Sailan (Seyala) village, Surankote, house of Hassa -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     1.1 km  Udhampur  Unnamed village in Udhampur district (name not giv -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     3.6 km  Kishtwar  Chatroo, Kishtwar (reported then as Doda district) -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+MISS      - km  Udhampur  Upper reaches of Udhampur district (specific fores -> ['reaches Udhampur', 'specific', 'not named source']
+OK     1.1 km  Udhampur  Galyot village (also reported as Trinagal/Trimbli) -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK    19.7 km  Kathua    Hiranagar Morh, Jammu-Pathankot highway (bus attac -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK    18.9 km  Doda      Malan village, Doda district                       -> Malan | Malan, Doda, Jammu and Kashmir, India
+MISS      - km  Ramban    Ind village, Gool area, police post attack (Udhamp -> ['Ind', 'Gool', 'police attack', 'Udhampur some reports']
+OK     4.5 km  Doda      Barth Nullah hamlet near Doda town (cordon and gun -> Doda | Doda, Jammu and Kashmir, India
+OK    22.0 km  Kathua    Satrota village, Billawar tehsil                   -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK    31.8 km  Reasi     Mahore, southern Udhampur district (now Reasi), ov -> Mahore | Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 1
+OK     0.8 km  Kathua    Magani village, Kathua district (police patrol att -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     1.1 km  Udhampur  Jamlan hamlet, Shajru (Shajroo) village, Udhampur  -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     4.5 km  Doda      Sharakhi village, Doda district                    -> Doda | Doda, Jammu and Kashmir, India
+OK     0.9 km  Rajouri   Dharhal, Rajouri district                          -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+MISS      - km  Rajouri   Upper Panghai forests, Thannamandi (later Kalas Da -> ['Panghai', 'Thannamandi', 'later Kalas Danna', 'Aug']
+OK     0.4 km  Samba     Kaili Mandi / Rakh Amb Tali village, Samba (near c -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     0.4 km  Rajouri   Rajouri area (village not named)                   -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     4.5 km  Doda      Doda district (encounter location not named)       -> Doda | Doda, Jammu and Kashmir, India
+OK    19.4 km  Reasi     Kund forest, under Mahore police station, Reasi di -> Kund | Suaj Kund, Vaishno Devi, Reasi, Reasi district, Jammu and Ka
+OK     0.6 km  Poonch    Poonch sector, LoC (village not named)             -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    15.7 km  Samba     International Border, Samba sector (infiltration b -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     2.5 km  Jammu     Alfa Machel border out post, Kanachak belt, Akhnoo -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK    15.3 km  Jammu     Pargwal sector, Akhnoor (IB)                       -> Pargwal | Pargwal, Akhnoor, Jammu district, Jammu and Kashmir, 181207,
+OK    25.9 km  Jammu     Border near R.S. Pura, Jammu (IB)                  -> Border | Border Security Force Head Quarters Jammu, NH144A, Prem Naga
+OK    10.3 km  Poonch    Muri Marha forest area, upper reaches of Sailan, S -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     3.5 km  Doda      Doda district (exact location not confirmed in sou -> Doda | Doda, Jammu and Kashmir, India
+OK     0.1 km  Kishtwar  Kungam Bran forests, under Kishtwar police station -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+MISS      - km  Ramban    Pulsar village, Bhimdassa locality, Gool area      -> ['Pulsar', 'Bhimdassa locality', 'Gool']
+OK    16.7 km  Poonch    Mankote area, Krishna Ghati sector, LoC between Ch -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     0.6 km  Poonch    Chakkan-Da-Bagh, Poonch                            -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    19.6 km  Kathua    Karole Krishana border out post, Hiranagar sector  -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK     0.4 km  Samba     International Border, Samba sector                 -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    43.0 km  Kathua    International Border, Kathua sector                -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     3.5 km  Doda      Gaddi Nullah area, Doda                            -> Doda | Doda, Jammu and Kashmir, India
+OK    42.1 km  Kathua    Bobiya, International Border, Kathua               -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     8.7 km  Jammu     GREF camp near Batla (Battal), Akhnoor sector, nea -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     0.4 km  Samba     International Border, Samba (Ghagwal area reported -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     3.8 km  Jammu     Paragwal sector, Akhnoor (IB)                      -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK    36.9 km  Rajouri   LoC, Sunderbani sector (ceasefire violation firing -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+OK    36.9 km  Rajouri   LoC, Sunderbani sector (infiltration bid foiled)   -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+OK    65.3 km  Rajouri   Kalal belt, Nowshera sector, LoC (gunfight after s -> Kalal | Kalal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India
+MISS      - km  Poonch    Nangi Tekri, Krishna Ghati sector, LoC (infiltrati -> ['Nangi Tekri', 'Krishna Ghati', 'LoC', 'infiltration bid']
+OK    65.3 km  Rajouri   Kabootar Gala area, Kalal, Nowshera sector, LoC (i -> Kalal | Kalal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India
+OK    25.2 km  Kathua    Rathua area near BOP Pansar, Hiranagar sector, IB  -> Hiranagar | Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua dist
+OK    12.8 km  Samba     Regal village, Samba sector, IB (cross-border tunn -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    10.4 km  Ramban    Nashri, roadside eatery on the Jammu-Srinagar high -> Nashri | Chenani-Nashri Tunnel, Dr. Syama Prasad Mookerjee Tunnel, Ga
+OK    12.9 km  Samba     Samba border field, IB (drone-dropped consignment  -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    44.9 km  Rajouri   Dadal forest, Sunderbani sector (encounter after s -> Dadal | dadal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India
+OK    26.0 km  Rajouri   Thanamandi forest belt, Rajouri (joint Army-police -> Thanamandi | Thanamandi, Rajouri, Jammu and Kashmir, 185212, India
+OK    26.0 km  Rajouri   Danna village, Thanamandi (cordon and search; anot -> Thanamandi | Thanamandi, Rajouri, Jammu and Kashmir, 185212, India
+OK    20.8 km  Poonch    Nar Khas forest, Mendhar sub-division (firefight;  -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     0.9 km  Poonch    Behramgala, Poonch (joint Army-police early-hours  -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.9 km  Poonch    LoC, Poonch sector                                 -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.4 km  Rajouri   Rajouri district (search operation after cordon es -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     3.8 km  Jammu     Jammu airport vicinity (about 2 km from airport, p -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     1.4 km  Jammu     Akhnoor sector, Jammu district (LoC/IB area)       -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     0.3 km  Kishtwar  Remote area, Kishtwar (exact village not reported  -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    18.4 km  Poonch    Tavi and Upper Gursai forest, Mendhar              -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     3.4 km  Samba     Rakh Barotia village, Vijaypur, Samba (near Intern -> Vijaypur | Vijaypur, Samba, Samba district, Jammu and Kashmir, 181134, 
+OK     0.5 km  Poonch    LoC, Shahpur area, Poonch sector                   -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.9 km  Poonch    LoC, Poonch sector (night of 30-31 May; one report -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     4.1 km  Rajouri   Dassal Gujran forests, Rajouri                     -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    17.9 km  Poonch    LoC, Krishna Ghati sector, Poonch                  -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    14.8 km  Doda      Desa forests, Doda                                 -> Desa | Lidar Nala, Panjan, Doda, Jammu and Kashmir, India
+OK    13.9 km  Poonch    Forest near Surankote, Poonch (Operation Trinetra  -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK    61.6 km  Rajouri   LoC, Nowshera sector, Rajouri                      -> Nowshera | Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 1851
+OK     0.2 km  Doda      Bhaderwah area, Doda                               -> Bhaderwah | Bhaderwah, Doda, Jammu and Kashmir, 182222, India
+OK    45.1 km  Reasi     Forest area, Mahore, Reasi                         -> Mahore | Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 1
+OK     2.2 km  Jammu     International Border, Jammu district (exact locati -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK    19.5 km  Poonch    Mendhar town, Poonch (hideout)                     -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK    18.7 km  Reasi     Lancha area, upper reaches, Mahore (Reasi)         -> Lancha | Lancha Nala, Gool-Gulabgarh, Reasi district, Jammu and Kashm
+OK     7.4 km  Rajouri   Kunda Tope village, about 2 km from Shahdara Shari -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     0.4 km  Samba     BOP Regal, Samba sector, International Border      -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     0.6 km  Reasi     Forest area of Reasi district (exact village not r -> Reasi | Reasi, Reasi district, Jammu and Kashmir, 182311, India
+OK    36.6 km  Doda      Village in Gandoh area, Bhaderwah sector (village  -> Gandoh | Gandoh, Doda, Jammu and Kashmir, India
+OK    22.5 km  Rajouri   Sagrawat forest, Darhal area, Rajouri              -> Darhal | Darhal, Rajouri, Jammu and Kashmir, India
+OK    20.7 km  Samba     Mallu Chack area, Ramgarh sector, Samba            -> Ramgarh | Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, I
+OK    10.8 km  Jammu     RS Pura sector, International Border (exact villag -> RS Pura | RS Pura Bus Stand, Jammu Road, R S Pura, Ranbir Singh Pora, 
+OK    40.1 km  Poonch    Balnoi sector, Mendhar subdivision, Poonch (forwar -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    14.5 km  Reasi     Lapri area, Mahore tehsil, Reasi                   -> Lapri | Lapri, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, In
+OK    28.8 km  Kathua    Billawar forest belt, Kathua (search after reports -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK    37.7 km  Reasi     Simbli Shajroo area, Mahore tehsil, Reasi          -> Mahore | Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 1
+OK     0.8 km  Doda      Bhalra forest area, Bhaderwah, Doda                -> Bhaderwah | Bhaderwah, Doda, Jammu and Kashmir, 182222, India
+OK    11.1 km  Poonch    Sarabara, near Sangla top, Poonch                  -> Sangla | Sangla Kas Nala, Surankote, Surankote tehsil, Poonch, Jammu 
+OK    19.9 km  Udhampur  Majalta forest belt, Udhampur                      -> Majalta | Majalta, Samba-Udhampur Highway, Battal, Udhampur, Udhampur 
+OK     8.8 km  Poonch    Hari village, Surankote, Poonch (natural-cave hide -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK    22.2 km  Rajouri   Darra Barachara village, Thanamandi area, Rajouri  -> Thanamandi | Thanamandi, Rajouri, Jammu and Kashmir, 185212, India
+OK     4.5 km  Samba     Dhar road area, Samba                              -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     1.9 km  Poonch    Marha area, near Behram Gala, Poonch (exact villag -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.4 km  Poonch    Khanetar Top area, Poonch                          -> Khanetar | khanetar top or charoon top, Haveli tehsil, Poonch, Jammu an
+OK    45.5 km  Kathua    Rajbagh area (Jhathana and Ujh river belt), Kathua -> Ujh river | Ujh River, Nagri Parole, Kathua, Kathua district, Jammu and 
+OK    23.6 km  Kathua    Juthalba area, Rajbagh (Jakhol area sighting)      -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK     0.6 km  Poonch    Chamber village / Azamabad, Poonch                 -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     8.3 km  Kishtwar  Keshwan forest, Kishtwar                           -> Keshwan | Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India
+OK    34.9 km  Doda      Gandoh area, Doda                                  -> Gandoh | Gandoh, Doda, Jammu and Kashmir, India
+OK    17.6 km  Kishtwar  Chhatru forest belt (Kalaban area), Kishtwar       -> Chhatru | Chhatru Nalla, Chatru, Chhatroo, Kishtwar, Jammu and Kashmir
+OK    19.8 km  Doda      Forest hideout under Thathri police station limits -> Doda | Doda, Jammu and Kashmir, India
+MISS      - km  Kishtwar  Dichhar area, Chatroo belt, Operation Trashi-I     -> ['Dichhar', 'Chatroo', 'Operation Trashi-I']
+OK     7.0 km  Doda      Katasoo and Donadi, Thathri                        -> Thathri | Thathri, Doda, Jammu and Kashmir, India
+OK    37.1 km  Rajouri   LoC, Sunderbani sector                             -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+OK    19.1 km  Poonch    Gani forest and Salani Kasblari village, Mendhar   -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK    28.5 km  Rajouri   Turkandi area, LoC, Rajouri sector                 -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    17.5 km  Samba     Forward villages, Ramgarh sector, near Internation -> Ramgarh | Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, I
+MISS      - km  Jammu     Nallah leading toward forest, Jammu district (vill -> ['leading toward', 'not named reports']
+OK     0.6 km  Poonch    Poonch district forest (specific village not repor -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    58.6 km  Kathua    Upper reaches of Billawar, Kathua (hideout locatio -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK    15.0 km  Poonch    Sawjian forest, Sawjian sector, Mandi (Poonch)     -> Mandi | Mandi, Mandi tehsil, Poonch, Jammu and Kashmir, 185102, Indi
+OK    14.0 km  Poonch    Surankote area, Poonch (hideout location as report -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     7.5 km  Poonch    Draba area, Poonch (joint RR, SOG and CRPF operati -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.9 km  Udhampur  Talot village, Udhampur (cordon by police and CRPF -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     0.4 km  Reasi     Sadini forests, Reasi (search operation)           -> Reasi | Reasi, Reasi district, Jammu and Kashmir, 182311, India
+OK    31.7 km  Kathua    Billawar forests, near Udhampur-Kathua border      -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK     0.1 km  Kishtwar  Kishtwar encounter site (village not named in repo -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK    19.1 km  Poonch    Kasblari, Mendhar (hideout bust; six suspected IED -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     3.8 km  Kishtwar  Kiyar village, Dachhan (Dharna Marwah belt), fores -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.4 km  Samba     Farmland near BOP Lalfamkima, Samba (about 800 m f -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     4.4 km  Samba     Check Faqeera border outpost area, Samba           -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     2.4 km  Samba     Gaghwal sector, Samba (Sadde Check area for tunnel -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     0.9 km  Rajouri   Dhangri village                                    -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    10.1 km  Poonch    Bhatta Durian (Bhata Dhurian)                      -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK    24.2 km  Rajouri   Kandi forest                                       -> Kandi | Kandi, Nandan, Budhal, Rajouri, Jammu and Kashmir, India
+OK     6.3 km  Rajouri   Bajimaal (Bazi Mal) forests, Dharmsal belt         -> Kalakote | Kalakote, Rajouri, Jammu and Kashmir, 185202, India
+OK    13.3 km  Poonch    Chamrer forest, near Dera Ki Gali                  -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK    10.1 km  Poonch    Bhata Dhurian forest, near Dera Ki Gali            -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK    17.3 km  Poonch    Dera Ki Gali (Bafliaz area)                        -> Bafliaz | Bufliaz, Surankote tehsil, Poonch, Jammu and Kashmir, India
+OK    16.9 km  Poonch    Sanai village                                      -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK    12.9 km  Rajouri   Thanamandi belt forest                             -> Thanamandi | Thanamandi, Rajouri, Jammu and Kashmir, 185212, India
+OK    33.6 km  Rajouri   Nowshera sector, LoC                               -> Nowshera | Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 1851
+OK    35.5 km  Rajouri   Phal village forest, near LoC                      -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+OK    22.6 km  Poonch    Nar Khas forest, Mendhar                           -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     6.4 km  Rajouri   Pargal army camp, Darhal                           -> Darhal | Darhal, Rajouri, Jammu and Kashmir, India
+OK    10.0 km  Poonch    Shahsitar, near Surankote (IAF convoy ambush)      -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     0.9 km  Rajouri   Narla village, Rajouri                             -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     7.7 km  Rajouri   Gunda Khawas village, Budhal area                  -> Budhal | Budhal, Rajouri, Jammu and Kashmir, India
+OK     7.7 km  Rajouri   Behrote, Budhal area                               -> Budhal | Budhal, Rajouri, Jammu and Kashmir, India
+MISS      - km  Poonch    Balakote sector LoC (Hamirpur area)                -> ['Balakote LoC', 'Hamirpur']
+OK    11.8 km  Poonch    Krishna Ghati forest (Dhara Dhullian / Kawariyan a -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK    12.9 km  Rajouri   Gunda (Gundha) village, Khawas tehsil              -> Gunda | Gunda, Kalakote, Rajouri, Jammu and Kashmir, India
+OK    57.3 km  Rajouri   LoC infiltration point, Rajouri sector (Nowshera/L -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    14.3 km  Rajouri   Manyal Gali, Thanamandi forest belt                -> Thanamandi | Thanamandi, Rajouri, Jammu and Kashmir, 185212, India
+OK     0.6 km  Poonch    LoC infiltration point, Poonch sector (Operation S -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    61.8 km  Rajouri   LoC, Nowshera sector                               -> Nowshera | Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 1851
+OK     0.6 km  Poonch    Poonch town (cross-border shelling)                -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     2.8 km  Rajouri   Gambhir Mughlan forest, Rajouri (Operation Sheruwa -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    11.8 km  Poonch    Krishna Ghati forward area, LoC                    -> Mendhar | Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India
+OK     0.4 km  Rajouri   Kot Charwal (Chalwalkote), Rajouri district        -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    10.0 km  Poonch    Teli Katha (Tialli Katha) village, near Surankote  -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK    10.0 km  Poonch    Hill Kaka, Surankote area (Operation Sarp Vinash)  -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     4.1 km  Reasi     Prankote and Dakikote villages (then Udhampur dist -> Udhampur | Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi distric
+OK    25.8 km  Reasi     Pathria, Mahore area                               -> Mahore | Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 1
+OK    25.1 km  Reasi     Kalwa forest area                                  -> Kalwa | Kalwa, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 18
+OK     4.5 km  Reasi     Kakriyal area, near a house in cordon-and-search z -> Katra | Katra, Reasi, Reasi district, Jammu and Kashmir, 182301, Ind
+OK    33.8 km  Reasi     Gali Sohab, Tuli, Chassana                         -> Tuli | Tuli, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 185
+OK    31.9 km  Reasi     Teryath village, Poni area, on Shiv Khori-Katra ro -> Teryath | Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and 
+OK    25.5 km  Reasi     Shikari area, Chassana                             -> Shikari | Shikari, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 
+MISS      - km  Ramban    Lancha, Gool tehsil                                -> ['Lancha', 'Gool']
+OK     0.3 km  Reasi     Sani Top, Arnas area                               -> Arnas | SubCentre, Arnas, Kanthan 2 Chaladh, Kanthan, Reasi, Reasi d
+OK     1.4 km  Ramban    Batote town                                        -> Batote | Batote, Ramban, Ramban district, Jammu and Kashmir, 182143, 
+OK    30.4 km  Reasi     Tukson (Tuksan) Dhok village                       -> Tuksan | Tuksan, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, I
+OK     0.1 km  Kishtwar  Sarthal area, Kishtwar-Jammu road (bus hijacked an -> Kishtwar-Jammu | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.9 km  Jammu     Main Jammu bus stand entrance (car bomb parked at  -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK    10.4 km  Reasi     Prankote and Dakikote villages, Udhampur (now Reas -> Udhampur | Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi distric
+OK     7.1 km  Doda      Thakrai and Sarwan villages, Doda (two attacks)    -> Doda | Doda, Jammu and Kashmir, India
+OK    14.3 km  Doda      Lihota, Doda (militant attack repulsed by VDC resi -> Doda | Doda, Jammu and Kashmir, India
+OK     0.4 km  Rajouri   Rajouri district (village not named in source)     -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     9.1 km  Poonch    Surankote town, Poonch district                    -> Surankote | Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 1851
+OK     0.3 km  Rajouri   Rajouri district, ongoing encounter (exact village -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+MISS      - km  Poonch    Balakote, Poonch LoC border fence                  -> ['Balakote', 'Poonch LoC border fence']
+OK     0.8 km  Kathua    Kathua district (gunfight, exact village not repor -> Kathua | Kathua, Kathua district, Jammu and Kashmir, 184102, India
+OK     3.9 km  Doda      Sezan forest, Doda (attackers later reported in Gh -> Doda | Doda, Jammu and Kashmir, India
+OK     0.4 km  Rajouri   Modergam village, Rajouri                          -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     2.5 km  Rajouri   Frisal Chinnigam area, Rajouri                     -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     3.5 km  Doda      Jaddan Bata village, Kastigarh (fire on temporary  -> Doda | Doda, Jammu and Kashmir, India
+OK     0.6 km  Poonch    Poonch district operation (exact village not repor -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     9.0 km  Poonch    Battal sector, Poonch                              -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    16.2 km  Samba     Khoara border post, Samba (IB fence)               -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK     2.8 km  Jammu     Battal sector, Akhnoor (LoC)                       -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     0.1 km  Kishtwar  Nownatta and Naagseni Peyaas forest areas, Kishtwa -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.6 km  Poonch    LoC, Poonch sector (infiltration point)            -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.5 km  Poonch    Poonch city (cross-border Pakistani shelling)      -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK     0.3 km  Rajouri   Rajouri town (shells on industrial area and on the -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK    18.0 km  Poonch    Garang forest, Loran                               -> Garang | Garang, Tami, Mandi tehsil, Poonch, Jammu and Kashmir, 18510
+OK    40.5 km  Jammu     Ranbir Singh Pura border area                      -> R.S. Pura | R S Pura, Ranbir Singh Pora, Jammu district, Jammu and Kashm
+OK    31.7 km  Kathua    Kahog forest, Billawar (Kamadh Nallah area)        -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK    39.5 km  Udhampur  Sohan area, Udhampur                               -> Sohan | Sohan, Majalta, Udhampur district, Jammu and Kashmir, India
+OK     0.4 km  Samba     Samba border belt, near international border       -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+OK    31.7 km  Kathua    Najote forest, Billawar                            -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+OK    31.7 km  Kathua    Kamaad Nallah and Kalaban forests, Billawar        -> Billawar | Billawar, Kathua district, Jammu and Kashmir, 184204, India
+MISS      - km  Kishtwar  Singhpora, Chatroo belt (12,000 ft)                -> ['Singhpora', 'Chatroo']
+OK     1.5 km  Rajouri   LoC, Rajouri sector                                -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     3.6 km  Jammu     Kharah forward area, Akhnoor sector                -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK     0.4 km  Samba     Samba border area, international border            -> Samba | Samba, Samba district, Jammu and Kashmir, 184121, India
+MISS      - km  Kishtwar  Mali Dana Top, Chatroo                             -> ['Mali Dana', 'Chatroo']
+MISS      - km  Kishtwar  Janseer-Kandiwar, Chatroo                          -> ['Janseer-Kandiwar', 'Chatroo']
+OK     4.4 km  Kishtwar  Dolgam area, Kishtwar                              -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+MISS      - km  Kishtwar  Barshalla (Barshal), then Doda district            -> ['Barshalla', 'Barshal', 'Doda']
+MISS      - km  Doda      Atholi village                                     -> ['Atholi']
+MISS      - km  Kishtwar  Cheerji (Cherji), then Doda district               -> ['Cheerji', 'Cherji', 'Doda']
+OK     3.9 km  Doda      Tagood, Doda                                       -> Doda | Doda, Jammu and Kashmir, India
+OK    37.4 km  Kishtwar  Shrotidhar / Ladder (Ludar hamlet, Paddar)         -> Paddar | Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Pa
+OK     0.6 km  Doda      Chattergalla checkpost, Bhaderwah-Pathankot road   -> Bhaderwah | Bhaderwah, Doda, Jammu and Kashmir, 182222, India
+OK    26.1 km  Doda      Bajaad and Sinoo, Gandoh                           -> Gandoh | Gandoh, Doda, Jammu and Kashmir, India
+OK     5.5 km  Doda      Akar / Assar forest near Patnitop (Op Assar), on U -> Akar | Akar, Doda, Jammu and Kashmir, India
+MISS      - km  Kishtwar  Chatroo                                            -> ['Chatroo']
+MISS      - km  Kishtwar  Ohli Kuntwara upper reaches (Kuntwara forests)     -> ['Ohli Kuntwara reaches', 'Kuntwara']
+OK     8.5 km  Kishtwar  Keshwan forests, Kishtwar                          -> Keshwan | Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India
+OK    38.1 km  Udhampur  Seoj Dhar forest, Dudu-Basantgarh border (Udhampur -> Seoj Dhar | Seoj Dhar to Duddu, Agar, Dudu, Ramnagar, Udhampur district,
+OK     2.7 km  Udhampur  Narsoo nallah, Jammu-Srinagar highway (BSF convoy) -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK    31.0 km  Udhampur  Chochru Gala heights, Basantgarh                   -> Chochru Gala | Chochru gala, Khaned, Ramnagar, Udhampur district, Jammu and
+OK    12.6 km  Udhampur  Chill village, Dudu-Basantgarh area (also reported -> Ramnagar | Ramnagar (J&K), Samba-Udhampur Highway, Udhampur, Udhampur d
+OK    26.2 km  Udhampur  Khandara Top, Basantgarh area (near Kathua-Udhampu -> Basantgarh | Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, 
+OK    10.0 km  Udhampur  Jopher village, Ramnagar (Marta forest area follow -> Ramnagar | Ramnagar (J&K), Samba-Udhampur Highway, Udhampur, Udhampur d
+OK    25.0 km  Udhampur  Dudu-Basantgarh forest area                        -> Dudu | Dudu Valley Glamping Resort, Dudu, Seoj Dhar to Duddu, Agar,
+OK    26.7 km  Udhampur  Bihali forest near Kuru nallah, Basantgarh         -> Basantgarh | Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, 
+OK    22.3 km  Udhampur  Kanji, Seoj Dhar forest (Dudu-Basantgarh/Doda bord -> Kanji | Kanji, Ramnagar, Udhampur district, Jammu and Kashmir, India
+OK    14.8 km  Udhampur  Soan village, Majalta                              -> Majalta | Majalta, Samba-Udhampur Highway, Battal, Udhampur, Udhampur 
+OK    11.0 km  Udhampur  Cave in forest, Basantgarh/Ramnagar/Majalta belt ( -> Cave | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK    36.3 km  Udhampur  Sohan/Brattal forests, Majalta (Khubban forest als -> Sohan | Sohan, Majalta, Udhampur district, Jammu and Kashmir, India
+OK    31.1 km  Reasi     Teryath village, bus route from Shiv Khori to Katr -> Teryath | Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and 
+MISS      - km  Rajouri   Dangri village                                     -> ['Dangri']
+MISS      - km  Jammu     Sunjuwan Military Station (36th Brigade HQ)        -> ['Sunjuwan Military Station', 'th Brigade HQ']
+MISS      - km  Jammu     166 Field Regiment unit, Nagrota army base         -> ['Field Regiment unit', 'Nagrota army base']
+OK     0.5 km  Udhampur  Udhampur town, BSF convoy attack                   -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+MISS      - km  Doda      Thawa village (Kulhand area)                       -> ['Thawa', 'Kulhand']
+OK    21.6 km  Udhampur  Lalon Galla village (Basantgarh area)              -> Basantgarh | Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, 
+OK     0.6 km  Jammu     Kaluchak (HRTC bus and Army family quarters)       -> Kaluchak | Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu dist
+OK     0.5 km  Jammu     Raghunath Temple, Jammu city                       -> Raghunath Temple | Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, 
+OK    57.8 km  Kishtwar  Atholi village, Paddar valley (then Doda district) -> Atholi | Atholi (Paddar), Kishtwar, Jammu and Kashmir, India
+OK    37.9 km  Kishtwar  Cheerji village, Paddar valley (then Doda district -> Paddar valley | Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Pa
+OK    37.9 km  Kishtwar  Tagood village, Paddar valley (then Doda district) -> Paddar valley | Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Pa
+OK    37.9 km  Kishtwar  Shrotidhar village (Ladder village shepherds), Pad -> Paddar valley | Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Pa
+OK     7.1 km  Reasi     Prankote and Dakikote villages (then Udhampur dist -> Udhampur | Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi distric
+MISS      - km  Doda      Chapnari village                                   -> ['Chapnari']
+OK     5.4 km  Kishtwar  Sarthal meadow near Kishtwar town (bus hijacking)  -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.5 km  Poonch    Betar Nala, Poonch sector                          -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    36.0 km  Rajouri   Sunderbani sector                                  -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+OK    36.0 km  Rajouri   Sunderbani                                         -> Sunderbani | Sunderbani, Rajouri, Jammu and Kashmir, 185153, India
+MISS      - km  Reasi     Jhajjar-Kotli forest                               -> ['Jhajjar-Kotli']
+OK     3.4 km  Jammu     Akhnoor sector                                     -> Akhnoor | Akhnoor, Jammu district, Jammu and Kashmir, 181201, India
+OK    11.4 km  Doda      Tantna village                                     -> Tantna | Tantna, Doda, Jammu and Kashmir, 182202, India
+OK    19.1 km  Poonch    Hilkaka (Hill Kaka), Pir Panjal range, Poonch-Sura -> Pir Panjal | Pir Panjal Range, Mandi tehsil, Poonch, Jammu and Kashmir, I
+OK     0.6 km  Kishtwar  Kishtwar (bus interception)                        -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.6 km  Kishtwar  Kishtwar (series of four massacres)                -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.7 km  Jammu     Qasim Nagar, Jammu                                 -> Qasim Nagar | Qasim Nagar Road, Prem Nagar, Jammu, Jammu district, Jammu a
+OK     3.6 km  Doda      Doda (remote areas)                                -> Doda | Doda, Jammu and Kashmir, India
+OK     0.9 km  Udhampur  Police station attack (location disputed: Jammu vs -> Udhampur | Udhampur, Udhampur district, Jammu and Kashmir, 182101, Indi
+OK     8.3 km  Jammu     Nagrota Army base                                  -> Nagrota | Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and 
+OK     8.0 km  Jammu     Sunjuwan Army camp                                 -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     0.7 km  Jammu     Jammu bus stand                                    -> Jammu bus stand | General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, J
+OK     3.6 km  Doda      Doda (encounter)                                   -> Doda | Doda, Jammu and Kashmir, India
+OK     3.8 km  Jammu     Jammu Airport technical area                       -> Jammu | Jammu, Jammu district, Jammu and Kashmir, 180001, India
+OK     0.3 km  Rajouri   Rajouri (series of attacks)                        -> Rajouri | Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India
+OK     0.5 km  Reasi     Reasi district (pilgrim bus ambush)                -> Reasi | Reasi, Reasi district, Jammu and Kashmir, 182311, India
+OK    25.5 km  Udhampur  Basantgarh area, Udhampur                          -> Basantgarh | Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, 
+OK     0.4 km  Poonch    Poonch town and vicinity                           -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+OK    42.2 km  Jammu     Rajouri, Poonch and Jammu districts (combined figu -> Poonch | Institute of Music and Fine Arts, Poonch House, Talab Tillo,
+OK     2.8 km  Kishtwar  Sarthal area near Kishtwar town                    -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+OK     0.5 km  Reasi     Prankote and Dakikote villages (Udhampur district  -> Reasi | Reasi, Reasi district, Jammu and Kashmir, 182311, India
+MISS      - km  Doda      Karada village                                     -> ['Karada']
+OK     4.0 km  Doda      Doda town (specific place not given)               -> Doda | Doda, Jammu and Kashmir, India
+MISS      - km  Rajouri   Chalwalkote (Kot Charwal)                          -> ['Chalwalkote', 'Kot Charwal']
+OK     2.8 km  Kishtwar  Kishtwar (multiple incidents, May-Aug 2001)        -> Kishtwar | Kishtwar, Jammu and Kashmir, 182204, India
+MISS      - km  Doda      Ladder village                                     -> ['Ladder']
+OK     0.6 km  Jammu     Kaluchak (Army family quarters and bus)            -> Kaluchak | Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu dist
+MISS      - km  Doda      Thawa village, Kulhand area                        -> ['Thawa', 'Kulhand']
+MISS      - km  Doda      Thawa village                                      -> ['Thawa']
+OK    17.3 km  Udhampur  Lalon Galla village, Basantgarh area               -> Basantgarh | Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, 
+MISS      - km  Doda      Not specified (Army cordon of hideout)             -> ['Not specified', 'Army cordon hideout']
+OK    15.4 km  Doda      Dhari Gote Urarbagi, Desa forest belt (~55 km from -> Desa | Lidar Nala, Panjan, Doda, Jammu and Kashmir, India
+OK     0.8 km  Poonch    Poonch town and LoC border areas                   -> Poonch | Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, In
+done 327 / 361

@@ -1,0 +1,959 @@
+{
+ "Kulhand and Tharwa (Thawa) hamlets, seven hamlets raided|Doda": {
+  "hit": {
+   "lat": 33.22575,
+   "lon": 75.57229,
+   "name": "Kuluhand (PPL, GeoNames)",
+   "query": "Kulhand",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 14.8
+ },
+ "Desa forest, Dhari Gote Urarbagi (about 55 km from Doda town)|Doda": {
+  "hit": {
+   "lat": 33.30445,
+   "lon": 75.45689,
+   "name": "Desa (MTS, GeoNames)",
+   "query": "Desa",
+   "precision": "exact",
+   "fuzzy": false
+  },
+  "moved_km": 21.2
+ },
+ "Chatroo area, Pingnal Dugadda forest (upper Naidgam)|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 29.5
+ },
+ "Keshwan forest near Kuntwara|Kishtwar": {
+  "hit": {
+   "lat": 33.30547,
+   "lon": 75.6822,
+   "name": "Keshwan (PPL, GeoNames)",
+   "query": "Keshwan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 8.2
+ },
+ "Chatroo forest area, upper Naidgam|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 29.5
+ },
+ "Singhpora/Sonnar forest, Chatroo belt|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 27.2
+ },
+ "Chatroo belt, Op Trashi-I area|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 29.5
+ },
+ "Raghunath Temple, Raghunath Bazar, Jammu|Jammu": {
+  "hit": {
+   "lat": 32.73053,
+   "lon": 74.86274,
+   "name": "Raghunath Temples (TMPL, GeoNames)",
+   "query": "Raghunath Temple",
+   "precision": "exact",
+   "fuzzy": true
+  },
+  "moved_km": 0.5
+ },
+ "Raghunath Temple, Jammu|Jammu": {
+  "hit": {
+   "lat": 32.73053,
+   "lon": 74.86274,
+   "name": "Raghunath Temples (TMPL, GeoNames)",
+   "query": "Raghunath Temple",
+   "precision": "exact",
+   "fuzzy": true
+  },
+  "moved_km": 0.5
+ },
+ "Sunjwan army camp|Jammu": {
+  "hit": {
+   "lat": 32.69916,
+   "lon": 74.92399,
+   "name": "Sunjuwan (PPL, GeoNames)",
+   "query": "Sunjwan",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 5.0
+ },
+ "Kathaar village, Arnia sector near the International Border|Jammu": {
+  "hit": {
+   "lat": 32.68592,
+   "lon": 75.08833,
+   "name": "Kathar (PPL, GeoNames)",
+   "query": "Kathaar",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 23.3
+ },
+ "Kathar village, Arnia sector (militants occupied vacant army bunker, Pindi Khattar belt)|Jammu": {
+  "hit": {
+   "lat": 32.68592,
+   "lon": 75.08833,
+   "name": "Kathar (PPL, GeoNames)",
+   "query": "Kathar",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 25.6
+ },
+ "Ban toll plaza, Jammu-Srinagar national highway, Nagrota|Jammu": {
+  "hit": {
+   "lat": 32.80106,
+   "lon": 74.91324,
+   "name": "Nagrota (PPL, GeoNames)",
+   "query": "Nagrota",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 9.6
+ },
+ "Ban toll plaza area, Nagrota, Jammu-Srinagar highway|Jammu": {
+  "hit": {
+   "lat": 32.80106,
+   "lon": 74.91324,
+   "name": "Nagrota (PPL, GeoNames)",
+   "query": "Nagrota",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 9.6
+ },
+ "Narwal area, Transport Nagar (vehicle at repair shop and vehicle at junkyard)|Jammu": {
+  "hit": {
+   "lat": 32.68846,
+   "lon": 74.8488,
+   "name": "Narwal (PPL, GeoNames)",
+   "query": "Narwal",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 1.5
+ },
+ "Sufain forest / Ghati Juthana area, near Jakhole village (Rajbagh police jurisdiction)|Kathua": {
+  "hit": {
+   "lat": 32.52949,
+   "lon": 75.45153,
+   "name": "Jakhol (PPL, GeoNames)",
+   "query": "Jakhole",
+   "precision": "town",
+   "fuzzy": true
+  },
+  "moved_km": 9.1
+ },
+ "Parhetar area, Billawar|Kathua": {
+  "hit": {
+   "lat": 32.726,
+   "lon": 75.49805,
+   "name": "Parhetar (PPL, GeoNames)",
+   "query": "Parhetar",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 14.0
+ },
+ "Saniyal (Sanyal) village, Hiranagar border belt|Kathua": {
+  "hit": {
+   "lat": 32.55517,
+   "lon": 75.36385,
+   "name": "Saniyal (PPL, GeoNames)",
+   "query": "Saniyal",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 21.6
+ },
+ "Khandara Top area, Basantgarh/Machedi border (Kathua-Udhampur border)|Kathua": {
+  "hit": {
+   "lat": 32.80886,
+   "lon": 75.54448,
+   "name": "Basantgarh (PPL, GeoNames)",
+   "query": "Basantgarh",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 11.0
+ },
+ "Kaluchak|Jammu": {
+  "hit": {
+   "lat": 32.65717,
+   "lon": 74.90165,
+   "name": "Kalu Chak (PPL, GeoNames)",
+   "query": "Kaluchak",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 5.6
+ },
+ "Dhangri, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.31916,
+   "lon": 74.33802,
+   "name": "Dhangri (PPL, GeoNames)",
+   "query": "Dhangri",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 11.8
+ },
+ "Poonch (Bhata Dhurian area)|Poonch": {
+  "hit": {
+   "lat": 33.58792,
+   "lon": 74.26704,
+   "name": "Bhata Dhurian (PPL, GeoNames)",
+   "query": "Bhata Dhurian",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 13.9
+ },
+ "Near Teryath village, Shiv Khori–Katra road|Reasi": {
+  "hit": {
+   "lat": 32.99167,
+   "lon": 74.93195,
+   "name": "Katra (PPL, GeoNames)",
+   "query": "Katra",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 13.7
+ },
+ "Chatroo forest area|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 17.0
+ },
+ "Singhpora, Chatroo|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 16.5
+ },
+ "Nagri, outside his residence (Doda town)|Doda": {
+  "hit": {
+   "lat": 33.14501,
+   "lon": 75.55345,
+   "name": "Nagri (PPL, GeoNames)",
+   "query": "Nagri",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 0.6
+ },
+ "Batholi village, Gandoh|Doda": {
+  "hit": {
+   "lat": 33.0998,
+   "lon": 75.628,
+   "name": "Bhatoli (PPL, GeoNames)",
+   "query": "Batholi",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 20.0
+ },
+ "Sailan (Seyala) village, Surankote, house of Hassan Mohammad Sheikh|Poonch": {
+  "hit": {
+   "lat": 33.61844,
+   "lon": 74.38449,
+   "name": "Sailan (PPL, GeoNames)",
+   "query": "Sailan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 22.5
+ },
+ "Chatroo, Kishtwar (reported then as Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 19.7
+ },
+ "Malan village, Doda district|Doda": {
+  "hit": {
+   "lat": 33.28757,
+   "lon": 75.44919,
+   "name": "Malan (PPL, GeoNames)",
+   "query": "Malan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 18.9
+ },
+ "Dharhal, Rajouri district|Rajouri": {
+  "hit": {
+   "lat": 33.48761,
+   "lon": 74.42625,
+   "name": "Darhal (PPL, GeoNames)",
+   "query": "Dharhal",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 17.0
+ },
+ "Kaili Mandi / Rakh Amb Tali village, Samba (near cantonment family quarters)|Samba": {
+  "hit": {
+   "lat": 32.55952,
+   "lon": 75.10872,
+   "name": "Kaili Mandi (PPL, GeoNames)",
+   "query": "Kaili Mandi",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 1.1
+ },
+ "Kund forest, under Mahore police station, Reasi district|Reasi": {
+  "hit": {
+   "lat": 33.37681,
+   "lon": 75.15546,
+   "name": "Kund (PPL, GeoNames)",
+   "query": "Kund",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 28.6
+ },
+ "Alfa Machel border out post, Kanachak belt, Akhnoor sector (IB)|Jammu": {
+  "hit": {
+   "lat": 32.82021,
+   "lon": 74.71538,
+   "name": "Rane Chak (PPL, GeoNames)",
+   "query": "Kanachak",
+   "precision": "town",
+   "fuzzy": true
+  },
+  "moved_km": 7.0
+ },
+ "Chakkan-Da-Bagh, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.75428,
+   "lon": 74.02695,
+   "name": "Chakan di Bag (PPL, GeoNames)",
+   "query": "Chakkan-Da-Bagh",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 6.1
+ },
+ "GREF camp near Batla (Battal), Akhnoor sector, near LoC|Jammu": {
+  "hit": {
+   "lat": 32.93457,
+   "lon": 74.87109,
+   "name": "Batla (PPL, GeoNames)",
+   "query": "Batla",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 8.6
+ },
+ "Danna village, Thanamandi (cordon and search; another report names Karyote Kalyas village)|Rajouri": {
+  "hit": {
+   "lat": 33.32468,
+   "lon": 74.3939,
+   "name": "Danna (PPL, GeoNames)",
+   "query": "Danna",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 8.0
+ },
+ "Nar Khas forest, Mendhar sub-division (firefight; two bodies recovered 16 Oct)|Poonch": {
+  "hit": {
+   "lat": 33.58643,
+   "lon": 74.23848,
+   "name": "Nar Khas (PPL, GeoNames)",
+   "query": "Nar Khas",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 19.6
+ },
+ "Rakh Barotia village, Vijaypur, Samba (near International Border)|Samba": {
+  "hit": {
+   "lat": 32.57538,
+   "lon": 75.03694,
+   "name": "Rakh Barotian (PPLQ, GeoNames)",
+   "query": "Rakh Barotia",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 1.3
+ },
+ "LoC, Shahpur area, Poonch sector|Poonch": {
+  "hit": {
+   "lat": 33.82728,
+   "lon": 74.18806,
+   "name": "Shahpur (PPL, GeoNames)",
+   "query": "Shahpur",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 10.3
+ },
+ "Desa forests, Doda|Doda": {
+  "hit": {
+   "lat": 33.30445,
+   "lon": 75.45689,
+   "name": "Desa (MTS, GeoNames)",
+   "query": "Desa",
+   "precision": "exact",
+   "fuzzy": false
+  },
+  "moved_km": 18.7
+ },
+ "Sagrawat forest, Darhal area, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.48508,
+   "lon": 74.39707,
+   "name": "Sagrawat (PPL, GeoNames)",
+   "query": "Sagrawat",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 24.0
+ },
+ "Bhalra forest area, Bhaderwah, Doda|Doda": {
+  "hit": {
+   "lat": 33.02546,
+   "lon": 75.69309,
+   "name": "Bhalra (PPL, GeoNames)",
+   "query": "Bhalra",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 5.3
+ },
+ "Sarabara, near Sangla top, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.6649,
+   "lon": 74.30757,
+   "name": "Sangla (PPL, GeoNames)",
+   "query": "Sangla",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 10.9
+ },
+ "Hari village, Surankote, Poonch (natural-cave hideout)|Poonch": {
+  "hit": {
+   "lat": 33.70797,
+   "lon": 74.28708,
+   "name": "Hari (PPL, GeoNames)",
+   "query": "Hari",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 12.1
+ },
+ "Khanetar Top area, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.73276,
+   "lon": 74.14497,
+   "name": "Khanetar (PPL, GeoNames)",
+   "query": "Khanetar",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 3.9
+ },
+ "Chamber village / Azamabad, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.80861,
+   "lon": 74.24904,
+   "name": "Azamabao (PPL, GeoNames)",
+   "query": "Azamabad",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 15.3
+ },
+ "Keshwan forest, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.30547,
+   "lon": 75.6822,
+   "name": "Keshwan (PPL, GeoNames)",
+   "query": "Keshwan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 8.2
+ },
+ "Katasoo and Donadi, Thathri|Doda": {
+  "hit": {
+   "lat": 33.12662,
+   "lon": 75.84692,
+   "name": "Khatasu (PPL, GeoNames)",
+   "query": "Katasoo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 14.0
+ },
+ "Kiyar village, Dachhan (Dharna Marwah belt), forest area|Kishtwar": {
+  "hit": {
+   "lat": 33.53459,
+   "lon": 75.74888,
+   "name": "Dachhan (PPL, GeoNames)",
+   "query": "Dachhan",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 23.9
+ },
+ "Dhangri village|Rajouri": {
+  "hit": {
+   "lat": 33.31916,
+   "lon": 74.33802,
+   "name": "Dhangri (PPL, GeoNames)",
+   "query": "Dhangri",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 6.2
+ },
+ "Bhatta Durian (Bhata Dhurian)|Poonch": {
+  "hit": {
+   "lat": 33.58792,
+   "lon": 74.26704,
+   "name": "Bhata Dhurian (PPL, GeoNames)",
+   "query": "Bhatta Durian",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 11.0
+ },
+ "Chamrer forest, near Dera Ki Gali|Poonch": {
+  "hit": {
+   "lat": 33.58022,
+   "lon": 74.33565,
+   "name": "Chamrer (PPL, GeoNames)",
+   "query": "Chamrer",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 21.8
+ },
+ "Bhata Dhurian forest, near Dera Ki Gali|Poonch": {
+  "hit": {
+   "lat": 33.58792,
+   "lon": 74.26704,
+   "name": "Bhata Dhurian (PPL, GeoNames)",
+   "query": "Bhata Dhurian",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 11.0
+ },
+ "Dera Ki Gali (Bafliaz area)|Poonch": {
+  "hit": {
+   "lat": 33.61474,
+   "lon": 74.35175,
+   "name": "Bafliaz (PPL, GeoNames)",
+   "query": "Bafliaz",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 16.8
+ },
+ "Sanai village|Poonch": {
+  "hit": {
+   "lat": 33.67073,
+   "lon": 74.22769,
+   "name": "Sanai (PPL, GeoNames)",
+   "query": "Sanai",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 13.9
+ },
+ "Nar Khas forest, Mendhar|Poonch": {
+  "hit": {
+   "lat": 33.58643,
+   "lon": 74.23848,
+   "name": "Nar Khas (PPL, GeoNames)",
+   "query": "Nar Khas",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 18.9
+ },
+ "Pargal army camp, Darhal|Rajouri": {
+  "hit": {
+   "lat": 33.49664,
+   "lon": 74.44359,
+   "name": "Pargal (PPL, GeoNames)",
+   "query": "Pargal",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 8.1
+ },
+ "Krishna Ghati forest (Dhara Dhullian / Kawariyan area, sources differ)|Poonch": {
+  "hit": {
+   "lat": 33.73333,
+   "lon": 74.06667,
+   "name": "Dara Dullian (PPL, GeoNames)",
+   "query": "Dhara Dhullian",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 26.5
+ },
+ "Gunda (Gundha) village, Khawas tehsil|Rajouri": {
+  "hit": {
+   "lat": 33.2599,
+   "lon": 74.58995,
+   "name": "Gunda (PPL, GeoNames)",
+   "query": "Gunda",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 13.0
+ },
+ "Hill Kaka, Surankote area (Operation Sarp Vinash)|Poonch": {
+  "hit": {
+   "lat": 33.6998,
+   "lon": 74.41449,
+   "name": "Hil Kaka (PPL, GeoNames)",
+   "query": "Hill Kaka",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 7.8
+ },
+ "Pathria, Mahore area|Reasi": {
+  "hit": {
+   "lat": 33.09541,
+   "lon": 75.05253,
+   "name": "Patriar (PPL, GeoNames)",
+   "query": "Pathria",
+   "precision": "village",
+   "fuzzy": true
+  },
+  "moved_km": 4.6
+ },
+ "Kalwa forest area|Reasi": {
+  "hit": {
+   "lat": 33.29902,
+   "lon": 74.90372,
+   "name": "Kalwa (PPL, GeoNames)",
+   "query": "Kalwa",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 24.9
+ },
+ "Shikari area, Chassana|Reasi": {
+  "hit": {
+   "lat": 33.31864,
+   "lon": 74.80695,
+   "name": "Shikari (PPL, GeoNames)",
+   "query": "Shikari",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 25.8
+ },
+ "Sani Top, Arnas area|Reasi": {
+  "hit": {
+   "lat": 33.18504,
+   "lon": 74.82281,
+   "name": "Arnas (PPL, GeoNames)",
+   "query": "Arnas",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 0.6
+ },
+ "Prankote and Dakikote villages, Udhampur (now Reasi district)|Reasi": {
+  "hit": {
+   "lat": 32.92431,
+   "lon": 75.13573,
+   "name": "Udhampur (PPL, GeoNames)",
+   "query": "Udhampur",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 23.5
+ },
+ "Thakrai and Sarwan villages, Doda (two attacks)|Doda": {
+  "hit": {
+   "lat": 33.35077,
+   "lon": 75.71436,
+   "name": "Thakrai (PPL, GeoNames)",
+   "query": "Thakrai",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 27.8
+ },
+ "Garang forest, Loran|Poonch": {
+  "hit": {
+   "lat": 33.77222,
+   "lon": 74.29167,
+   "name": "Garang (PPL, GeoNames)",
+   "query": "Garang",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 17.9
+ },
+ "Chatroo|Kishtwar": {
+  "hit": {
+   "lat": 33.42279,
+   "lon": 75.61909,
+   "name": "Chatru (PPL, GeoNames)",
+   "query": "Chatroo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 18.7
+ },
+ "Keshwan forests, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.30547,
+   "lon": 75.6822,
+   "name": "Keshwan (PPL, GeoNames)",
+   "query": "Keshwan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 8.4
+ },
+ "Narsoo nallah, Jammu-Srinagar highway (BSF convoy)|Udhampur": {
+  "hit": {
+   "lat": 33.0224,
+   "lon": 75.24286,
+   "name": "Narsu (PPL, GeoNames)",
+   "query": "Narsoo",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 12.9
+ },
+ "Chochru Gala heights, Basantgarh|Udhampur": {
+  "hit": {
+   "lat": 32.80886,
+   "lon": 75.54448,
+   "name": "Basantgarh (PPL, GeoNames)",
+   "query": "Basantgarh",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 24.7
+ },
+ "Chill village, Dudu-Basantgarh area (also reported as Cheel, Ramnagar)|Udhampur": {
+  "hit": {
+   "lat": 32.80728,
+   "lon": 75.31119,
+   "name": "Ramnagar (PPL, GeoNames)",
+   "query": "Ramnagar",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 19.0
+ },
+ "Khandara Top, Basantgarh area (near Kathua-Udhampur border)|Udhampur": {
+  "hit": {
+   "lat": 32.80886,
+   "lon": 75.54448,
+   "name": "Basantgarh (PPL, GeoNames)",
+   "query": "Basantgarh",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 25.6
+ },
+ "Bihali forest near Kuru nallah, Basantgarh|Udhampur": {
+  "hit": {
+   "lat": 32.80886,
+   "lon": 75.54448,
+   "name": "Basantgarh (PPL, GeoNames)",
+   "query": "Basantgarh",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 26.1
+ },
+ "Cave in forest, Basantgarh/Ramnagar/Majalta belt (location disputed in reports)|Udhampur": {
+  "hit": {
+   "lat": 32.80886,
+   "lon": 75.54448,
+   "name": "Basantgarh (PPL, GeoNames)",
+   "query": "Basantgarh",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 29.5
+ },
+ "Dangri village|Rajouri": {
+  "hit": {
+   "lat": 33.31916,
+   "lon": 74.33802,
+   "name": "Dhangri (PPL, GeoNames)",
+   "query": "Dangri",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 7.0
+ },
+ "Thawa village (Kulhand area)|Doda": {
+  "hit": {
+   "lat": 33.22575,
+   "lon": 75.57229,
+   "name": "Kuluhand (PPL, GeoNames)",
+   "query": "Kulhand",
+   "precision": "town",
+   "fuzzy": true
+  },
+  "moved_km": 9.2
+ },
+ "Kaluchak (HRTC bus and Army family quarters)|Jammu": {
+  "hit": {
+   "lat": 32.65717,
+   "lon": 74.90165,
+   "name": "Kalu Chak (PPL, GeoNames)",
+   "query": "Kaluchak",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 2.1
+ },
+ "Raghunath Temple, Jammu city|Jammu": {
+  "hit": {
+   "lat": 32.73053,
+   "lon": 74.86274,
+   "name": "Raghunath Temples (TMPL, GeoNames)",
+   "query": "Raghunath Temple",
+   "precision": "exact",
+   "fuzzy": true
+  },
+  "moved_km": 0.4
+ },
+ "Tagood village, Paddar valley (then Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.43368,
+   "lon": 75.71132,
+   "name": "Tagud (PPL, GeoNames)",
+   "query": "Tagood",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 14.0
+ },
+ "Tantna village|Doda": {
+  "hit": {
+   "lat": 33.20301,
+   "lon": 75.62214,
+   "name": "Tantna (PPL, GeoNames)",
+   "query": "Tantna",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 11.4
+ },
+ "Hilkaka (Hill Kaka), Pir Panjal range, Poonch-Surankote area|Poonch": {
+  "hit": {
+   "lat": 33.6998,
+   "lon": 74.41449,
+   "name": "Hil Kaka (PPL, GeoNames)",
+   "query": "Hilkaka",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 7.0
+ },
+ "Sunjuwan Army camp|Jammu": {
+  "hit": {
+   "lat": 32.69916,
+   "lon": 74.92399,
+   "name": "Sunjuwan (PPL, GeoNames)",
+   "query": "Sunjuwan",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 3.7
+ },
+ "Kaluchak (Army family quarters and bus)|Jammu": {
+  "hit": {
+   "lat": 32.65717,
+   "lon": 74.90165,
+   "name": "Kalu Chak (PPL, GeoNames)",
+   "query": "Kaluchak",
+   "precision": "village",
+   "fuzzy": false
+  },
+  "moved_km": 2.1
+ },
+ "Thawa village, Kulhand area|Doda": {
+  "hit": {
+   "lat": 33.22575,
+   "lon": 75.57229,
+   "name": "Kuluhand (PPL, GeoNames)",
+   "query": "Kulhand",
+   "precision": "town",
+   "fuzzy": true
+  },
+  "moved_km": 9.2
+ },
+ "Dhari Gote Urarbagi, Desa forest belt (~55 km from Doda town)|Doda": {
+  "hit": {
+   "lat": 33.30445,
+   "lon": 75.45689,
+   "name": "Desa (MTS, GeoNames)",
+   "query": "Desa",
+   "precision": "town",
+   "fuzzy": false
+  },
+  "moved_km": 19.5
+ }
+}

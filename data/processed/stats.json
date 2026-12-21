@@ -1,0 +1,78 @@
+{
+ "total": 303,
+ "by_district": {
+  "Rajouri": 48,
+  "Poonch": 48,
+  "Jammu": 39,
+  "Doda": 34,
+  "Kathua": 32,
+  "Kishtwar": 28,
+  "Samba": 28,
+  "Udhampur": 24,
+  "Reasi": 17,
+  "Ramban": 5
+ },
+ "by_type": {
+  "encounter": 93,
+  "infiltration_bid": 52,
+  "massacre": 33,
+  "hideout_busted": 26,
+  "fidayeen": 17,
+  "ambush": 16,
+  "sighting_search": 12,
+  "other": 11,
+  "targeted_killing": 10,
+  "IED": 7,
+  "grenade": 7,
+  "weapons_drop": 7,
+  "cross_border": 6,
+  "drone": 6
+ },
+ "by_decade": {
+  "1990s": 19,
+  "2000s": 57,
+  "2010s": 51,
+  "2020s": 176
+ },
+ "by_year_recent": {
+  "2015": 9,
+  "2016": 3,
+  "2017": 7,
+  "2018": 12,
+  "2019": 4,
+  "2020": 7,
+  "2021": 9,
+  "2022": 8,
+  "2023": 28,
+  "2024": 45,
+  "2025": 38,
+  "2026": 41
+ },
+ "killed_civilians": 726,
+ "killed_security": 215,
+ "killed_terrorists": 233,
+ "orgs": {
+  "Unattributed": 200,
+  "LeT": 43,
+  "JeM": 38,
+  "HM": 19,
+  "Other": 6,
+  "PAFF": 5,
+  "Kashmir Tigers": 3
+ },
+ "flagged": 6,
+ "by_month": {
+  "1": 40,
+  "2": 16,
+  "3": 24,
+  "4": 23,
+  "5": 26,
+  "6": 20,
+  "7": 38,
+  "8": 36,
+  "9": 25,
+  "10": 17,
+  "11": 21,
+  "12": 17
+ }
+}

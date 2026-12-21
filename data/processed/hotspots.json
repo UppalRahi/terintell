@@ -1,0 +1,2218 @@
+[
+ {
+  "lat": 33.7671,
+  "lon": 74.095,
+  "label": "Poonch",
+  "district": "Poonch",
+  "incidents": 18,
+  "weight": 68.0,
+  "killed": 31,
+  "first": 2002,
+  "last": 2026,
+  "recent": 13,
+  "types": {
+   "infiltration_bid": 9,
+   "encounter": 2,
+   "massacre": 1
+  },
+  "risk": 140.0
+ },
+ {
+  "lat": 33.3774,
+  "lon": 74.313,
+  "label": "Rajouri",
+  "district": "Rajouri",
+  "incidents": 17,
+  "weight": 94.5,
+  "killed": 68,
+  "first": 2000,
+  "last": 2026,
+  "recent": 9,
+  "types": {
+   "encounter": 6,
+   "massacre": 4,
+   "infiltration_bid": 2
+  },
+  "risk": 134.2
+ },
+ {
+  "lat": 33.3128,
+  "lon": 75.7646,
+  "label": "Kishtwar (bus interception)",
+  "district": "Kishtwar",
+  "incidents": 11,
+  "weight": 96.5,
+  "killed": 81,
+  "first": 1993,
+  "last": 2026,
+  "recent": 6,
+  "types": {
+   "massacre": 4,
+   "encounter": 4,
+   "targeted_killing": 2
+  },
+  "risk": 105.2
+ },
+ {
+  "lat": 32.5617,
+  "lon": 75.1167,
+  "label": "International Border, Samba sector",
+  "district": "Samba",
+  "incidents": 18,
+  "weight": 46.5,
+  "killed": 12,
+  "first": 2008,
+  "last": 2026,
+  "recent": 7,
+  "types": {
+   "infiltration_bid": 10,
+   "fidayeen": 3,
+   "weapons_drop": 2
+  },
+  "risk": 105.2
+ },
+ {
+  "lat": 32.7101,
+  "lon": 74.8553,
+  "label": "Jammu city market near a Hindu temple",
+  "district": "Jammu",
+  "incidents": 8,
+  "weight": 126.0,
+  "killed": 72,
+  "first": 1995,
+  "last": 2023,
+  "recent": 3,
+  "types": {
+   "IED": 2,
+   "drone": 2,
+   "massacre": 1
+  },
+  "risk": 99.0
+ },
+ {
+  "lat": 33.1774,
+  "lon": 75.5675,
+  "label": "Sarwadhar, Doda",
+  "district": "Doda",
+  "incidents": 9,
+  "weight": 74.0,
+  "killed": 41,
+  "first": 1996,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 5,
+   "massacre": 2,
+   "other": 1
+  },
+  "risk": 68.0
+ },
+ {
+  "lat": 33.1448,
+  "lon": 75.5489,
+  "label": "Nagri, outside his residence (Doda town)",
+  "district": "Doda",
+  "incidents": 8,
+  "weight": 70.0,
+  "killed": 57,
+  "first": 1992,
+  "last": 2024,
+  "recent": 2,
+  "types": {
+   "massacre": 3,
+   "encounter": 3,
+   "targeted_killing": 1
+  },
+  "risk": 67.0
+ },
+ {
+  "lat": 32.7306,
+  "lon": 74.8611,
+  "label": "Jammu general bus stand",
+  "district": "Jammu",
+  "incidents": 5,
+  "weight": 85.0,
+  "killed": 31,
+  "first": 2002,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "grenade": 3,
+   "other": 1,
+   "sighting_search": 1
+  },
+  "risk": 61.5
+ },
+ {
+  "lat": 32.922,
+  "lon": 75.1332,
+  "label": "Udhampur",
+  "district": "Udhampur",
+  "incidents": 9,
+  "weight": 60.0,
+  "killed": 33,
+  "first": 1998,
+  "last": 2015,
+  "recent": 0,
+  "types": {
+   "massacre": 5,
+   "IED": 1,
+   "targeted_killing": 1
+  },
+  "risk": 57.0
+ },
+ {
+  "lat": 32.6963,
+  "lon": 74.8925,
+  "label": "Jammu Tawi railway station",
+  "district": "Jammu",
+  "incidents": 5,
+  "weight": 74.5,
+  "killed": 45,
+  "first": 2001,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "fidayeen": 3,
+   "other": 1,
+   "IED": 1
+  },
+  "risk": 56.2
+ },
+ {
+  "lat": 32.3785,
+  "lon": 75.5237,
+  "label": "Magani village, Kathua district (police patrol attack)",
+  "district": "Kathua",
+  "incidents": 7,
+  "weight": 43.0,
+  "killed": 22,
+  "first": 2004,
+  "last": 2024,
+  "recent": 2,
+  "types": {
+   "fidayeen": 2,
+   "ambush": 2,
+   "grenade": 1
+  },
+  "risk": 50.5
+ },
+ {
+  "lat": 33.0795,
+  "lon": 74.8342,
+  "label": "Forest area of Reasi district (exact village not reported)",
+  "district": "Reasi",
+  "incidents": 3,
+  "weight": 32.5,
+  "killed": 9,
+  "first": 2024,
+  "last": 2026,
+  "recent": 3,
+  "types": {
+   "hideout_busted": 1,
+   "other": 1,
+   "sighting_search": 1
+  },
+  "risk": 37.2
+ },
+ {
+  "lat": 32.8932,
+  "lon": 74.7388,
+  "label": "Army camp (Tanda garrison) near Akhnoor town",
+  "district": "Jammu",
+  "incidents": 5,
+  "weight": 24.0,
+  "killed": 8,
+  "first": 2003,
+  "last": 2024,
+  "recent": 2,
+  "types": {
+   "infiltration_bid": 3,
+   "fidayeen": 1,
+   "encounter": 1
+  },
+  "risk": 35.0
+ },
+ {
+  "lat": 33.4228,
+  "lon": 75.6191,
+  "label": "Chatroo, Kishtwar (reported then as Doda district)",
+  "district": "Kishtwar",
+  "incidents": 4,
+  "weight": 19.0,
+  "killed": 2,
+  "first": 1999,
+  "last": 2026,
+  "recent": 3,
+  "types": {
+   "encounter": 4
+  },
+  "risk": 33.5
+ },
+ {
+  "lat": 32.9,
+  "lon": 75.6,
+  "label": "Kahog forest, Billawar (Kamadh Nallah area)",
+  "district": "Kathua",
+  "incidents": 4,
+  "weight": 5.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 4,
+  "types": {
+   "encounter": 2,
+   "hideout_busted": 2
+  },
+  "risk": 30.5
+ },
+ {
+  "lat": 32.6656,
+  "lon": 74.8814,
+  "label": "Kaluchak",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 50,
+  "killed": 34,
+  "first": 2002,
+  "last": 2002,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 28.0
+ },
+ {
+  "lat": 33.2257,
+  "lon": 75.5723,
+  "label": "Kulhand and Tharwa (Thawa) hamlets, seven hamlets raided",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 50,
+  "killed": 57,
+  "first": 2006,
+  "last": 2006,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 28.0
+ },
+ {
+  "lat": 32.4557,
+  "lon": 75.2693,
+  "label": "Hiranagar Morh, Jammu-Pathankot highway (bus attack)",
+  "district": "Kathua",
+  "incidents": 3,
+  "weight": 29.5,
+  "killed": 19,
+  "first": 2002,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "fidayeen": 2,
+   "encounter": 1
+  },
+  "risk": 27.8
+ },
+ {
+  "lat": 33.0532,
+  "lon": 74.4736,
+  "label": "Sunderbani sector",
+  "district": "Rajouri",
+  "incidents": 5,
+  "weight": 16.0,
+  "killed": 4,
+  "first": 2017,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 3,
+   "cross_border": 1,
+   "encounter": 1
+  },
+  "risk": 27.0
+ },
+ {
+  "lat": 33.1575,
+  "lon": 74.2404,
+  "label": "LoC, Nowshera sector, Rajouri",
+  "district": "Rajouri",
+  "incidents": 3,
+  "weight": 9.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2025,
+  "recent": 3,
+  "types": {
+   "infiltration_bid": 2,
+   "encounter": 1
+  },
+  "risk": 25.5
+ },
+ {
+  "lat": 33.5388,
+  "lon": 74.3683,
+  "label": "Thanamandi forest belt, Rajouri (joint Army-police operation)",
+  "district": "Rajouri",
+  "incidents": 3,
+  "weight": 7.0,
+  "killed": 0,
+  "first": 2021,
+  "last": 2024,
+  "recent": 3,
+  "types": {
+   "encounter": 3
+  },
+  "risk": 24.5
+ },
+ {
+  "lat": 33.2682,
+  "lon": 76.1702,
+  "label": "Cheerji village, Paddar valley (then Doda district)",
+  "district": "Kishtwar",
+  "incidents": 2,
+  "weight": 36.0,
+  "killed": 32,
+  "first": 2001,
+  "last": 2001,
+  "recent": 0,
+  "types": {
+   "massacre": 2
+  },
+  "risk": 24.0
+ },
+ {
+  "lat": 32.5314,
+  "lon": 75.4591,
+  "label": "Badnota village, Machedi area (Lohai Malhar belt)",
+  "district": "Kathua",
+  "incidents": 2,
+  "weight": 18.0,
+  "killed": 8,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "ambush": 1,
+   "encounter": 1
+  },
+  "risk": 23.0
+ },
+ {
+  "lat": 33.6501,
+  "lon": 74.2504,
+  "label": "Surankote town, Poonch district",
+  "district": "Poonch",
+  "incidents": 3,
+  "weight": 19.5,
+  "killed": 14,
+  "first": 2000,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "targeted_killing": 1,
+   "other": 1,
+   "ambush": 1
+  },
+  "risk": 22.8
+ },
+ {
+  "lat": 33.4433,
+  "lon": 74.2367,
+  "label": "Balnoi sector, Mendhar subdivision, Poonch (forward village hideout)",
+  "district": "Poonch",
+  "incidents": 3,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2026,
+  "recent": 3,
+  "types": {
+   "hideout_busted": 3
+  },
+  "risk": 22.5
+ },
+ {
+  "lat": 33.5955,
+  "lon": 74.3461,
+  "label": "Chamrer forest, near Dera Ki Gali",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 14.5,
+  "killed": 9,
+  "first": 2021,
+  "last": 2023,
+  "recent": 2,
+  "types": {
+   "encounter": 1,
+   "ambush": 1
+  },
+  "risk": 21.2
+ },
+ {
+  "lat": 32.97,
+  "lon": 75.42,
+  "label": "Lalon Galla village (Basantgarh area)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 36.0,
+  "killed": 35,
+  "first": 2006,
+  "last": 2006,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 21.0
+ },
+ {
+  "lat": 33.2625,
+  "lon": 75.458,
+  "label": "Desa forests, Doda",
+  "district": "Doda",
+  "incidents": 2,
+  "weight": 12.5,
+  "killed": 8,
+  "first": 2023,
+  "last": 2024,
+  "recent": 2,
+  "types": {
+   "encounter": 1,
+   "ambush": 1
+  },
+  "risk": 20.2
+ },
+ {
+  "lat": 33.5872,
+  "lon": 74.2528,
+  "label": "Nar Khas forest, Mendhar sub-division (firefight; two bodies recovered 16 Oct)",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 11.5,
+  "killed": 9,
+  "first": 2021,
+  "last": 2023,
+  "recent": 2,
+  "types": {
+   "encounter": 1,
+   "ambush": 1
+  },
+  "risk": 19.8
+ },
+ {
+  "lat": 32.6067,
+  "lon": 75.14,
+  "label": "Karole Krishana border out post, Hiranagar sector (IB)",
+  "district": "Samba",
+  "incidents": 3,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2014,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "infiltration_bid": 2,
+   "weapons_drop": 1
+  },
+  "risk": 18.5
+ },
+ {
+  "lat": 33.0912,
+  "lon": 74.876,
+  "label": "Prankote and Dakikote villages (then Udhampur district, now Reasi)",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 30.0,
+  "killed": 29,
+  "first": 1998,
+  "last": 1998,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 18.0
+ },
+ {
+  "lat": 32.9784,
+  "lon": 75.7186,
+  "label": "Bhaderwah area, Doda",
+  "district": "Doda",
+  "incidents": 2,
+  "weight": 7.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2024,
+  "recent": 2,
+  "types": {
+   "hideout_busted": 1,
+   "ambush": 1
+  },
+  "risk": 17.5
+ },
+ {
+  "lat": 33.2,
+  "lon": 75.7,
+  "label": "Bajaad village, Gandoh area (Sinoo dhok)",
+  "district": "Doda",
+  "incidents": 2,
+  "weight": 6.5,
+  "killed": 0,
+  "first": 2024,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 17.2
+ },
+ {
+  "lat": 33.365,
+  "lon": 74.58,
+  "label": "Dadal forest, Sunderbani sector (encounter after search launched 29 June)",
+  "district": "Rajouri",
+  "incidents": 2,
+  "weight": 6.0,
+  "killed": 2,
+  "first": 2021,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "encounter": 1,
+   "ambush": 1
+  },
+  "risk": 17.0
+ },
+ {
+  "lat": 32.7641,
+  "lon": 75.6036,
+  "label": "Chochru Gala heights, Basantgarh",
+  "district": "Udhampur",
+  "incidents": 2,
+  "weight": 6.0,
+  "killed": 4,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "encounter": 1,
+   "other": 1
+  },
+  "risk": 17.0
+ },
+ {
+  "lat": 32.9308,
+  "lon": 74.4077,
+  "label": "Battal village near Assan temple, Akhnoor sector (LoC side)",
+  "district": "Jammu",
+  "incidents": 2,
+  "weight": 6.0,
+  "killed": 1,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "ambush": 1,
+   "infiltration_bid": 1
+  },
+  "risk": 17.0
+ },
+ {
+  "lat": 32.8105,
+  "lon": 75.5515,
+  "label": "Khandara Top, Basantgarh area (near Kathua-Udhampur border)",
+  "district": "Kathua",
+  "incidents": 2,
+  "weight": 5.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 16.5
+ },
+ {
+  "lat": 33.3046,
+  "lon": 75.6807,
+  "label": "Keshwan forest near Kuntwara",
+  "district": "Kishtwar",
+  "incidents": 2,
+  "weight": 4.5,
+  "killed": 1,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 16.2
+ },
+ {
+  "lat": 32.6533,
+  "lon": 75.1533,
+  "label": "Hiranagar sector, International Border (Kathua district side)",
+  "district": "Kathua",
+  "incidents": 3,
+  "weight": 6.0,
+  "killed": 1,
+  "first": 2018,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 1,
+   "drone": 1,
+   "encounter": 1
+  },
+  "risk": 16.0
+ },
+ {
+  "lat": 33.3457,
+  "lon": 74.5468,
+  "label": "Gunda Khawas village, Budhal area",
+  "district": "Rajouri",
+  "incidents": 2,
+  "weight": 4.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 16.0
+ },
+ {
+  "lat": 32.7084,
+  "lon": 75.4706,
+  "label": "Sohan area, Udhampur",
+  "district": "Udhampur",
+  "incidents": 2,
+  "weight": 4.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 16.0
+ },
+ {
+  "lat": 33.6051,
+  "lon": 74.1414,
+  "label": "Mendhar town, Poonch (hideout)",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "hideout_busted": 1,
+   "infiltration_bid": 1
+  },
+  "risk": 15.5
+ },
+ {
+  "lat": 32.6068,
+  "lon": 74.7346,
+  "label": "RS Pura sector, International Border (exact village not reported)",
+  "district": "Jammu",
+  "incidents": 2,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "infiltration_bid": 2
+  },
+  "risk": 15.5
+ },
+ {
+  "lat": 33.51,
+  "lon": 74.31,
+  "label": "Swarni (Swari) village, about 15 km north of Rajouri town",
+  "district": "Rajouri",
+  "incidents": 2,
+  "weight": 10.0,
+  "killed": 8,
+  "first": 1997,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "massacre": 1,
+   "hideout_busted": 1
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 33.4921,
+  "lon": 74.4349,
+  "label": "Dharhal, Rajouri district",
+  "district": "Rajouri",
+  "incidents": 2,
+  "weight": 10.0,
+  "killed": 3,
+  "first": 2006,
+  "last": 2022,
+  "recent": 1,
+  "types": {
+   "encounter": 1,
+   "fidayeen": 1
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 33.3192,
+  "lon": 74.338,
+  "label": "Dhangri, Rajouri",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 16.0,
+  "killed": 7,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "targeted_killing": 1
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 33.7011,
+  "lon": 74.142,
+  "label": "Battal sector, Poonch",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "infiltration_bid": 1,
+   "hideout_busted": 1
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 32.6148,
+  "lon": 75.6033,
+  "label": "Billawar forest belt, Kathua (search after reports of suspected persons)",
+  "district": "Kathua",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "sighting_search": 2
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 32.74,
+  "lon": 75.4,
+  "label": "Rajbagh area (Jhathana and Ujh river belt), Kathua",
+  "district": "Kathua",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 2,
+  "types": {
+   "sighting_search": 2
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 33.295,
+  "lon": 75.79,
+  "label": "Mali Dana Top, Chatroo",
+  "district": "Kishtwar",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 2,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 15.0
+ },
+ {
+  "lat": 32.93,
+  "lon": 75.135,
+  "label": "Upper reaches of Udhampur district (specific forest/village not named in source)",
+  "district": "Udhampur",
+  "incidents": 2,
+  "weight": 7.0,
+  "killed": 0,
+  "first": 1999,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "encounter": 1,
+   "sighting_search": 1
+  },
+  "risk": 13.5
+ },
+ {
+  "lat": 33.7438,
+  "lon": 74.0468,
+  "label": "Chakkan-Da-Bagh, Poonch",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 7.0,
+  "killed": 5,
+  "first": 2013,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "cross_border": 1,
+   "ambush": 1
+  },
+  "risk": 13.5
+ },
+ {
+  "lat": 32.56,
+  "lon": 75.145,
+  "label": "Chamliyal area, Ramgarh sector (IB), Samba",
+  "district": "Samba",
+  "incidents": 2,
+  "weight": 7.0,
+  "killed": 0,
+  "first": 2016,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 2
+  },
+  "risk": 13.5
+ },
+ {
+  "lat": 33.6192,
+  "lon": 74.3972,
+  "label": "Sailan (Seyala) village, Surankote, house of Hassan Mohammad Sheikh",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 6.0,
+  "killed": 0,
+  "first": 1998,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "massacre": 1,
+   "encounter": 1
+  },
+  "risk": 13.0
+ },
+ {
+  "lat": 33.2561,
+  "lon": 74.9476,
+  "label": "Lancha, Gool tehsil",
+  "district": "Ramban",
+  "incidents": 2,
+  "weight": 5.0,
+  "killed": 0,
+  "first": 2007,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 1,
+   "hideout_busted": 1
+  },
+  "risk": 12.5
+ },
+ {
+  "lat": 33.25,
+  "lon": 75.78,
+  "label": "Ladder village (Kishtwar/Doda border area)",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 18.0,
+  "killed": 17,
+  "first": 2001,
+  "last": 2001,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 12.0
+ },
+ {
+  "lat": 33.313,
+  "lon": 74.857,
+  "label": "Mahore, southern Udhampur district (now Reasi), overnight gunbattle",
+  "district": "Reasi",
+  "incidents": 2,
+  "weight": 4.0,
+  "killed": 0,
+  "first": 2004,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "encounter": 1,
+   "hideout_busted": 1
+  },
+  "risk": 12.0
+ },
+ {
+  "lat": 33.19,
+  "lon": 75.76,
+  "label": "Sarthal forest area, bus hijacked en route Kishtwar-Jammu",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 17.0,
+  "killed": 16,
+  "first": 1993,
+  "last": 1993,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 11.5
+ },
+ {
+  "lat": 33.3508,
+  "lon": 75.7144,
+  "label": "Thakrai and Sarwan villages, Doda (two attacks)",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 17.0,
+  "killed": 16,
+  "first": 1998,
+  "last": 1998,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 11.5
+ },
+ {
+  "lat": 33.2012,
+  "lon": 75.6112,
+  "label": "Tantna village",
+  "district": "Doda",
+  "incidents": 2,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2020,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 11.5
+ },
+ {
+  "lat": 33.27,
+  "lon": 74.42,
+  "label": "Bajimaal (Bazi Mal) forests, Dharmsal belt",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 9.0,
+  "killed": 5,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 11.5
+ },
+ {
+  "lat": 32.839,
+  "lon": 74.9404,
+  "label": "Ban toll plaza, Jammu-Srinagar highway, Nagrota",
+  "district": "Jammu",
+  "incidents": 2,
+  "weight": 10.5,
+  "killed": 0,
+  "first": 2020,
+  "last": 2020,
+  "recent": 0,
+  "types": {
+   "encounter": 2
+  },
+  "risk": 11.2
+ },
+ {
+  "lat": 33.05,
+  "lon": 75.55,
+  "label": "Lihota, Doda (militant attack repulsed by VDC resistance)",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 16.0,
+  "killed": 15,
+  "first": 1999,
+  "last": 1999,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 11.0
+ },
+ {
+  "lat": 32.87,
+  "lon": 74.745,
+  "label": "Paragwal sector, Akhnoor (IB)",
+  "district": "Jammu",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2017,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "other": 1,
+   "infiltration_bid": 1
+  },
+  "risk": 11.0
+ },
+ {
+  "lat": 33.23,
+  "lon": 75.25,
+  "label": "Ind village, Gool area, police post attack (Udhampur district in some reports)",
+  "district": "Ramban",
+  "incidents": 1,
+  "weight": 14.5,
+  "killed": 11,
+  "first": 2003,
+  "last": 2003,
+  "recent": 0,
+  "types": {
+   "ambush": 1
+  },
+  "risk": 10.2
+ },
+ {
+  "lat": 33.3857,
+  "lon": 74.5102,
+  "label": "Kandi forest",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 6.5,
+  "killed": 5,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "IED": 1
+  },
+  "risk": 10.2
+ },
+ {
+  "lat": 33.655,
+  "lon": 74.36,
+  "label": "Muri Marha forest area, upper reaches of Sailan, Surankote tehsil",
+  "district": "Poonch",
+  "incidents": 2,
+  "weight": 8.0,
+  "killed": 1,
+  "first": 2010,
+  "last": 2019,
+  "recent": 0,
+  "types": {
+   "encounter": 1,
+   "infiltration_bid": 1
+  },
+  "risk": 10.0
+ },
+ {
+  "lat": 33.39,
+  "lon": 75.91,
+  "label": "Singhpora/Sonnar forest, Chatroo belt",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 5.5,
+  "killed": 1,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "grenade": 1
+  },
+  "risk": 9.8
+ },
+ {
+  "lat": 32.6859,
+  "lon": 75.0883,
+  "label": "Kathaar village, Arnia sector near the International Border",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 13.0,
+  "killed": 8,
+  "first": 2014,
+  "last": 2014,
+  "recent": 0,
+  "types": {
+   "fidayeen": 1
+  },
+  "risk": 9.5
+ },
+ {
+  "lat": 33.25,
+  "lon": 74.9,
+  "label": "Kalal belt, Nowshera sector, LoC (gunfight after suspicious movement)",
+  "district": "Rajouri",
+  "incidents": 2,
+  "weight": 7.0,
+  "killed": 1,
+  "first": 2019,
+  "last": 2020,
+  "recent": 0,
+  "types": {
+   "encounter": 1,
+   "infiltration_bid": 1
+  },
+  "risk": 9.5
+ },
+ {
+  "lat": 32.7606,
+  "lon": 74.8991,
+  "label": "Sidhra, near Tawi bridge, Jammu-Srinagar highway (truck intercepted)",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 5.0,
+  "killed": 0,
+  "first": 2022,
+  "last": 2022,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 9.5
+ },
+ {
+  "lat": 32.97,
+  "lon": 75.55,
+  "label": "Kog-Mandli village, Billawar",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 5.0,
+  "killed": 1,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 9.5
+ },
+ {
+  "lat": 33.36,
+  "lon": 75.78,
+  "label": "Singhpora, Chatroo",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 5.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 9.5
+ },
+ {
+  "lat": 33.1084,
+  "lon": 75.3772,
+  "label": "Akar / Assar forest near Patnitop (Op Assar), on Udhampur-Doda border",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 3.5,
+  "killed": 1,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.8
+ },
+ {
+  "lat": 32.8167,
+  "lon": 74.9167,
+  "label": "166 Field Regiment unit, Nagrota army base",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 11.0,
+  "killed": 7,
+  "first": 2016,
+  "last": 2016,
+  "recent": 0,
+  "types": {
+   "fidayeen": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 33.3247,
+  "lon": 74.3939,
+  "label": "Danna village, Thanamandi (cordon and search; another report names Karyote Kalyas village)",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 1,
+  "first": 2021,
+  "last": 2021,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 33.8,
+  "lon": 74.25,
+  "label": "Balakote, Poonch LoC border fence",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 33.3522,
+  "lon": 74.6976,
+  "label": "Gali Sohab, Tuli, Chassana",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 32.8759,
+  "lon": 75.5178,
+  "label": "Dudu-Basantgarh forest area",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 33.37,
+  "lon": 75.93,
+  "label": "Chatroo forested area",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 32.88,
+  "lon": 75.24,
+  "label": "Cave in forest, Basantgarh/Ramnagar/Majalta belt (location disputed in reports)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.5
+ },
+ {
+  "lat": 33.2597,
+  "lon": 74.5881,
+  "label": "Gunda (Gundha) village, Khawas tehsil",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 2.5,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "targeted_killing": 1
+  },
+  "risk": 8.2
+ },
+ {
+  "lat": 33.37,
+  "lon": 74.27,
+  "label": "Dassal Gujran forests, Rajouri",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 33.33,
+  "lon": 74.37,
+  "label": "Kunda Tope village, about 2 km from Shahdara Sharief, Rajouri",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 1,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "targeted_killing": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.6,
+  "lon": 74.95,
+  "label": "Khoara border post, Samba (IB fence)",
+  "district": "Samba",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.8449,
+  "lon": 75.151,
+  "label": "Chill village, Dudu-Basantgarh area (also reported as Cheel, Ramnagar)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 1,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "ambush": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.98,
+  "lon": 75.54,
+  "label": "Ramkot area (Panjtirthi belt), Kathua",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.5754,
+  "lon": 75.4954,
+  "label": "Panjtirthi area, near temple (12-day Kathua operation)",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.9065,
+  "lon": 75.6301,
+  "label": "Kanji, Seoj Dhar forest (Dudu-Basantgarh/Doda border)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.84,
+  "lon": 75.1,
+  "label": "Soan village, Majalta",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 1,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 32.7257,
+  "lon": 75.4955,
+  "label": "Parhetar area, Billawar",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 33.38,
+  "lon": 74.62,
+  "label": "Turkandi area, LoC, Rajouri sector",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 8.0
+ },
+ {
+  "lat": 33.0224,
+  "lon": 75.2429,
+  "label": "Narsoo nallah, Jammu-Srinagar highway (BSF convoy)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 9.5,
+  "killed": 2,
+  "first": 2015,
+  "last": 2015,
+  "recent": 0,
+  "types": {
+   "ambush": 1
+  },
+  "risk": 7.8
+ },
+ {
+  "lat": 33.3997,
+  "lon": 75.6442,
+  "label": "Chhatru forest belt (Kalaban area), Kishtwar",
+  "district": "Kishtwar",
+  "incidents": 1,
+  "weight": 1.5,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 7.8
+ },
+ {
+  "lat": 33.16,
+  "lon": 75.22,
+  "label": "Nashri, roadside eatery on the Jammu-Srinagar highway (arms collected from drone drop at Vijaypur, Samba)",
+  "district": "Ramban",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2021,
+  "last": 2021,
+  "recent": 1,
+  "types": {
+   "weapons_drop": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.3845,
+  "lon": 74.9075,
+  "label": "Tukson (Tuksan) Dhok village",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2022,
+  "last": 2022,
+  "recent": 1,
+  "types": {
+   "other": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.44,
+  "lon": 74.15,
+  "label": "Tavi and Upper Gursai forest, Mendhar",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.5754,
+  "lon": 75.0369,
+  "label": "Rakh Barotia village, Vijaypur, Samba (near International Border)",
+  "district": "Samba",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2023,
+  "last": 2023,
+  "recent": 1,
+  "types": {
+   "weapons_drop": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.0243,
+  "lon": 75.9918,
+  "label": "Village in Gandoh area, Bhaderwah sector (village not named)",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.4851,
+  "lon": 74.3971,
+  "label": "Sagrawat forest, Darhal area, Rajouri",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.3154,
+  "lon": 74.8046,
+  "label": "Shikari area, Chassana",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.2169,
+  "lon": 74.9553,
+  "label": "Lapri area, Mahore tehsil, Reasi",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2024,
+  "last": 2024,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.12,
+  "lon": 75.19,
+  "label": "Simbli Shajroo area, Mahore tehsil, Reasi",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.5552,
+  "lon": 75.3638,
+  "label": "Saniyal (Sanyal) village, Hiranagar border belt",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.0255,
+  "lon": 75.6931,
+  "label": "Bhalra forest area, Bhaderwah, Doda",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.6639,
+  "lon": 74.3094,
+  "label": "Sarabara, near Sangla top, Poonch",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.7225,
+  "lon": 75.1751,
+  "label": "Majalta forest belt, Udhampur",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "sighting_search": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.92,
+  "lon": 75.21,
+  "label": "Jopher village, Ramnagar (Marta forest area followed)",
+  "district": "Udhampur",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.708,
+  "lon": 74.2871,
+  "label": "Hari village, Surankote, Poonch (natural-cave hideout)",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.35,
+  "lon": 74.29,
+  "label": "Darra Barachara village, Thanamandi area, Rajouri",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.6,
+  "lon": 75.1,
+  "label": "Dhar road area, Samba",
+  "district": "Samba",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "sighting_search": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.06,
+  "lon": 75.62,
+  "label": "Gandoh area, Doda",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2025,
+  "last": 2025,
+  "recent": 1,
+  "types": {
+   "sighting_search": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.7727,
+  "lon": 74.293,
+  "label": "Garang forest, Loran",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.1266,
+  "lon": 75.8469,
+  "label": "Katasoo and Donadi, Thathri",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "sighting_search": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.5079,
+  "lon": 74.9642,
+  "label": "Forward villages, Ramgarh sector, near International Border",
+  "district": "Samba",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "drone": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.67,
+  "lon": 74.2,
+  "label": "Sawjian forest, Sawjian sector, Mandi (Poonch)",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 33.7,
+  "lon": 74.1,
+  "label": "Draba area, Poonch (joint RR, SOG and CRPF operation)",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2026,
+  "last": 2026,
+  "recent": 1,
+  "types": {
+   "weapons_drop": 1
+  },
+  "risk": 7.5
+ },
+ {
+  "lat": 32.7984,
+  "lon": 74.6036,
+  "label": "Pargwal sector, Akhnoor (IB)",
+  "district": "Jammu",
+  "incidents": 2,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2010,
+  "last": 2011,
+  "recent": 0,
+  "types": {
+   "infiltration_bid": 2
+  },
+  "risk": 7.0
+ },
+ {
+  "lat": 33.0998,
+  "lon": 75.628,
+  "label": "Batholi village, Gandoh",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 7.0,
+  "killed": 6,
+  "first": 1994,
+  "last": 1994,
+  "recent": 0,
+  "types": {
+   "massacre": 1
+  },
+  "risk": 6.5
+ },
+ {
+  "lat": 33.1829,
+  "lon": 74.8205,
+  "label": "Sani Top, Arnas area",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 6.5,
+  "killed": 3,
+  "first": 2008,
+  "last": 2008,
+  "recent": 0,
+  "types": {
+   "grenade": 1
+  },
+  "risk": 6.2
+ },
+ {
+  "lat": 32.9925,
+  "lon": 74.9318,
+  "label": "Kakriyal area, near a house in cordon-and-search zone (Jhajjar Kotli forest belt)",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 6.0,
+  "killed": 0,
+  "first": 2018,
+  "last": 2018,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 6.0
+ },
+ {
+  "lat": 33.1227,
+  "lon": 75.321,
+  "label": "Batote town, house standoff on NH-244",
+  "district": "Ramban",
+  "incidents": 1,
+  "weight": 6.0,
+  "killed": 1,
+  "first": 2019,
+  "last": 2019,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 6.0
+ },
+ {
+  "lat": 33.6998,
+  "lon": 74.4145,
+  "label": "Hill Kaka, Surankote area (Operation Sarp Vinash)",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 5.0,
+  "killed": 4,
+  "first": 2003,
+  "last": 2003,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 5.5
+ },
+ {
+  "lat": 33.0273,
+  "lon": 74.9631,
+  "label": "Kund forest, under Mahore police station, Reasi district",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 5.0,
+  "killed": 0,
+  "first": 2009,
+  "last": 2009,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 5.5
+ },
+ {
+  "lat": 32.8,
+  "lon": 75.52,
+  "label": "Satrota village, Billawar tehsil",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 4.0,
+  "killed": 3,
+  "first": 2003,
+  "last": 2003,
+  "recent": 0,
+  "types": {
+   "targeted_killing": 1
+  },
+  "risk": 5.0
+ },
+ {
+  "lat": 33.4,
+  "lon": 74.25,
+  "label": "Upper Panghai forests, Thannamandi (later Kalas Danna area, 19 Aug)",
+  "district": "Rajouri",
+  "incidents": 1,
+  "weight": 4.0,
+  "killed": 1,
+  "first": 2007,
+  "last": 2007,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 5.0
+ },
+ {
+  "lat": 33.0954,
+  "lon": 75.0525,
+  "label": "Pathria, Mahore area",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 4.0,
+  "killed": 0,
+  "first": 2009,
+  "last": 2009,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 5.0
+ },
+ {
+  "lat": 32.87,
+  "lon": 74.82,
+  "label": "GREF camp near Batla (Battal), Akhnoor sector, near LoC",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 4.0,
+  "killed": 3,
+  "first": 2017,
+  "last": 2017,
+  "recent": 0,
+  "types": {
+   "other": 1
+  },
+  "risk": 5.0
+ },
+ {
+  "lat": 33.3017,
+  "lon": 74.9029,
+  "label": "Kalwa forest area",
+  "district": "Reasi",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 0,
+  "first": 2009,
+  "last": 2009,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 4.5
+ },
+ {
+  "lat": 33.47,
+  "lon": 74.22,
+  "label": "Mankote area, Krishna Ghati sector, LoC between Chhatri and Atma posts",
+  "district": "Poonch",
+  "incidents": 1,
+  "weight": 3.0,
+  "killed": 2,
+  "first": 2013,
+  "last": 2013,
+  "recent": 0,
+  "types": {
+   "cross_border": 1
+  },
+  "risk": 4.5
+ },
+ {
+  "lat": 33.2873,
+  "lon": 75.4487,
+  "label": "Malan village, Doda district",
+  "district": "Doda",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2002,
+  "last": 2002,
+  "recent": 0,
+  "types": {
+   "encounter": 1
+  },
+  "risk": 4.0
+ },
+ {
+  "lat": 32.62,
+  "lon": 75.18,
+  "label": "Bobiya, International Border, Kathua",
+  "district": "Kathua",
+  "incidents": 1,
+  "weight": 2.0,
+  "killed": 0,
+  "first": 2016,
+  "last": 2016,
+  "recent": 0,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 4.0
+ },
+ {
+  "lat": 32.7514,
+  "lon": 74.8235,
+  "label": "Border near R.S. Pura, Jammu (IB)",
+  "district": "Jammu",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2010,
+  "last": 2010,
+  "recent": 0,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 3.5
+ },
+ {
+  "lat": 33.4,
+  "lon": 75.22,
+  "label": "Pulsar village, Bhimdassa locality, Gool area",
+  "district": "Ramban",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2012,
+  "last": 2012,
+  "recent": 0,
+  "types": {
+   "hideout_busted": 1
+  },
+  "risk": 3.5
+ },
+ {
+  "lat": 32.56,
+  "lon": 74.98,
+  "label": "Regal village, Samba sector, IB (cross-border tunnel ~150-160 m detected)",
+  "district": "Samba",
+  "incidents": 1,
+  "weight": 1.0,
+  "killed": 0,
+  "first": 2020,
+  "last": 2020,
+  "recent": 0,
+  "types": {
+   "infiltration_bid": 1
+  },
+  "risk": 3.5
+ }
+]

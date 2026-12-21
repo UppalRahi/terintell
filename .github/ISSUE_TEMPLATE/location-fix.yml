@@ -1,0 +1,18 @@
+name: Fix a wrong location
+description: An incident is shown at the wrong place on the map
+labels: [data-report]
+body:
+  - type: input
+    id: incident
+    attributes: { label: Incident (date and place as shown on the map) }
+    validations: { required: true }
+  - type: input
+    id: correct
+    attributes: { label: Correct place, placeholder: "Qasim Nagar, near Bathindi, Jammu" }
+    validations: { required: true }
+  - type: input
+    id: coords
+    attributes: { label: Correct coordinates if known, placeholder: "32.7238, 74.8643 (Google Maps pin)" }
+  - type: textarea
+    id: sources
+    attributes: { label: Source showing the correct location }

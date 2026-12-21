@@ -1,0 +1,20 @@
+name: Report a missing incident
+description: An attack, encounter, infiltration bid, hideout or drone drop that is not on the map
+labels: [data-report]
+body:
+  - type: input
+    id: date
+    attributes: { label: Date, placeholder: "2024-10-28" }
+    validations: { required: true }
+  - type: input
+    id: place
+    attributes: { label: Place (village / area, tehsil, district), placeholder: "Jogwan / Battal near Asan temple, Khour, Jammu" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Source links (news reports), description: Needed for the record to be accepted }
+    validations: { required: true }

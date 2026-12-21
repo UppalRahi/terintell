@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TerIntell — Jammu Region Terror Incident Atlas</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<style>
+:root{--bg:#f5f5f7;--card:rgba(255,255,255,.82);--ink:#1d1d1f;--sub:#6e6e73;--line:rgba(0,0,0,.08);--acc:#0071e3;--red:#d70015}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;color:var(--ink);background:var(--bg)}
+#map{position:absolute;inset:0 0 0 380px}
+#side{position:absolute;top:0;left:0;bottom:0;width:380px;overflow-y:auto;background:var(--bg);border-right:1px solid var(--line);padding:22px 20px 40px}
+h1{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0}
+.sub{color:var(--sub);font-size:13px;margin:4px 0 18px;line-height:1.4}
+.grp{background:#fff;border-radius:14px;padding:14px 14px 12px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.grp h3{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--sub);margin:0 0 10px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kpi .v{font-size:24px;font-weight:700;letter-spacing:-.02em}.kpi .l{font-size:11px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;padding:5px 10px;border-radius:999px;background:#f0f0f2;border:1px solid transparent;cursor:pointer;user-select:none;color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff}
+.seg{display:flex;background:#f0f0f2;border-radius:9px;padding:2px}
+.seg button{flex:1;border:0;background:transparent;padding:6px 8px;font-size:12px;border-radius:7px;cursor:pointer;color:var(--ink)}
+.seg button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.range{display:flex;gap:8px;align-items:center;font-size:13px}
+.range input{flex:1;accent-color:var(--acc)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:13px}
+.hs{display:flex;gap:10px;align-items:center;padding:8px 4px;border-top:1px solid var(--line);cursor:pointer;font-size:13px}
+.hs:first-of-type{border-top:0}.hs:hover{background:#fafafa}
+.rank{width:22px;height:22px;border-radius:7px;background:var(--ink);color:#fff;font-size:11px;display:grid;place-items:center;flex:none}
+.hs .m{color:var(--sub);font-size:11px}
+.bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#ff9f0a,#d70015)}
+.leaflet-popup-content-wrapper{border-radius:14px}
+.pop{font-size:13px;line-height:1.45;max-width:320px}
+.pop .t{font-weight:700;font-size:14px}.pop .d{color:var(--sub);font-size:12px;margin-bottom:6px}
+.pop .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:6px;background:#f0f0f2;margin:0 4px 4px 0}
+.pop .cas{display:flex;gap:10px;margin:6px 0;font-size:12px}.pop .cas b{font-size:15px}
+.pop a{color:var(--acc);font-size:11px;word-break:break-all}
+.legend{background:#fff;padding:8px 12px;border-radius:10px;font-size:11px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.lg{width:160px;height:8px;border-radius:4px;background:linear-gradient(90deg,#2b83ba,#abdda4,#ffffbf,#fdae61,#d7191c);margin:4px 0}
+.note{font-size:11px;color:var(--sub);line-height:1.45}
+</style>
+</head>
+<body>
+<div id="side">
+  <h1>Jammu Region Terror Atlas</h1>
+  <div class="sub">Open-source incident dataset across the Dogri-speaking belt and adjoining corridors, 1990 to present. Each point links to public sources.</div>
+  <div class="grp"><h3>In view</h3><div class="kpis">
+    <div class="kpi"><div class="v" id="kInc">0</div><div class="l">Incidents</div></div>
+    <div class="kpi"><div class="v" id="kCiv">0</div><div class="l">Civilians killed</div></div>
+    <div class="kpi"><div class="v" id="kSec">0</div><div class="l">Security forces killed</div></div>
+    <div class="kpi"><div class="v" id="kTer">0</div><div class="l">Militants killed</div></div>
+  </div></div>
+  <div class="grp"><h3>Current alert zones (last 24 months)</h3><div id="alertList"></div>
+    <div class="note" style="margin-top:8px">Areas with recent militant activity, by 10 km zone. Based on reported incidents only; absence from the list does not mean an area is safe.</div></div>
+  <div class="grp"><h3>Near me</h3>
+    <button id="btnNear" style="width:100%;border:0;background:var(--ink);color:#fff;border-radius:10px;padding:9px;font-size:13px;cursor:pointer">Check incidents within 15 km of my location</button>
+    <div id="nearOut" class="note" style="margin-top:8px"></div></div>
+  <div class="grp"><h3>Latest reported incidents</h3><div id="recentList"></div></div>
+  <div class="grp"><h3>If you see something</h3><div class="note">Emergency: <b>112</b> (all-India) or <b>100</b> (Police). Report suspicious movement, unattended objects or unknown people seeking shelter or food in forest villages to the nearest police station or army post. Follow official J&amp;K Police and district administration advisories.</div></div>
+  <div class="grp"><h3>Layer</h3>
+    <div class="seg" id="segW"><button data-v="w" class="on">Casualty-weighted</button><button data-v="f">Frequency</button></div>
+    <div class="row"><span>Heatmap</span><input type="checkbox" id="cHeat" checked></div>
+    <div class="row"><span>Incident markers</span><input type="checkbox" id="cMark" checked></div>
+  </div>
+  <div class="grp"><h3>Period</h3>
+    <div class="range"><span id="y0l">1990</span><input type="range" id="y0" min="1990" max="2026" value="1990"></div>
+    <div class="range" style="margin-top:6px"><span id="y1l">2026</span><input type="range" id="y1" min="1990" max="2026" value="2026"></div>
+    <div class="chips" style="margin-top:10px" id="eras"></div>
+  </div>
+  <div class="grp"><h3>Incident type</h3><div class="chips" id="fType"></div></div>
+  <div class="grp"><h3>Target</h3><div class="chips" id="fTarget"></div></div>
+  <div class="grp"><h3>District</h3><div class="chips" id="fDist"></div></div>
+  <div class="grp"><h3>Most prone areas (composite risk)</h3><div id="hsList"></div>
+    <div class="note" style="margin-top:8px">Risk = 0.5 x casualty weight + 3 x incidents + 4 x incidents since 2021, per 5 km cell.</div></div>
+  <div class="note">Data compiled from public news archives, SATP and reference lists. Coordinates carry a precision label; points marked "town" or "district" are approximate. For research and situational awareness.</div>
+</div>
+<div id="map"></div>
+<script>
+const DATA = /*__DATA__*/null, HOT = /*__HOTSPOTS__*/null, STATS = /*__STATS__*/null;
+const map = L.map('map',{zoomControl:true}).setView([33.0,75.0],9);
+const esriTopo = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles &copy; Esri',maxZoom:19}).addTo(map);
+const esriStreet = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles &copy; Esri',maxZoom:19});
+const sat = L.layerGroup([L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri',maxZoom:19}),L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19})]);
+const topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{attribution:'OpenTopoMap',maxZoom:17});
+L.control.layers({'Topographic':esriTopo,'Streets':esriStreet,'Satellite + labels':sat,'Terrain (relief)':topo},{},{collapsed:false}).addTo(map);
+const legend = L.control({position:'bottomright'});
+legend.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.innerHTML='Intensity<div class="lg"></div><span style="float:left">Low</span><span style="float:right">High</span><div style="clear:both;margin-top:8px;display:flex;gap:10px;align-items:center"><span style="width:12px;height:12px;border-radius:50%;background:#d70015;border:1.5px solid #fff;box-shadow:0 0 0 1px #ccc"></span>Verified location<span style="width:12px;height:12px;border-radius:50%;border:2px dashed #d70015;background:rgba(215,0,21,.15)"></span>Approximate</div>';return d};legend.addTo(map);
+
+const st = {w:true,heat:true,mark:true,y0:1990,y1:2026,type:new Set(),target:new Set(),dist:new Set()};
+const uniq = k => [...new Set(DATA.map(d=>d[k]))].filter(Boolean).sort();
+function chips(id,vals,set){const el=document.getElementById(id);vals.forEach(v=>{const c=document.createElement('span');c.className='chip';c.textContent=v.replace(/_/g,' ');c.onclick=()=>{set.has(v)?set.delete(v):set.add(v);c.classList.toggle('on');render()};el.appendChild(c)})}
+chips('fType',uniq('incident_type'),st.type);chips('fTarget',uniq('target'),st.target);chips('fDist',uniq('district'),st.dist);
+[['1990s',1990,1999],['2000s',2000,2009],['2010s',2010,2020],['2021+',2021,2026],['All',1990,2026]].forEach(([n,a,b])=>{const c=document.createElement('span');c.className='chip';c.textContent=n;c.onclick=()=>{y0.value=a;y1.value=b;upd()};eras.appendChild(c)});
+const y0=document.getElementById('y0'),y1=document.getElementById('y1');
+function upd(){st.y0=Math.min(+y0.value,+y1.value);st.y1=Math.max(+y0.value,+y1.value);y0l.textContent=st.y0;y1l.textContent=st.y1;render()}
+y0.oninput=upd;y1.oninput=upd;
+document.querySelectorAll('#segW button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#segW button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st.w=b.dataset.v==='w';render()});
+cHeat.onchange=e=>{st.heat=e.target.checked;render()};cMark.onchange=e=>{st.mark=e.target.checked;render()};
+
+let heat=null;const cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);
+const col={massacre:'#d70015',ambush:'#ff3b30',fidayeen:'#af52de',IED:'#ff9f0a',grenade:'#ffcc00',encounter:'#0071e3',targeted_killing:'#ff2d55',infiltration_bid:'#34c759',cross_border:'#8e8e93',drone:'#5ac8fa',hideout_busted:'#a2845e',sighting_search:'#30b0c7',weapons_drop:'#5856d6',other:'#636366'};
+const n=v=>v==null?'–':v;
+function pop(d){return `<div class="pop"><div class="t">${d.place||d.district}</div><div class="d">${d.date} · ${d.tehsil?d.tehsil+', ':''}${d.district} · location: ${d.geo_precision}${d.geo_source==='osm'?' (OpenStreetMap verified)':d.geo_source==='manual'?' (manually verified)':' (approximate)'}</div>
+<span class="tag">${d.incident_type.replace(/_/g,' ')}</span><span class="tag">${d.target}</span>${d.terrorist_org?`<span class="tag">${d.terrorist_org}</span>`:''}<span class="tag">confidence: ${d.confidence}</span>
+<div class="cas"><div><b>${n(d.killed_civilians)}</b> civ</div><div><b>${n(d.killed_security)}</b> SF</div><div><b>${n(d.killed_terrorists)}</b> militants</div><div><b>${n(d.injured)}</b> injured</div></div>
+<div>${d.summary}</div>${d.terrorist_names.length?`<div style="margin-top:6px"><b>Named militants:</b> ${d.terrorist_names.join(', ')}</div>`:''}
+${d.victims_notes?`<div style="margin-top:6px"><b>Victims:</b> ${d.victims_notes}</div>`:''}
+<div style="margin-top:6px">${d.sources.slice(0,4).map(s=>`<a href="${s}" target="_blank" rel="noopener">${s.replace(/^https?:\/\/(www\.)?/,'').slice(0,60)}</a>`).join('<br>')}</div></div>`}
+function render(){
+  const f=DATA.filter(d=>d.year>=st.y0&&d.year<=st.y1&&(!st.type.size||st.type.has(d.incident_type))&&(!st.target.size||st.target.has(d.target))&&(!st.dist.size||st.dist.has(d.district)));
+  kInc.textContent=f.length;const s=k=>f.reduce((a,d)=>a+(d[k]||0),0);kCiv.textContent=s('killed_civilians');kSec.textContent=s('killed_security');kTer.textContent=s('killed_terrorists');
+  if(heat)map.removeLayer(heat);
+  if(st.heat){const mx=st.w?20:3;heat=L.heatLayer(f.map(d=>[d.lat,d.lon,st.w?d.weight:1]),{radius:28,blur:22,maxZoom:11,max:mx,gradient:{0.2:'#2b83ba',0.4:'#abdda4',0.6:'#ffffbf',0.8:'#fdae61',1:'#d7191c'}}).addTo(map)}
+  cluster.clearLayers();
+  if(st.mark)f.forEach(d=>{const r=4+Math.min(10,Math.sqrt(d.weight)*1.6);const v=d.geo_source!=='agent'&&(d.geo_precision==='exact'||d.geo_precision==='village');const c=col[d.incident_type]||'#636366';cluster.addLayer(L.circleMarker([d.lat,d.lon],v?{radius:r,color:'#fff',weight:1.2,fillColor:c,fillOpacity:.92}:{radius:r,color:c,weight:2,dashArray:'3 2',fillColor:c,fillOpacity:.15}).bindPopup(pop(d),{maxWidth:340}))});
+}
+const mxr=HOT.length?HOT[0].risk:1;
+hsList.innerHTML=HOT.slice(0,15).map((h,i)=>`<div class="hs" data-i="${i}"><div class="rank">${i+1}</div><div style="flex:1"><div><b>${h.label}</b> <span class="m">${h.district}</span></div><div class="m">${h.incidents} incidents · ${h.killed} killed · ${h.first}–${h.last}${h.recent?` · ${h.recent} since 2021`:''}</div><div class="bar" style="width:${Math.max(8,h.risk/mxr*100)}%"></div></div></div>`).join('');
+document.querySelectorAll('.hs').forEach(e=>e.onclick=()=>{const h=HOT[+e.dataset.i];map.flyTo([h.lat,h.lon],12)});
+render();
+
+// ---- citizen features
+const NOW=new Date(), cut=new Date(NOW); cut.setMonth(cut.getMonth()-24);
+const dt=d=>new Date(d.date.length>=10?d.date:d.date+'-01');
+const recent=DATA.filter(d=>dt(d)>=cut);
+const zones={};recent.forEach(d=>{const k=Math.round(d.lat*10)+'_'+Math.round(d.lon*10);(zones[k]=zones[k]||[]).push(d)});
+const zl=Object.values(zones).map(z=>{z.sort((a,b)=>dt(b)-dt(a));return{n:z.length,last:z[0],lat:z.reduce((a,d)=>a+d.lat,0)/z.length,lon:z.reduce((a,d)=>a+d.lon,0)/z.length,k:z.reduce((a,d)=>a+(d.killed_civilians||0)+(d.killed_security||0),0),types:[...new Set(z.map(d=>d.incident_type.replace(/_/g,' ')))].slice(0,3).join(', ')}}).sort((a,b)=>b.n-a.n||dt(b.last)-dt(a.last));
+const lvl=z=>z.n>=3?['High','#d70015']:z.n==2?['Elevated','#ff9f0a']:['Watch','#8e8e93'];
+alertList.innerHTML=zl.slice(0,12).map((z,i)=>{const[l,c]=lvl(z);return `<div class="hs" data-z="${i}"><div class="rank" style="background:${c};width:auto;padding:0 7px">${l}</div><div style="flex:1"><div><b>${z.last.place.split(',')[0].slice(0,38)}</b> <span class="m">${z.last.district}</span></div><div class="m">${z.n} incident${z.n>1?'s':''} · last ${z.last.date} · ${z.types}${z.k?` · ${z.k} killed`:''}</div></div></div>`}).join('')||'<div class="note">No incidents in the last 24 months in the dataset.</div>';
+document.querySelectorAll('[data-z]').forEach(e=>e.onclick=()=>{const z=zl[+e.dataset.z];map.flyTo([z.lat,z.lon],11)});
+const zoneLayer=L.layerGroup(zl.map(z=>{const[l,c]=lvl(z);return L.circle([z.lat,z.lon],{radius:7000,color:c,weight:1.5,fillColor:c,fillOpacity:.08,dashArray:'4 4'}).bindTooltip(`${l} alert: ${z.n} incident(s) since ${cut.toISOString().slice(0,7)}`)})).addTo(map);
+const rl=[...DATA].sort((a,b)=>dt(b)-dt(a)).slice(0,10);
+recentList.innerHTML=rl.map((d,i)=>`<div class="hs" data-r="${i}"><div style="flex:1"><div><b>${(d.place||d.district).split(',')[0].slice(0,40)}</b> <span class="m">${d.district}</span></div><div class="m">${d.date} · ${d.incident_type.replace(/_/g,' ')} · ${d.target}</div></div></div>`).join('');
+document.querySelectorAll('[data-r]').forEach(e=>e.onclick=()=>{const d=rl[+e.dataset.r];map.flyTo([d.lat,d.lon],12)});
+const hav=(a,b,c,d)=>{const R=6371,r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+btnNear.onclick=()=>{nearOut.textContent='Locating...';navigator.geolocation.getCurrentPosition(p=>{const{latitude:a,longitude:b}=p.coords;
+  const near=DATA.map(d=>({d,km:hav(a,b,d.lat,d.lon)})).filter(x=>x.km<=15).sort((x,y)=>dt(y.d)-dt(x.d));
+  const r5=near.filter(x=>dt(x.d)>=new Date(NOW.getFullYear()-5,NOW.getMonth()));
+  L.circle([a,b],{radius:15000,color:'#0071e3',weight:1.5,fillOpacity:.05}).addTo(map);L.circleMarker([a,b],{radius:7,color:'#fff',fillColor:'#0071e3',fillOpacity:1}).addTo(map);map.flyTo([a,b],10);
+  nearOut.innerHTML=near.length?`<b>${near.length}</b> reported incidents within 15 km since 1990, <b>${r5.length}</b> in the last 5 years. Most recent: ${near[0].d.date}, ${near[0].d.place.split(',')[0]} (${near[0].km.toFixed(1)} km).`:'No reported incidents within 15 km in this dataset.'},()=>{nearOut.textContent='Location permission denied or unavailable.'})};
+</script>
+</body>
+</html>

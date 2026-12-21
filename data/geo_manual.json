@@ -1,0 +1,20 @@
+{
+ "Battal village near Assan temple, Akhnoor sector (LoC side)|Jammu": {
+  "lat": 32.9309,
+  "lon": 74.4092,
+  "precision": "village",
+  "note": "Battal / Asan temple, Jogwan area, Khour tehsil (GeoNames Battal 32.9307,74.4063; Asan 32.9311,74.4120)"
+ },
+ "Keri Battal, LoC, Akhnoor sector|Jammu": {
+  "lat": 32.9307,
+  "lon": 74.4063,
+  "precision": "town",
+  "note": "Keri-Battal LoC belt, Khour; exact post not reported"
+ },
+ "Jogwan / Battal village near Asan temple, Khour (Akhnoor sector)|Jammu": {
+  "lat": 32.9309,
+  "lon": 74.4092,
+  "precision": "village",
+  "note": "Battal / Asan temple, Jogwan area, Khour tehsil (GeoNames Battal 32.9307,74.4063; Asan 32.9311,74.4120)"
+ }
+}

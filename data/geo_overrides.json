@@ -1,0 +1,6807 @@
+{
+ "Sarthal forest area, bus hijacked en route Kishtwar-Jammu|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.19,
+   75.76
+  ],
+  "moved_km": 13.5,
+  "cands": [
+   "Sarthal",
+   "bus hijacked Kishtwar-Jammu"
+  ]
+ },
+ "Chapnari (Champnagri), returning wedding party|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.13,
+   75.55
+  ],
+  "moved_km": 5.5,
+  "cands": [
+   "Chapnari",
+   "Champnagri",
+   "returning wedding party"
+  ]
+ },
+ "Thakrai and Sarwan villages|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.09,
+   75.49
+  ],
+  "moved_km": 12.1,
+  "cands": [
+   "Thakrai",
+   "Sarwan"
+  ]
+ },
+ "Ladder village (Kishtwar/Doda border area)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.25,
+   75.78
+  ],
+  "moved_km": 6.8,
+  "cands": [
+   "Ladder",
+   "Kishtwar",
+   "Doda border"
+  ]
+ },
+ "Kulhand and Tharwa (Thawa) hamlets, seven hamlets raided|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.11,
+   75.65
+  ],
+  "moved_km": 10.7,
+  "cands": [
+   "Kulhand",
+   "Tharwa",
+   "Thawa",
+   "seven raided"
+  ]
+ },
+ "Batote town, house standoff on NH-244|Ramban": {
+  "hit": {
+   "lat": 33.1227262,
+   "lon": 75.3210211,
+   "name": "Batote, Ramban, Ramban district, Jammu and Kashmir, 182143, India",
+   "type": "town",
+   "query": "Batote",
+   "precision": "town"
+  },
+  "orig": [
+   33.15,
+   75.31
+  ],
+  "moved_km": 3.2,
+  "cands": [
+   "Batote",
+   "house standoff NH"
+  ]
+ },
+ "Chattergalla pass, joint RR-police checkpost on Bhaderwah-Pathankot road|Doda": {
+  "hit": {
+   "lat": 32.9783699,
+   "lon": 75.7185638,
+   "name": "Bhaderwah, Doda, Jammu and Kashmir, 182222, India",
+   "type": "town",
+   "query": "Bhaderwah",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.98,
+   75.72
+  ],
+  "moved_km": 0.2,
+  "cands": [
+   "Chattergalla pass",
+   "joint RR-police checkpost Bhaderwah-Pathankot"
+  ]
+ },
+ "Bajaad village, Gandoh area (Sinoo dhok)|Doda": {
+  "hit": {
+   "lat": 33.0242451,
+   "lon": 75.991841,
+   "name": "Gandoh, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Gandoh",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.2,
+   75.7
+  ],
+  "moved_km": 33.5,
+  "cands": [
+   "Bajaad",
+   "Gandoh",
+   "Sinoo dhok"
+  ]
+ },
+ "Desa forest, Dhari Gote Urarbagi (about 55 km from Doda town)|Doda": {
+  "hit": {
+   "lat": 33.2624865,
+   "lon": 75.458005,
+   "name": "Lidar Nala, Panjan, Doda, Jammu and Kashmir, India",
+   "type": "river",
+   "query": "Desa",
+   "precision": "village"
+  },
+  "orig": [
+   33.13,
+   75.55
+  ],
+  "moved_km": 17.0,
+  "cands": [
+   "Desa",
+   "Dhari Gote Urarbagi",
+   "about km from Doda"
+  ]
+ },
+ "Chatroo area, Pingnal Dugadda forest (upper Naidgam)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   75.93
+  ],
+  "moved_km": 16.3,
+  "cands": [
+   "Chatroo",
+   "Pingnal Dugadda",
+   "Naidgam"
+  ]
+ },
+ "Keshwan forest near Kuntwara|Kishtwar": {
+  "hit": {
+   "lat": 33.3045644,
+   "lon": 75.6807375,
+   "name": "Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Keshwan",
+   "precision": "village"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 8.3,
+  "cands": [
+   "Keshwan",
+   "Kuntwara"
+  ]
+ },
+ "Chatroo forest area, upper Naidgam|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   75.93
+  ],
+  "moved_km": 16.3,
+  "cands": [
+   "Chatroo",
+   "Naidgam"
+  ]
+ },
+ "Chatroo forested area|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   75.93
+  ],
+  "moved_km": 16.3,
+  "cands": [
+   "Chatroo forested"
+  ]
+ },
+ "Singhpora/Sonnar forest, Chatroo belt|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.39,
+   75.91
+  ],
+  "moved_km": 15.8,
+  "cands": [
+   "Singhpora",
+   "Sonnar",
+   "Chatroo"
+  ]
+ },
+ "Chatroo belt, Op Trashi-I area|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   75.93
+  ],
+  "moved_km": 16.3,
+  "cands": [
+   "Chatroo",
+   "Op Trashi-I"
+  ]
+ },
+ "Jammu city market near a Hindu temple|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7266,
+   74.857
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Jammu market",
+   "a Hindu temple"
+  ]
+ },
+ "Jammu Tawi railway station|Jammu": {
+  "hit": {
+   "lat": 32.7067837,
+   "lon": 74.8806455,
+   "name": "Jammu Tawi Railway Station, Trikuta Nagar, Jammu, Jammu district, Jammu and Kashmir, India",
+   "type": "railway",
+   "query": "Jammu Tawi railway station",
+   "precision": "village"
+  },
+  "orig": [
+   32.7046,
+   74.8585
+  ],
+  "moved_km": 2.1,
+  "cands": [
+   "Jammu Tawi railway station"
+  ]
+ },
+ "Raghunath Temple, Raghunath Bazar, Jammu|Jammu": {
+  "hit": {
+   "lat": 32.7317607,
+   "lon": 74.8584316,
+   "name": "Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "railway",
+   "query": "Raghunath Temple",
+   "precision": "village"
+  },
+  "orig": [
+   32.727,
+   74.859
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Raghunath Temple",
+   "Raghunath Bazar"
+  ]
+ },
+ "Kaluchak: Himachal Roadways bus and army family quarters, Pathankot-Jammu highway|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7,
+   74.915
+  ],
+  "moved_km": 5.7,
+  "cands": [
+   "Kaluchak Himachal Roadways bus",
+   "army family quarters",
+   "Pathankot-Jammu"
+  ]
+ },
+ "Qasim Nagar slum, outskirts of Jammu city|Jammu": {
+  "hit": {
+   "lat": 32.7237757,
+   "lon": 74.864288,
+   "name": "Qasim Nagar Road, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "primary",
+   "query": "Qasim Nagar",
+   "precision": "village"
+  },
+  "orig": [
+   32.699,
+   74.8705
+  ],
+  "moved_km": 2.8,
+  "cands": [
+   "Qasim Nagar"
+  ]
+ },
+ "Raghunath Temple, Jammu|Jammu": {
+  "hit": {
+   "lat": 32.7317607,
+   "lon": 74.8584316,
+   "name": "Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "railway",
+   "query": "Raghunath Temple",
+   "precision": "village"
+  },
+  "orig": [
+   32.727,
+   74.859
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Raghunath Temple"
+  ]
+ },
+ "Sunjwan army camp|Jammu": {
+  "hit": {
+   "lat": 32.6956933,
+   "lon": 74.9084112,
+   "name": "سنجوان, Jammu, Jammu district, Jammu and Kashmir, 180015, India",
+   "type": "neighbourhood",
+   "query": "Sunjwan",
+   "precision": "exact"
+  },
+  "orig": [
+   32.7354,
+   74.9555
+  ],
+  "moved_km": 6.2,
+  "cands": [
+   "Sunjwan"
+  ]
+ },
+ "Army camp (Tanda garrison) near Akhnoor town|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.8731,
+   74.7444
+  ],
+  "moved_km": 3.3,
+  "cands": [
+   "Tanda garrison",
+   "Akhnoor"
+  ]
+ },
+ "Jammu court complex|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7266,
+   74.857
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Jammu court complex"
+  ]
+ },
+ "Kathaar village, Arnia sector near the International Border|Jammu": {
+  "hit": null,
+  "orig": [
+   32.67,
+   74.84
+  ],
+  "moved_km": null,
+  "cands": [
+   "Kathaar",
+   "Arnia",
+   "International Border"
+  ]
+ },
+ "166 Field Regiment army camp, Nagrota (about 3 km from 16 Corps HQ)|Jammu": {
+  "hit": {
+   "lat": 32.7908465,
+   "lon": 74.9047599,
+   "name": "Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "suburb",
+   "query": "Nagrota",
+   "precision": "exact"
+  },
+  "orig": [
+   32.8065,
+   74.9635
+  ],
+  "moved_km": 5.8,
+  "cands": [
+   "Field Regiment",
+   "Nagrota",
+   "about km from Corps HQ"
+  ]
+ },
+ "Jammu general bus stand|Jammu": {
+  "hit": {
+   "lat": 32.7296473,
+   "lon": 74.8594142,
+   "name": "General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "amenity",
+   "query": "Jammu bus stand",
+   "precision": "exact"
+  },
+  "orig": [
+   32.7266,
+   74.857
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Jammu bus stand"
+  ]
+ },
+ "Ban toll plaza, Jammu-Srinagar highway, Nagrota|Jammu": {
+  "hit": {
+   "lat": 32.8390159,
+   "lon": 74.9403568,
+   "name": "Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "building",
+   "query": "Ban toll plaza",
+   "precision": "exact"
+  },
+  "orig": [
+   32.8,
+   74.945
+  ],
+  "moved_km": 4.4,
+  "cands": [
+   "Ban toll plaza",
+   "Jammu-Srinagar",
+   "Nagrota"
+  ]
+ },
+ "Jammu Air Force Station (technical area)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.689,
+   74.8374
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Jammu Air Force Station",
+   "technical"
+  ]
+ },
+ "Battal village near Assan temple, Akhnoor sector (LoC side)|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.832,
+   74.762
+  ],
+  "moved_km": 8.2,
+  "cands": [
+   "Battal",
+   "Assan temple",
+   "Akhnoor",
+   "LoC side"
+  ]
+ },
+ "Keri Battal, LoC, Akhnoor sector|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.832,
+   74.762
+  ],
+  "moved_km": 8.2,
+  "cands": [
+   "Keri Battal",
+   "LoC",
+   "Akhnoor"
+  ]
+ },
+ "Kathar village, Arnia sector (militants occupied vacant army bunker, Pindi Khattar belt)|Jammu": {
+  "hit": null,
+  "orig": [
+   32.8,
+   74.85
+  ],
+  "moved_km": null,
+  "cands": [
+   "Kathar",
+   "Arnia",
+   "militants occupied vacant army bunker",
+   "Pindi Khattar"
+  ]
+ },
+ "Ban toll plaza, Jammu-Srinagar national highway, Nagrota|Jammu": {
+  "hit": {
+   "lat": 32.8390159,
+   "lon": 74.9403568,
+   "name": "Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "building",
+   "query": "Ban toll plaza",
+   "precision": "exact"
+  },
+  "orig": [
+   32.715,
+   74.91
+  ],
+  "moved_km": 14.1,
+  "cands": [
+   "Ban toll plaza",
+   "Jammu-Srinagar national",
+   "Nagrota"
+  ]
+ },
+ "Ban toll plaza area, Nagrota, Jammu-Srinagar highway|Jammu": {
+  "hit": {
+   "lat": 32.8390159,
+   "lon": 74.9403568,
+   "name": "Ban Toll Plaza, NH44, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "building",
+   "query": "Ban toll plaza",
+   "precision": "exact"
+  },
+  "orig": [
+   32.715,
+   74.91
+  ],
+  "moved_km": 14.1,
+  "cands": [
+   "Ban toll plaza",
+   "Nagrota",
+   "Jammu-Srinagar"
+  ]
+ },
+ "Jammu Air Force Station, technical area (ATC building and parked Mi-17 helicopters reported targets)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6891,
+   74.8375
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Jammu Air Force Station",
+   "technical",
+   "ATC building",
+   "parked Mi- helicopters reported targets"
+  ]
+ },
+ "Sidhra, near Tawi bridge, Jammu-Srinagar highway (truck intercepted)|Jammu": {
+  "hit": {
+   "lat": 32.7606357,
+   "lon": 74.8990667,
+   "name": "Sidhra, Jammu, Jammu district, Jammu and Kashmir, 180017, India",
+   "type": "suburb",
+   "query": "Sidhra",
+   "precision": "exact"
+  },
+  "orig": [
+   32.69,
+   74.83
+  ],
+  "moved_km": 10.2,
+  "cands": [
+   "Sidhra",
+   "Tawi bridge",
+   "Jammu-Srinagar",
+   "truck intercepted"
+  ]
+ },
+ "Narwal area, Transport Nagar (vehicle at repair shop and vehicle at junkyard)|Jammu": {
+  "hit": {
+   "lat": 32.6766223,
+   "lon": 74.8843514,
+   "name": "Narwal, Jammu, Jammu district, Jammu and Kashmir, 180010, India",
+   "type": "suburb",
+   "query": "Narwal",
+   "precision": "exact"
+  },
+  "orig": [
+   32.7,
+   74.84
+  ],
+  "moved_km": 4.9,
+  "cands": [
+   "Narwal",
+   "Transport Nagar",
+   "vehicle at repair shop",
+   "vehicle at junkyard"
+  ]
+ },
+ "Jogwan / Battal village near Asan temple, Khour (Akhnoor sector)|Jammu": {
+  "hit": {
+   "lat": 32.8227325,
+   "lon": 74.5116162,
+   "name": "Khour, Akhnoor, Jammu district, Jammu and Kashmir, 181203, India",
+   "type": "town",
+   "query": "Khour",
+   "precision": "town"
+  },
+  "orig": [
+   32.87,
+   74.74
+  ],
+  "moved_km": 22.0,
+  "cands": [
+   "Jogwan",
+   "Battal",
+   "Asan temple",
+   "Khour"
+  ]
+ },
+ "Jammu bus stand, B.C. Road (grenade thrown at police vehicle)|Jammu": {
+  "hit": {
+   "lat": 32.7296473,
+   "lon": 74.8594142,
+   "name": "General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "amenity",
+   "query": "Jammu bus stand",
+   "precision": "exact"
+  },
+  "orig": [
+   32.727,
+   74.864
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Jammu bus stand",
+   "B.C",
+   "grenade thrown at police vehicle"
+  ]
+ },
+ "Jammu main bus stand (explosion, police station vicinity suspected target)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.727,
+   74.864
+  ],
+  "moved_km": 1.1,
+  "cands": [
+   "Jammu main bus stand",
+   "explosion",
+   "vicinity suspected target"
+  ]
+ },
+ "Main Jammu bus station, entrance (car bomb)|Jammu": {
+  "hit": {
+   "lat": 32.7045476,
+   "lon": 74.871206,
+   "name": "Kargil House Jammu, Trikuta Nagar Main Street, Trikuta Nagar, Jammu, Jammu district, Jammu and Kashmir, 180012, India",
+   "type": "amenity",
+   "query": "Main Jammu bus station",
+   "precision": "exact"
+  },
+  "orig": [
+   32.727,
+   74.864
+  ],
+  "moved_km": 2.6,
+  "cands": [
+   "Main Jammu bus station",
+   "entrance",
+   "car bomb"
+  ]
+ },
+ "Hiranagar police station|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "exact"
+  },
+  "orig": [
+   32.63,
+   75.15
+  ],
+  "moved_km": 22.4,
+  "cands": [
+   "Hiranagar"
+  ]
+ },
+ "16 Cavalry army camp, Mehsar (about 2 km from Samba town)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Cavalry",
+   "Mehsar",
+   "about km from Samba"
+  ]
+ },
+ "Rajbagh police station, Jammu-Pathankot highway|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.3816,
+   75.5221
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Rajbagh",
+   "Jammu-Pathankot"
+  ]
+ },
+ "81 Armoured Regiment army camp, Jammu-Pathankot highway, Samba|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Armoured Regiment",
+   "Jammu-Pathankot",
+   "Samba"
+  ]
+ },
+ "Seda Sohal / Saida Sukhal village near Koota Mode, Hiranagar sector|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "exact"
+  },
+  "orig": [
+   32.63,
+   75.15
+  ],
+  "moved_km": 22.4,
+  "cands": [
+   "Seda Sohal",
+   "Saida Sukhal",
+   "Koota Mode",
+   "Hiranagar"
+  ]
+ },
+ "Badnota village, Machedi area (Lohai Malhar belt)|Kathua": {
+  "hit": null,
+  "orig": [
+   32.5333,
+   75.4667
+  ],
+  "moved_km": null,
+  "cands": [
+   "Badnota",
+   "Machedi",
+   "Lohai Malhar"
+  ]
+ },
+ "Kog-Mandli village, Billawar|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.8,
+   75.55
+  ],
+  "moved_km": 21.2,
+  "cands": [
+   "Kog-Mandli",
+   "Billawar"
+  ]
+ },
+ "Sufain forest / Ghati Juthana area, near Jakhole village (Rajbagh police jurisdiction)|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6,
+   75.5
+  ],
+  "moved_km": 9.8,
+  "cands": [
+   "Sufain",
+   "Ghati Juthana",
+   "Jakhole",
+   "Rajbagh police jurisdiction"
+  ]
+ },
+ "Parhetar area, Billawar|Kathua": {
+  "hit": {
+   "lat": 32.7257402,
+   "lon": 75.4955316,
+   "name": "Parhetar, Billawar, Kathua district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Parhetar",
+   "precision": "village"
+  },
+  "orig": [
+   32.6,
+   75.5
+  ],
+  "moved_km": 14.0,
+  "cands": [
+   "Parhetar",
+   "Billawar"
+  ]
+ },
+ "Saida Sukhal village (Kootah area), Hiranagar|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "exact"
+  },
+  "orig": [
+   32.66,
+   75.17
+  ],
+  "moved_km": 24.5,
+  "cands": [
+   "Saida Sukhal",
+   "Kootah",
+   "Hiranagar"
+  ]
+ },
+ "Saniyal (Sanyal) village, Hiranagar border belt|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.66,
+   75.17
+  ],
+  "moved_km": 24.5,
+  "cands": [
+   "Saniyal",
+   "Sanyal",
+   "Hiranagar border"
+  ]
+ },
+ "Ramkot area (Panjtirthi belt), Kathua|Kathua": {
+  "hit": {
+   "lat": 32.5753692,
+   "lon": 75.4954085,
+   "name": "Panjtirthi, Billawar, Kathua district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Panjtirthi",
+   "precision": "village"
+  },
+  "orig": [
+   32.98,
+   75.54
+  ],
+  "moved_km": 45.2,
+  "cands": [
+   "Ramkot",
+   "Panjtirthi",
+   "Kathua"
+  ]
+ },
+ "Panjtirthi area, near temple (12-day Kathua operation)|Kathua": {
+  "hit": {
+   "lat": 32.5753692,
+   "lon": 75.4954085,
+   "name": "Panjtirthi, Billawar, Kathua district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Panjtirthi",
+   "precision": "village"
+  },
+  "orig": [
+   32.38,
+   75.5
+  ],
+  "moved_km": 21.7,
+  "cands": [
+   "Panjtirthi",
+   "temple",
+   "day Kathua operation"
+  ]
+ },
+ "Khandara Top area, Basantgarh/Machedi border (Kathua-Udhampur border)|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.9,
+   75.5
+  ],
+  "moved_km": 33.1,
+  "cands": [
+   "Khandara",
+   "Basantgarh",
+   "Machedi border",
+   "Kathua-Udhampur border"
+  ]
+ },
+ "Dayal Chak (Jammu-Pathankot highway) and Kalibari-Janglote belt, Kathua|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.39,
+   75.52
+  ],
+  "moved_km": 1.5,
+  "cands": [
+   "Dayal Chak",
+   "Jammu-Pathankot",
+   "Kalibari-Janglote",
+   "Kathua"
+  ]
+ },
+ "Chamliyal area, Ramgarh sector (IB), Samba|Samba": {
+  "hit": {
+   "lat": 32.5079199,
+   "lon": 74.9642264,
+   "name": "Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, India",
+   "type": "town",
+   "query": "Ramgarh",
+   "precision": "town"
+  },
+  "orig": [
+   32.55,
+   75.15
+  ],
+  "moved_km": 18.0,
+  "cands": [
+   "Chamliyal",
+   "Ramgarh",
+   "Samba"
+  ]
+ },
+ "International Border, Samba sector (Dhandhar post area)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.55,
+   74.95
+  ],
+  "moved_km": 15.7,
+  "cands": [
+   "International Border",
+   "Samba",
+   "Dhandhar"
+  ]
+ },
+ "Samba district (packet recovered; exact village not stated in source)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Samba",
+   "packet recovered",
+   "exact not stated source"
+  ]
+ },
+ "Hiranagar sector, International Border (Kathua district side)|Samba": {
+  "hit": null,
+  "orig": [
+   32.65,
+   75.16
+  ],
+  "moved_km": null,
+  "cands": [
+   "Hiranagar",
+   "International Border",
+   "Kathua side"
+  ]
+ },
+ "Samba sector, International Border|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Samba",
+   "International Border"
+  ]
+ },
+ "Ishu nullah, Lohai Malhar (near waterfall, higher reaches)|Kathua": {
+  "hit": {
+   "lat": 32.7603992,
+   "lon": 75.6084049,
+   "name": "Kindli waterfall, Chau Forest to Kadwah, Kudvah, Khaned, Billawar, Kathua district, Jammu and Kashmir, India",
+   "type": "amenity",
+   "query": "waterfall",
+   "precision": "exact"
+  },
+  "orig": [
+   32.95,
+   75.6
+  ],
+  "moved_km": 21.1,
+  "cands": [
+   "Ishu nullah",
+   "Lohai Malhar",
+   "waterfall",
+   "higher reaches"
+  ]
+ },
+ "Jammu city|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7266,
+   74.857
+  ],
+  "moved_km": 0.9,
+  "cands": []
+ },
+ "Rajouri (area not named in source)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.378,
+   74.31
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Rajouri",
+   "not named source"
+  ]
+ },
+ "Doda|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.145,
+   75.54
+  ],
+  "moved_km": 4.4,
+  "cands": [
+   "Doda"
+  ]
+ },
+ "Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.315,
+   75.77
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Kishtwar"
+  ]
+ },
+ "Jammu railway station|Jammu": {
+  "hit": {
+   "lat": 32.7056065,
+   "lon": 74.8770102,
+   "name": "Jammu Railway Station, Railhead Road, Vaishnavi Dham, Trikuta Nagar, Jammu, Jammu district, Jammu and Kashmir, 180012, I",
+   "type": "railway",
+   "query": "Jammu railway station",
+   "precision": "village"
+  },
+  "orig": [
+   32.69,
+   74.86
+  ],
+  "moved_km": 2.4,
+  "cands": [
+   "Jammu railway station"
+  ]
+ },
+ "Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7706,
+   74.093
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Poonch"
+  ]
+ },
+ "Kaluchak|Jammu": {
+  "hit": {
+   "lat": 32.6655618,
+   "lon": 74.8814151,
+   "name": "Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu district, Jammu and Kashmir, 180010, India",
+   "type": "amenity",
+   "query": "Kaluchak",
+   "precision": "exact"
+  },
+  "orig": [
+   32.7,
+   74.87
+  ],
+  "moved_km": 4.0,
+  "cands": [
+   "Kaluchak"
+  ]
+ },
+ "Poonch (Muharram procession)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7706,
+   74.093
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Poonch",
+   "Muharram procession"
+  ]
+ },
+ "Udhampur|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.916,
+   75.121
+  ],
+  "moved_km": 1.3,
+  "cands": [
+   "Udhampur"
+  ]
+ },
+ "Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.378,
+   74.31
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Rajouri"
+  ]
+ },
+ "Sunjwan military base|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6128,
+   74.9233
+  ],
+  "moved_km": 13.2,
+  "cands": [
+   "Sunjwan military base"
+  ]
+ },
+ "Akhnoor army base|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.8667,
+   74.75
+  ],
+  "moved_km": 4.2,
+  "cands": [
+   "Akhnoor army base"
+  ]
+ },
+ "Surankote|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.7,
+   74.1
+  ],
+  "moved_km": 16.4,
+  "cands": [
+   "Surankote"
+  ]
+ },
+ "Village in Udhampur (not named in source)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.916,
+   75.121
+  ],
+  "moved_km": 1.3,
+  "cands": [
+   "Udhampur",
+   "not named source"
+  ]
+ },
+ "Kathua|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.37,
+   75.52
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Kathua"
+  ]
+ },
+ "Kathua police station|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.37,
+   75.52
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Kathua"
+  ]
+ },
+ "Nagrota military camp|Jammu": {
+  "hit": {
+   "lat": 32.7908465,
+   "lon": 74.9047599,
+   "name": "Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "suburb",
+   "query": "Nagrota",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.753,
+   74.94
+  ],
+  "moved_km": 5.3,
+  "cands": [
+   "Nagrota military"
+  ]
+ },
+ "Sunjuwan Military Station|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6128,
+   74.9233
+  ],
+  "moved_km": 13.2,
+  "cands": [
+   "Sunjuwan Military Station"
+  ]
+ },
+ "Dhangri, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.4,
+   74.42
+  ],
+  "moved_km": 10.2,
+  "cands": [
+   "Dhangri",
+   "Rajouri"
+  ]
+ },
+ "Poonch (Bhata Dhurian area)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7,
+   74.2
+  ],
+  "moved_km": 12.2,
+  "cands": [
+   "Poonch",
+   "Bhata Dhurian"
+  ]
+ },
+ "Near Teryath village, Shiv Khori–Katra road|Reasi": {
+  "hit": {
+   "lat": 33.1942884,
+   "lon": 74.5261909,
+   "name": "Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and Kashmir, India",
+   "type": "primary",
+   "query": "Teryath",
+   "precision": "village"
+  },
+  "orig": [
+   33.08,
+   74.83
+  ],
+  "moved_km": 31.0,
+  "cands": [
+   "Teryath",
+   "Shiv Khori",
+   "Katra"
+  ]
+ },
+ "Kathua (convoy site per list)|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.37,
+   75.52
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Kathua",
+   "convoy site per list"
+  ]
+ },
+ "Chatroo forest area|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.4,
+   75.8
+  ],
+  "moved_km": 10.3,
+  "cands": [
+   "Chatroo"
+  ]
+ },
+ "Singhpora, Chatroo|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.36,
+   75.78
+  ],
+  "moved_km": 5.6,
+  "cands": [
+   "Singhpora",
+   "Chatroo"
+  ]
+ },
+ "Nagri, outside his residence (Doda town)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Nagri",
+   "outside his residence",
+   "Doda"
+  ]
+ },
+ "Batholi village, Gandoh|Doda": {
+  "hit": {
+   "lat": 33.0242451,
+   "lon": 75.991841,
+   "name": "Gandoh, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Gandoh",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.23,
+   75.48
+  ],
+  "moved_km": 52.9,
+  "cands": [
+   "Batholi",
+   "Gandoh"
+  ]
+ },
+ "Sarwadhar, Doda|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Sarwadhar",
+   "Doda"
+  ]
+ },
+ "Swarni (Swari) village, about 15 km north of Rajouri town|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.5,
+   74.31
+  ],
+  "moved_km": 13.7,
+  "cands": [
+   "Swarni",
+   "Swari",
+   "about km north Rajouri"
+  ]
+ },
+ "Sailan (Seyala) village, Surankote, house of Hassan Mohammad Sheikh|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.67,
+   74.15
+  ],
+  "moved_km": 10.9,
+  "cands": [
+   "Sailan",
+   "Seyala",
+   "Surankote",
+   "house Hassan Mohammad Sheikh"
+  ]
+ },
+ "Unnamed village in Udhampur district (name not given in source)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.93,
+   75.14
+  ],
+  "moved_km": 1.1,
+  "cands": [
+   "Unnamed Udhampur",
+   "name not given source"
+  ]
+ },
+ "Chatroo, Kishtwar (reported then as Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.33,
+   75.8
+  ],
+  "moved_km": 3.6,
+  "cands": [
+   "Chatroo",
+   "Kishtwar",
+   "reported as Doda"
+  ]
+ },
+ "Upper reaches of Udhampur district (specific forest/village not named in source)|Udhampur": {
+  "hit": null,
+  "orig": [
+   32.93,
+   75.14
+  ],
+  "moved_km": null,
+  "cands": [
+   "reaches Udhampur",
+   "specific",
+   "not named source"
+  ]
+ },
+ "Galyot village (also reported as Trinagal/Trimbli), Udhampur district, forest ambush on wedding party|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.93,
+   75.14
+  ],
+  "moved_km": 1.1,
+  "cands": [
+   "Galyot",
+   "also reported as Trinagal",
+   "Trimbli",
+   "Udhampur"
+  ]
+ },
+ "Hiranagar Morh, Jammu-Pathankot highway (bus attack)|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.62,
+   75.19
+  ],
+  "moved_km": 19.7,
+  "cands": [
+   "Hiranagar Morh",
+   "Jammu-Pathankot",
+   "bus attack"
+  ]
+ },
+ "Malan village, Doda district|Doda": {
+  "hit": {
+   "lat": 33.2872747,
+   "lon": 75.4487371,
+   "name": "Malan, Doda, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Malan",
+   "precision": "village"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 18.9,
+  "cands": [
+   "Malan",
+   "Doda"
+  ]
+ },
+ "Ind village, Gool area, police post attack (Udhampur district in some reports)|Ramban": {
+  "hit": null,
+  "orig": [
+   33.23,
+   75.25
+  ],
+  "moved_km": null,
+  "cands": [
+   "Ind",
+   "Gool",
+   "police attack",
+   "Udhampur some reports"
+  ]
+ },
+ "Barth Nullah hamlet near Doda town (cordon and gunbattle, 10 RR)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Barth Nullah",
+   "Doda",
+   "cordon",
+   "gunbattle"
+  ]
+ },
+ "Satrota village, Billawar tehsil|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.8,
+   75.52
+  ],
+  "moved_km": 22.0,
+  "cands": [
+   "Satrota",
+   "Billawar"
+  ]
+ },
+ "Mahore, southern Udhampur district (now Reasi), overnight gunbattle|Reasi": {
+  "hit": {
+   "lat": 33.3129927,
+   "lon": 74.8570418,
+   "name": "Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "village",
+   "query": "Mahore",
+   "precision": "village"
+  },
+  "orig": [
+   33.13,
+   75.12
+  ],
+  "moved_km": 31.8,
+  "cands": [
+   "Mahore",
+   "southern Udhampur",
+   "Reasi",
+   "overnight gunbattle"
+  ]
+ },
+ "Magani village, Kathua district (police patrol attack)|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.37,
+   75.52
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Magani",
+   "Kathua",
+   "police patrol attack"
+  ]
+ },
+ "Jamlan hamlet, Shajru (Shajroo) village, Udhampur district|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.93,
+   75.14
+  ],
+  "moved_km": 1.1,
+  "cands": [
+   "Jamlan",
+   "Shajru",
+   "Shajroo",
+   "Udhampur"
+  ]
+ },
+ "Sharakhi village, Doda district|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Sharakhi",
+   "Doda"
+  ]
+ },
+ "Dharhal, Rajouri district|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.37,
+   74.31
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Dharhal",
+   "Rajouri"
+  ]
+ },
+ "Upper Panghai forests, Thannamandi (later Kalas Danna area, 19 Aug)|Rajouri": {
+  "hit": null,
+  "orig": [
+   33.4,
+   74.25
+  ],
+  "moved_km": null,
+  "cands": [
+   "Panghai",
+   "Thannamandi",
+   "later Kalas Danna",
+   "Aug"
+  ]
+ },
+ "Kaili Mandi / Rakh Amb Tali village, Samba (near cantonment family quarters)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Kaili Mandi",
+   "Rakh Amb Tali",
+   "Samba",
+   "cantonment family quarters"
+  ]
+ },
+ "Rajouri area (village not named)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.31
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Rajouri",
+   "not named"
+  ]
+ },
+ "Doda district (encounter location not named)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.14,
+   75.55
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Doda",
+   "encounter location not named"
+  ]
+ },
+ "Kund forest, under Mahore police station, Reasi district|Reasi": {
+  "hit": {
+   "lat": 33.027326,
+   "lon": 74.9631125,
+   "name": "Suaj Kund, Vaishno Devi, Reasi, Reasi district, Jammu and Kashmir, 182301, India",
+   "type": "peak",
+   "query": "Kund",
+   "precision": "village"
+  },
+  "orig": [
+   33.12,
+   75.14
+  ],
+  "moved_km": 19.4,
+  "cands": [
+   "Kund",
+   "under Mahore",
+   "Reasi"
+  ]
+ },
+ "Poonch sector, LoC (village not named)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Poonch",
+   "LoC",
+   "not named"
+  ]
+ },
+ "International Border, Samba sector (infiltration bid foiled by BSF)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.55,
+   74.95
+  ],
+  "moved_km": 15.7,
+  "cands": [
+   "International Border",
+   "Samba",
+   "infiltration bid foiled by BSF"
+  ]
+ },
+ "Alfa Machel border out post, Kanachak belt, Akhnoor sector (IB)|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.88,
+   74.74
+  ],
+  "moved_km": 2.5,
+  "cands": [
+   "Alfa Machel border out",
+   "Kanachak",
+   "Akhnoor"
+  ]
+ },
+ "Pargwal sector, Akhnoor (IB)|Jammu": {
+  "hit": {
+   "lat": 32.7984401,
+   "lon": 74.603616,
+   "name": "Pargwal, Akhnoor, Jammu district, Jammu and Kashmir, 181207, India",
+   "type": "village",
+   "query": "Pargwal",
+   "precision": "village"
+  },
+  "orig": [
+   32.86,
+   74.75
+  ],
+  "moved_km": 15.3,
+  "cands": [
+   "Pargwal",
+   "Akhnoor"
+  ]
+ },
+ "Border near R.S. Pura, Jammu (IB)|Jammu": {
+  "hit": {
+   "lat": 32.7514328,
+   "lon": 74.8235121,
+   "name": "Border Security Force Head Quarters Jammu, NH144A, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180002, India",
+   "type": "amenity",
+   "query": "Border",
+   "precision": "exact"
+  },
+  "orig": [
+   32.98,
+   74.77
+  ],
+  "moved_km": 25.9,
+  "cands": [
+   "Border",
+   "R.S. Pura"
+  ]
+ },
+ "Muri Marha forest area, upper reaches of Sailan, Surankote tehsil|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.66,
+   74.37
+  ],
+  "moved_km": 10.3,
+  "cands": [
+   "Muri Marha",
+   "reaches Sailan",
+   "Surankote"
+  ]
+ },
+ "Doda district (exact location not confirmed in sources)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.15,
+   75.55
+  ],
+  "moved_km": 3.5,
+  "cands": [
+   "Doda",
+   "exact location not confirmed sources"
+  ]
+ },
+ "Kungam Bran forests, under Kishtwar police station jurisdiction|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 0.1,
+  "cands": [
+   "Kungam Bran",
+   "under Kishtwar jurisdiction"
+  ]
+ },
+ "Pulsar village, Bhimdassa locality, Gool area|Ramban": {
+  "hit": null,
+  "orig": [
+   33.4,
+   75.22
+  ],
+  "moved_km": null,
+  "cands": [
+   "Pulsar",
+   "Bhimdassa locality",
+   "Gool"
+  ]
+ },
+ "Mankote area, Krishna Ghati sector, LoC between Chhatri and Atma posts|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.47,
+   74.22
+  ],
+  "moved_km": 16.7,
+  "cands": [
+   "Mankote",
+   "Krishna Ghati",
+   "LoC between Chhatri",
+   "Atma posts"
+  ]
+ },
+ "Chakkan-Da-Bagh, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Chakkan-Da-Bagh",
+   "Poonch"
+  ]
+ },
+ "Karole Krishana border out post, Hiranagar sector (IB)|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "exact"
+  },
+  "orig": [
+   32.6,
+   75.15
+  ],
+  "moved_km": 19.6,
+  "cands": [
+   "Karole Krishana border out",
+   "Hiranagar"
+  ]
+ },
+ "International Border, Samba sector|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "International Border",
+   "Samba"
+  ]
+ },
+ "International Border, Kathua sector|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.6,
+   75.15
+  ],
+  "moved_km": 43.0,
+  "cands": [
+   "International Border",
+   "Kathua"
+  ]
+ },
+ "Gaddi Nullah area, Doda|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.15,
+   75.55
+  ],
+  "moved_km": 3.5,
+  "cands": [
+   "Gaddi Nullah",
+   "Doda"
+  ]
+ },
+ "Bobiya, International Border, Kathua|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.62,
+   75.18
+  ],
+  "moved_km": 42.1,
+  "cands": [
+   "Bobiya",
+   "International Border",
+   "Kathua"
+  ]
+ },
+ "GREF camp near Batla (Battal), Akhnoor sector, near LoC|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.87,
+   74.82
+  ],
+  "moved_km": 8.7,
+  "cands": [
+   "GREF",
+   "Batla",
+   "Battal",
+   "Akhnoor"
+  ]
+ },
+ "International Border, Samba (Ghagwal area reported)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "International Border",
+   "Samba",
+   "Ghagwal reported"
+  ]
+ },
+ "Paragwal sector, Akhnoor (IB)|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.87,
+   74.75
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Paragwal",
+   "Akhnoor"
+  ]
+ },
+ "LoC, Sunderbani sector (ceasefire violation firing)|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   74.59
+  ],
+  "moved_km": 36.9,
+  "cands": [
+   "LoC",
+   "Sunderbani",
+   "ceasefire violation firing"
+  ]
+ },
+ "LoC, Sunderbani sector (infiltration bid foiled)|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   74.59
+  ],
+  "moved_km": 36.9,
+  "cands": [
+   "LoC",
+   "Sunderbani",
+   "infiltration bid foiled"
+  ]
+ },
+ "Kalal belt, Nowshera sector, LoC (gunfight after suspicious movement)|Rajouri": {
+  "hit": {
+   "lat": 33.0813839,
+   "lon": 74.2279028,
+   "name": "Kalal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Kalal",
+   "precision": "village"
+  },
+  "orig": [
+   33.25,
+   74.9
+  ],
+  "moved_km": 65.3,
+  "cands": [
+   "Kalal",
+   "Nowshera",
+   "LoC",
+   "gunfight after suspicious movement"
+  ]
+ },
+ "Nangi Tekri, Krishna Ghati sector, LoC (infiltration bid)|Poonch": {
+  "hit": null,
+  "orig": [
+   33.65,
+   74.35
+  ],
+  "moved_km": null,
+  "cands": [
+   "Nangi Tekri",
+   "Krishna Ghati",
+   "LoC",
+   "infiltration bid"
+  ]
+ },
+ "Kabootar Gala area, Kalal, Nowshera sector, LoC (infiltration bid foiled)|Rajouri": {
+  "hit": {
+   "lat": 33.0813839,
+   "lon": 74.2279028,
+   "name": "Kalal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Kalal",
+   "precision": "village"
+  },
+  "orig": [
+   33.25,
+   74.9
+  ],
+  "moved_km": 65.3,
+  "cands": [
+   "Kabootar Gala",
+   "Kalal",
+   "Nowshera",
+   "LoC"
+  ]
+ },
+ "Rathua area near BOP Pansar, Hiranagar sector, IB (Pakistani hexacopter shot down ~250 m inside Indian territory)|Kathua": {
+  "hit": {
+   "lat": 32.4556939,
+   "lon": 75.2692725,
+   "name": "Hiranagar, Dyala Chak Bypass, Hiranagar, Kathua, Kathua district, Jammu and Kashmir, 184142, India",
+   "type": "amenity",
+   "query": "Hiranagar",
+   "precision": "exact"
+  },
+  "orig": [
+   32.65,
+   75.13
+  ],
+  "moved_km": 25.2,
+  "cands": [
+   "Rathua",
+   "BOP Pansar",
+   "Hiranagar",
+   "Pakistani hexacopter shot down m inside Indian territory"
+  ]
+ },
+ "Regal village, Samba sector, IB (cross-border tunnel ~150-160 m detected)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   74.98
+  ],
+  "moved_km": 12.8,
+  "cands": [
+   "Regal",
+   "Samba",
+   "cross-border tunnel - m detected"
+  ]
+ },
+ "Nashri, roadside eatery on the Jammu-Srinagar highway (arms collected from drone drop at Vijaypur, Samba)|Ramban": {
+  "hit": {
+   "lat": 33.0845708,
+   "lon": 75.2862438,
+   "name": "Chenani-Nashri Tunnel, Dr. Syama Prasad Mookerjee Tunnel, Gajar, Chenani, Udhampur district, Jammu and Kashmir, 182142, ",
+   "type": "tourism",
+   "query": "Nashri",
+   "precision": "village"
+  },
+  "orig": [
+   33.16,
+   75.22
+  ],
+  "moved_km": 10.4,
+  "cands": [
+   "Nashri",
+   "roadside eatery Jammu-Srinagar",
+   "arms collected from drone drop at Vijaypur",
+   "Samba"
+  ]
+ },
+ "Samba border field, IB (drone-dropped consignment recovered by BSF; exact village not reported)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.55,
+   74.98
+  ],
+  "moved_km": 12.9,
+  "cands": [
+   "Samba border field",
+   "drone-dropped consignment recovered by BSF",
+   "exact not reported"
+  ]
+ },
+ "Dadal forest, Sunderbani sector (encounter after search launched 29 June)|Rajouri": {
+  "hit": {
+   "lat": 33.0165626,
+   "lon": 74.3462098,
+   "name": "dadal, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Dadal",
+   "precision": "village"
+  },
+  "orig": [
+   33.37,
+   74.58
+  ],
+  "moved_km": 44.9,
+  "cands": [
+   "Dadal",
+   "Sunderbani",
+   "encounter after search launched June"
+  ]
+ },
+ "Thanamandi forest belt, Rajouri (joint Army-police operation)|Rajouri": {
+  "hit": {
+   "lat": 33.5388331,
+   "lon": 74.3683355,
+   "name": "Thanamandi, Rajouri, Jammu and Kashmir, 185212, India",
+   "type": "town",
+   "query": "Thanamandi",
+   "precision": "town"
+  },
+  "orig": [
+   33.31,
+   74.31
+  ],
+  "moved_km": 26.0,
+  "cands": [
+   "Thanamandi",
+   "Rajouri",
+   "joint Army-police operation"
+  ]
+ },
+ "Danna village, Thanamandi (cordon and search; another report names Karyote Kalyas village)|Rajouri": {
+  "hit": {
+   "lat": 33.5388331,
+   "lon": 74.3683355,
+   "name": "Thanamandi, Rajouri, Jammu and Kashmir, 185212, India",
+   "type": "town",
+   "query": "Thanamandi",
+   "precision": "town"
+  },
+  "orig": [
+   33.31,
+   74.31
+  ],
+  "moved_km": 26.0,
+  "cands": [
+   "Danna",
+   "Thanamandi",
+   "cordon",
+   "search"
+  ]
+ },
+ "Nar Khas forest, Mendhar sub-division (firefight; two bodies recovered 16 Oct)|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.42,
+   74.17
+  ],
+  "moved_km": 20.8,
+  "cands": [
+   "Nar Khas",
+   "Mendhar sub-division",
+   "firefight",
+   "two bodies recovered Oct"
+  ]
+ },
+ "Behramgala, Poonch (joint Army-police early-hours encounter)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.76,
+   74.09
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Behramgala",
+   "Poonch",
+   "joint Army-police early-hours encounter"
+  ]
+ },
+ "LoC, Poonch sector|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.76,
+   74.1
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "LoC",
+   "Poonch"
+  ]
+ },
+ "Rajouri district (search operation after cordon escape; exact village not reported in snippet)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.31
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Rajouri",
+   "search operation after cordon escape",
+   "exact not reported snippet"
+  ]
+ },
+ "Jammu airport vicinity (about 2 km from airport, per radar report)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6891,
+   74.8374
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Jammu airport vicinity",
+   "about km from airport",
+   "per radar report"
+  ]
+ },
+ "Akhnoor sector, Jammu district (LoC/IB area)|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.891,
+   74.743
+  ],
+  "moved_km": 1.4,
+  "cands": [
+   "Akhnoor",
+   "LoC"
+  ]
+ },
+ "Remote area, Kishtwar (exact village not reported in snippet)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.313,
+   75.77
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Remote",
+   "Kishtwar",
+   "exact not reported snippet"
+  ]
+ },
+ "Tavi and Upper Gursai forest, Mendhar|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "village"
+  },
+  "orig": [
+   33.44,
+   74.15
+  ],
+  "moved_km": 18.4,
+  "cands": [
+   "Tavi",
+   "Gursai",
+   "Mendhar"
+  ]
+ },
+ "Rakh Barotia village, Vijaypur, Samba (near International Border)|Samba": {
+  "hit": {
+   "lat": 32.5664955,
+   "lon": 75.0172188,
+   "name": "Vijaypur, Samba, Samba district, Jammu and Kashmir, 181134, India",
+   "type": "town",
+   "query": "Vijaypur",
+   "precision": "town"
+  },
+  "orig": [
+   32.58,
+   75.05
+  ],
+  "moved_km": 3.4,
+  "cands": [
+   "Rakh Barotia",
+   "Vijaypur",
+   "Samba",
+   "International Border"
+  ]
+ },
+ "LoC, Shahpur area, Poonch sector|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.1
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "LoC",
+   "Shahpur",
+   "Poonch"
+  ]
+ },
+ "LoC, Poonch sector (night of 30-31 May; one report places it in Karmarha sector)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.76,
+   74.1
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "LoC",
+   "Poonch",
+   "night - May",
+   "one report places it Karmarha"
+  ]
+ },
+ "Dassal Gujran forests, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.37,
+   74.27
+  ],
+  "moved_km": 4.1,
+  "cands": [
+   "Dassal Gujran",
+   "Rajouri"
+  ]
+ },
+ "LoC, Krishna Ghati sector, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.67,
+   74.25
+  ],
+  "moved_km": 17.9,
+  "cands": [
+   "LoC",
+   "Krishna Ghati",
+   "Poonch"
+  ]
+ },
+ "Desa forests, Doda|Doda": {
+  "hit": {
+   "lat": 33.2624865,
+   "lon": 75.458005,
+   "name": "Lidar Nala, Panjan, Doda, Jammu and Kashmir, India",
+   "type": "river",
+   "query": "Desa",
+   "precision": "village"
+  },
+  "orig": [
+   33.16,
+   75.56
+  ],
+  "moved_km": 14.8,
+  "cands": [
+   "Desa",
+   "Doda"
+  ]
+ },
+ "Forest near Surankote, Poonch (Operation Trinetra II)|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.62,
+   74.41
+  ],
+  "moved_km": 13.9,
+  "cands": [
+   "Surankote",
+   "Poonch",
+   "Operation Trinetra II"
+  ]
+ },
+ "LoC, Nowshera sector, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.1575063,
+   "lon": 74.2403875,
+   "name": "Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 185151, India",
+   "type": "town",
+   "query": "Nowshera",
+   "precision": "town"
+  },
+  "orig": [
+   33.2,
+   74.9
+  ],
+  "moved_km": 61.6,
+  "cands": [
+   "LoC",
+   "Nowshera",
+   "Rajouri"
+  ]
+ },
+ "Bhaderwah area, Doda|Doda": {
+  "hit": {
+   "lat": 32.9783699,
+   "lon": 75.7185638,
+   "name": "Bhaderwah, Doda, Jammu and Kashmir, 182222, India",
+   "type": "town",
+   "query": "Bhaderwah",
+   "precision": "town"
+  },
+  "orig": [
+   32.98,
+   75.72
+  ],
+  "moved_km": 0.2,
+  "cands": [
+   "Bhaderwah",
+   "Doda"
+  ]
+ },
+ "Forest area, Mahore, Reasi|Reasi": {
+  "hit": {
+   "lat": 33.3129927,
+   "lon": 74.8570418,
+   "name": "Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "village",
+   "query": "Mahore",
+   "precision": "village"
+  },
+  "orig": [
+   33.1,
+   75.27
+  ],
+  "moved_km": 45.1,
+  "cands": [
+   "Mahore",
+   "Reasi"
+  ]
+ },
+ "International Border, Jammu district (exact location not reported)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7,
+   74.85
+  ],
+  "moved_km": 2.2,
+  "cands": [
+   "International Border",
+   "exact location not reported"
+  ]
+ },
+ "Mendhar town, Poonch (hideout)|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "village"
+  },
+  "orig": [
+   33.43,
+   74.14
+  ],
+  "moved_km": 19.5,
+  "cands": [
+   "Mendhar",
+   "Poonch",
+   "hideout"
+  ]
+ },
+ "Lancha area, upper reaches, Mahore (Reasi)|Reasi": {
+  "hit": {
+   "lat": 33.2472448,
+   "lon": 74.9252561,
+   "name": "Lancha Nala, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, India",
+   "type": "stream",
+   "query": "Lancha",
+   "precision": "village"
+  },
+  "orig": [
+   33.13,
+   75.07
+  ],
+  "moved_km": 18.7,
+  "cands": [
+   "Lancha",
+   "reaches",
+   "Mahore",
+   "Reasi"
+  ]
+ },
+ "Kunda Tope village, about 2 km from Shahdara Sharief, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.33,
+   74.37
+  ],
+  "moved_km": 7.4,
+  "cands": [
+   "Kunda Tope",
+   "about km from Shahdara Sharief",
+   "Rajouri"
+  ]
+ },
+ "BOP Regal, Samba sector, International Border|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "BOP Regal",
+   "Samba",
+   "International Border"
+  ]
+ },
+ "Forest area of Reasi district (exact village not reported)|Reasi": {
+  "hit": {
+   "lat": 33.0791771,
+   "lon": 74.8362947,
+   "name": "Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "town",
+   "query": "Reasi",
+   "precision": "town"
+  },
+  "orig": [
+   33.08,
+   74.83
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Reasi",
+   "exact not reported"
+  ]
+ },
+ "Village in Gandoh area, Bhaderwah sector (village not named)|Doda": {
+  "hit": {
+   "lat": 33.0242451,
+   "lon": 75.991841,
+   "name": "Gandoh, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Gandoh",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.05,
+   75.6
+  ],
+  "moved_km": 36.6,
+  "cands": [
+   "Gandoh",
+   "Bhaderwah",
+   "not named"
+  ]
+ },
+ "Sagrawat forest, Darhal area, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.4665149,
+   "lon": 74.4272142,
+   "name": "Darhal, Rajouri, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Darhal",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.27,
+   74.37
+  ],
+  "moved_km": 22.5,
+  "cands": [
+   "Sagrawat",
+   "Darhal",
+   "Rajouri"
+  ]
+ },
+ "Mallu Chack area, Ramgarh sector, Samba|Samba": {
+  "hit": {
+   "lat": 32.5079199,
+   "lon": 74.9642264,
+   "name": "Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, India",
+   "type": "town",
+   "query": "Ramgarh",
+   "precision": "town"
+  },
+  "orig": [
+   32.62,
+   75.14
+  ],
+  "moved_km": 20.7,
+  "cands": [
+   "Mallu Chack",
+   "Ramgarh",
+   "Samba"
+  ]
+ },
+ "RS Pura sector, International Border (exact village not reported)|Jammu": {
+  "hit": {
+   "lat": 32.6065199,
+   "lon": 74.7353723,
+   "name": "RS Pura Bus Stand, Jammu Road, R S Pura, Ranbir Singh Pora, Jammu district, Jammu and Kashmir, 181102, India",
+   "type": "amenity",
+   "query": "RS Pura",
+   "precision": "exact"
+  },
+  "orig": [
+   32.62,
+   74.85
+  ],
+  "moved_km": 10.8,
+  "cands": [
+   "RS Pura",
+   "International Border",
+   "exact not reported"
+  ]
+ },
+ "Balnoi sector, Mendhar subdivision, Poonch (forward village hideout)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.43,
+   74.25
+  ],
+  "moved_km": 40.1,
+  "cands": [
+   "Balnoi",
+   "Mendhar subdivision",
+   "Poonch",
+   "forward hideout"
+  ]
+ },
+ "Lapri area, Mahore tehsil, Reasi|Reasi": {
+  "hit": {
+   "lat": 33.2168841,
+   "lon": 74.9553283,
+   "name": "Lapri, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, India",
+   "type": "peak",
+   "query": "Lapri",
+   "precision": "village"
+  },
+  "orig": [
+   33.12,
+   75.06
+  ],
+  "moved_km": 14.5,
+  "cands": [
+   "Lapri",
+   "Mahore",
+   "Reasi"
+  ]
+ },
+ "Billawar forest belt, Kathua (search after reports of suspected persons)|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.87,
+   75.55
+  ],
+  "moved_km": 28.8,
+  "cands": [
+   "Billawar",
+   "Kathua",
+   "search after reports suspected persons"
+  ]
+ },
+ "Simbli Shajroo area, Mahore tehsil, Reasi|Reasi": {
+  "hit": {
+   "lat": 33.3129927,
+   "lon": 74.8570418,
+   "name": "Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "village",
+   "query": "Mahore",
+   "precision": "village"
+  },
+  "orig": [
+   33.12,
+   75.19
+  ],
+  "moved_km": 37.7,
+  "cands": [
+   "Simbli Shajroo",
+   "Mahore",
+   "Reasi"
+  ]
+ },
+ "Bhalra forest area, Bhaderwah, Doda|Doda": {
+  "hit": {
+   "lat": 32.9783699,
+   "lon": 75.7185638,
+   "name": "Bhaderwah, Doda, Jammu and Kashmir, 182222, India",
+   "type": "town",
+   "query": "Bhaderwah",
+   "precision": "town"
+  },
+  "orig": [
+   32.98,
+   75.71
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Bhalra",
+   "Bhaderwah",
+   "Doda"
+  ]
+ },
+ "Sarabara, near Sangla top, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.6639515,
+   "lon": 74.3093729,
+   "name": "Sangla Kas Nala, Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "stream",
+   "query": "Sangla",
+   "precision": "village"
+  },
+  "orig": [
+   33.73,
+   74.22
+  ],
+  "moved_km": 11.1,
+  "cands": [
+   "Sarabara",
+   "Sangla",
+   "Poonch"
+  ]
+ },
+ "Majalta forest belt, Udhampur|Udhampur": {
+  "hit": {
+   "lat": 32.7225008,
+   "lon": 75.1751392,
+   "name": "Majalta, Samba-Udhampur Highway, Battal, Udhampur, Udhampur district, Jammu and Kashmir, 182127, India",
+   "type": "amenity",
+   "query": "Majalta",
+   "precision": "exact"
+  },
+  "orig": [
+   32.9,
+   75.2
+  ],
+  "moved_km": 19.9,
+  "cands": [
+   "Majalta",
+   "Udhampur"
+  ]
+ },
+ "Hari village, Surankote, Poonch (natural-cave hideout)|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.66,
+   74.17
+  ],
+  "moved_km": 8.8,
+  "cands": [
+   "Hari",
+   "Surankote",
+   "Poonch",
+   "natural-cave hideout"
+  ]
+ },
+ "Darra Barachara village, Thanamandi area, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.5388331,
+   "lon": 74.3683355,
+   "name": "Thanamandi, Rajouri, Jammu and Kashmir, 185212, India",
+   "type": "town",
+   "query": "Thanamandi",
+   "precision": "town"
+  },
+  "orig": [
+   33.35,
+   74.29
+  ],
+  "moved_km": 22.2,
+  "cands": [
+   "Darra Barachara",
+   "Thanamandi",
+   "Rajouri"
+  ]
+ },
+ "Dhar road area, Samba|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.6,
+   75.1
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Dhar",
+   "Samba"
+  ]
+ },
+ "Marha area, near Behram Gala, Poonch (exact village not named in source)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.75,
+   74.1
+  ],
+  "moved_km": 1.9,
+  "cands": [
+   "Marha",
+   "Behram Gala",
+   "Poonch",
+   "exact not named source"
+  ]
+ },
+ "Khanetar Top area, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7021355,
+   "lon": 74.1340255,
+   "name": "khanetar top or charoon top, Haveli tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "peak",
+   "query": "Khanetar",
+   "precision": "village"
+  },
+  "orig": [
+   33.7,
+   74.13
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Khanetar",
+   "Poonch"
+  ]
+ },
+ "Rajbagh area (Jhathana and Ujh river belt), Kathua|Kathua": {
+  "hit": {
+   "lat": 32.3309349,
+   "lon": 75.3916873,
+   "name": "Ujh River, Nagri Parole, Kathua, Kathua district, Jammu and Kashmir, India",
+   "type": "river",
+   "query": "Ujh river",
+   "precision": "village"
+  },
+  "orig": [
+   32.74,
+   75.4
+  ],
+  "moved_km": 45.5,
+  "cands": [
+   "Rajbagh",
+   "Jhathana",
+   "Ujh river",
+   "Kathua"
+  ]
+ },
+ "Juthalba area, Rajbagh (Jakhol area sighting)|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.74,
+   75.4
+  ],
+  "moved_km": 23.6,
+  "cands": [
+   "Juthalba",
+   "Rajbagh",
+   "Jakhol sighting"
+  ]
+ },
+ "Chamber village / Azamabad, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Chamber",
+   "Azamabad",
+   "Poonch"
+  ]
+ },
+ "Keshwan forest, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3045644,
+   "lon": 75.6807375,
+   "name": "Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Keshwan",
+   "precision": "village"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 8.3,
+  "cands": [
+   "Keshwan",
+   "Kishtwar"
+  ]
+ },
+ "Gandoh area, Doda|Doda": {
+  "hit": {
+   "lat": 33.0242451,
+   "lon": 75.991841,
+   "name": "Gandoh, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Gandoh",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.06,
+   75.62
+  ],
+  "moved_km": 34.9,
+  "cands": [
+   "Gandoh",
+   "Doda"
+  ]
+ },
+ "Chhatru forest belt (Kalaban area), Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3996873,
+   "lon": 75.6441597,
+   "name": "Chhatru Nalla, Chatru, Chhatroo, Kishtwar, Jammu and Kashmir, India",
+   "type": "river",
+   "query": "Chhatru",
+   "precision": "village"
+  },
+  "orig": [
+   33.31,
+   75.8
+  ],
+  "moved_km": 17.6,
+  "cands": [
+   "Chhatru",
+   "Kalaban",
+   "Kishtwar"
+  ]
+ },
+ "Forest hideout under Thathri police station limits, Doda|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.0,
+   75.55
+  ],
+  "moved_km": 19.8,
+  "cands": [
+   "hideout under Thathri limits",
+   "Doda"
+  ]
+ },
+ "Dichhar area, Chatroo belt, Operation Trashi-I|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.2,
+   75.7
+  ],
+  "moved_km": null,
+  "cands": [
+   "Dichhar",
+   "Chatroo",
+   "Operation Trashi-I"
+  ]
+ },
+ "Katasoo and Donadi, Thathri|Doda": {
+  "hit": {
+   "lat": 33.1075399,
+   "lon": 75.7743091,
+   "name": "Thathri, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Thathri",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.1,
+   75.7
+  ],
+  "moved_km": 7.0,
+  "cands": [
+   "Katasoo",
+   "Donadi",
+   "Thathri"
+  ]
+ },
+ "LoC, Sunderbani sector|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   74.6
+  ],
+  "moved_km": 37.1,
+  "cands": [
+   "LoC",
+   "Sunderbani"
+  ]
+ },
+ "Gani forest and Salani Kasblari village, Mendhar|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "village"
+  },
+  "orig": [
+   33.45,
+   74.23
+  ],
+  "moved_km": 19.1,
+  "cands": [
+   "Gani",
+   "Salani Kasblari",
+   "Mendhar"
+  ]
+ },
+ "Turkandi area, LoC, Rajouri sector|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.62
+  ],
+  "moved_km": 28.5,
+  "cands": [
+   "Turkandi",
+   "LoC",
+   "Rajouri"
+  ]
+ },
+ "Forward villages, Ramgarh sector, near International Border|Samba": {
+  "hit": {
+   "lat": 32.5079199,
+   "lon": 74.9642264,
+   "name": "Ramgarh, Samba, Samba district, Jammu and Kashmir, 181141, India",
+   "type": "town",
+   "query": "Ramgarh",
+   "precision": "town"
+  },
+  "orig": [
+   32.58,
+   75.13
+  ],
+  "moved_km": 17.5,
+  "cands": [
+   "Forward",
+   "Ramgarh",
+   "International Border"
+  ]
+ },
+ "Nallah leading toward forest, Jammu district (village not named in reports)|Jammu": {
+  "hit": null,
+  "orig": [
+   32.73,
+   74.87
+  ],
+  "moved_km": null,
+  "cands": [
+   "leading toward",
+   "not named reports"
+  ]
+ },
+ "Poonch district forest (specific village not reported)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Poonch",
+   "specific not reported"
+  ]
+ },
+ "Upper reaches of Billawar, Kathua (hideout location as reported)|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.9,
+   75.6
+  ],
+  "moved_km": 58.6,
+  "cands": [
+   "reaches Billawar",
+   "Kathua",
+   "hideout location as reported"
+  ]
+ },
+ "Sawjian forest, Sawjian sector, Mandi (Poonch)|Poonch": {
+  "hit": {
+   "lat": 33.7967958,
+   "lon": 74.2554197,
+   "name": "Mandi, Mandi tehsil, Poonch, Jammu and Kashmir, 185102, India",
+   "type": "village",
+   "query": "Mandi",
+   "precision": "village"
+  },
+  "orig": [
+   33.67,
+   74.2
+  ],
+  "moved_km": 15.0,
+  "cands": [
+   "Sawjian",
+   "Mandi",
+   "Poonch"
+  ]
+ },
+ "Surankote area, Poonch (hideout location as reported)|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.52,
+   74.31
+  ],
+  "moved_km": 14.0,
+  "cands": [
+   "Surankote",
+   "Poonch",
+   "hideout location as reported"
+  ]
+ },
+ "Draba area, Poonch (joint RR, SOG and CRPF operation)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7,
+   74.1
+  ],
+  "moved_km": 7.5,
+  "cands": [
+   "Draba",
+   "Poonch",
+   "joint RR",
+   "SOG"
+  ]
+ },
+ "Talot village, Udhampur (cordon by police and CRPF)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.93,
+   75.13
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Talot",
+   "Udhampur",
+   "cordon by police",
+   "CRPF"
+  ]
+ },
+ "Sadini forests, Reasi (search operation)|Reasi": {
+  "hit": {
+   "lat": 33.0791771,
+   "lon": 74.8362947,
+   "name": "Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "town",
+   "query": "Reasi",
+   "precision": "town"
+  },
+  "orig": [
+   33.08,
+   74.84
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Sadini",
+   "Reasi",
+   "search operation"
+  ]
+ },
+ "Billawar forests, near Udhampur-Kathua border|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.9,
+   75.6
+  ],
+  "moved_km": 31.7,
+  "cands": [
+   "Billawar",
+   "Udhampur-Kathua border"
+  ]
+ },
+ "Kishtwar encounter site (village not named in reports)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 0.1,
+  "cands": [
+   "Kishtwar encounter site",
+   "not named reports"
+  ]
+ },
+ "Kasblari, Mendhar (hideout bust; six suspected IEDs recovered)|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "village"
+  },
+  "orig": [
+   33.45,
+   74.23
+  ],
+  "moved_km": 19.1,
+  "cands": [
+   "Kasblari",
+   "Mendhar",
+   "hideout bust",
+   "six suspected IEDs recovered"
+  ]
+ },
+ "Kiyar village, Dachhan (Dharna Marwah belt), forest area|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.32,
+   75.73
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Kiyar",
+   "Dachhan",
+   "Dharna Marwah"
+  ]
+ },
+ "Farmland near BOP Lalfamkima, Samba (about 800 m from IB)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Farmland",
+   "BOP Lalfamkima",
+   "Samba",
+   "about m from IB"
+  ]
+ },
+ "Check Faqeera border outpost area, Samba|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.6,
+   75.13
+  ],
+  "moved_km": 4.4,
+  "cands": [
+   "Check Faqeera border outpost",
+   "Samba"
+  ]
+ },
+ "Gaghwal sector, Samba (Sadde Check area for tunnel)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.57,
+   75.14
+  ],
+  "moved_km": 2.4,
+  "cands": [
+   "Gaghwal",
+   "Samba",
+   "Sadde Check for tunnel"
+  ]
+ },
+ "Dhangri village|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.37,
+   74.31
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Dhangri"
+  ]
+ },
+ "Bhatta Durian (Bhata Dhurian)|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.52,
+   74.18
+  ],
+  "moved_km": 10.1,
+  "cands": [
+   "Bhatta Durian",
+   "Bhata Dhurian"
+  ]
+ },
+ "Kandi forest|Rajouri": {
+  "hit": {
+   "lat": 33.3857117,
+   "lon": 74.5102429,
+   "name": "Kandi, Nandan, Budhal, Rajouri, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Kandi",
+   "precision": "village"
+  },
+  "orig": [
+   33.37,
+   74.25
+  ],
+  "moved_km": 24.2,
+  "cands": [
+   "Kandi"
+  ]
+ },
+ "Bajimaal (Bazi Mal) forests, Dharmsal belt|Rajouri": {
+  "hit": {
+   "lat": 33.2135214,
+   "lon": 74.4233258,
+   "name": "Kalakote, Rajouri, Jammu and Kashmir, 185202, India",
+   "type": "town",
+   "query": "Kalakote",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.27,
+   74.42
+  ],
+  "moved_km": 6.3,
+  "cands": [
+   "Bajimaal",
+   "Bazi Mal",
+   "Dharmsal"
+  ]
+ },
+ "Chamrer forest, near Dera Ki Gali|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.66,
+   74.12
+  ],
+  "moved_km": 13.3,
+  "cands": [
+   "Chamrer",
+   "Dera Ki Gali"
+  ]
+ },
+ "Bhata Dhurian forest, near Dera Ki Gali|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.52,
+   74.18
+  ],
+  "moved_km": 10.1,
+  "cands": [
+   "Bhata Dhurian",
+   "Dera Ki Gali"
+  ]
+ },
+ "Dera Ki Gali (Bafliaz area)|Poonch": {
+  "hit": {
+   "lat": 33.6108695,
+   "lon": 74.3564561,
+   "name": "Bufliaz, Surankote tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Bafliaz",
+   "precision": "village"
+  },
+  "orig": [
+   33.62,
+   74.17
+  ],
+  "moved_km": 17.3,
+  "cands": [
+   "Dera Ki Gali",
+   "Bafliaz"
+  ]
+ },
+ "Sanai village|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.65,
+   74.08
+  ],
+  "moved_km": 16.9,
+  "cands": [
+   "Sanai"
+  ]
+ },
+ "Thanamandi belt forest|Rajouri": {
+  "hit": {
+   "lat": 33.5388331,
+   "lon": 74.3683355,
+   "name": "Thanamandi, Rajouri, Jammu and Kashmir, 185212, India",
+   "type": "town",
+   "query": "Thanamandi",
+   "precision": "town"
+  },
+  "orig": [
+   33.43,
+   74.32
+  ],
+  "moved_km": 12.9,
+  "cands": [
+   "Thanamandi"
+  ]
+ },
+ "Nowshera sector, LoC|Rajouri": {
+  "hit": {
+   "lat": 33.1575063,
+   "lon": 74.2403875,
+   "name": "Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 185151, India",
+   "type": "town",
+   "query": "Nowshera",
+   "precision": "town"
+  },
+  "orig": [
+   33.18,
+   74.6
+  ],
+  "moved_km": 33.6,
+  "cands": [
+   "Nowshera",
+   "LoC"
+  ]
+ },
+ "Phal village forest, near LoC|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.36,
+   74.58
+  ],
+  "moved_km": 35.5,
+  "cands": [
+   "Phal",
+   "LoC"
+  ]
+ },
+ "Nar Khas forest, Mendhar|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "village"
+  },
+  "orig": [
+   33.4167,
+   74.2333
+  ],
+  "moved_km": 22.6,
+  "cands": [
+   "Nar Khas",
+   "Mendhar"
+  ]
+ },
+ "Pargal army camp, Darhal|Rajouri": {
+  "hit": {
+   "lat": 33.4665149,
+   "lon": 74.4272142,
+   "name": "Darhal, Rajouri, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Darhal",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.43,
+   74.48
+  ],
+  "moved_km": 6.4,
+  "cands": [
+   "Pargal",
+   "Darhal"
+  ]
+ },
+ "Shahsitar, near Surankote (IAF convoy ambush)|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.64,
+   74.37
+  ],
+  "moved_km": 10.0,
+  "cands": [
+   "Shahsitar",
+   "Surankote",
+   "IAF convoy ambush"
+  ]
+ },
+ "Narla village, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.37,
+   74.31
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Narla",
+   "Rajouri"
+  ]
+ },
+ "Gunda Khawas village, Budhal area|Rajouri": {
+  "hit": {
+   "lat": 33.345739,
+   "lon": 74.5468081,
+   "name": "Budhal, Rajouri, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Budhal",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.32,
+   74.47
+  ],
+  "moved_km": 7.7,
+  "cands": [
+   "Gunda Khawas",
+   "Budhal"
+  ]
+ },
+ "Behrote, Budhal area|Rajouri": {
+  "hit": {
+   "lat": 33.345739,
+   "lon": 74.5468081,
+   "name": "Budhal, Rajouri, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Budhal",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.32,
+   74.47
+  ],
+  "moved_km": 7.7,
+  "cands": [
+   "Behrote",
+   "Budhal"
+  ]
+ },
+ "Balakote sector LoC (Hamirpur area)|Poonch": {
+  "hit": null,
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": null,
+  "cands": [
+   "Balakote LoC",
+   "Hamirpur"
+  ]
+ },
+ "Krishna Ghati forest (Dhara Dhullian / Kawariyan area, sources differ)|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.55,
+   74.25
+  ],
+  "moved_km": 11.8,
+  "cands": [
+   "Krishna Ghati",
+   "Dhara Dhullian",
+   "Kawariyan",
+   "sources differ"
+  ]
+ },
+ "Gunda (Gundha) village, Khawas tehsil|Rajouri": {
+  "hit": {
+   "lat": 33.259701,
+   "lon": 74.5880699,
+   "name": "Gunda, Kalakote, Rajouri, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Gunda",
+   "precision": "village"
+  },
+  "orig": [
+   33.32,
+   74.47
+  ],
+  "moved_km": 12.9,
+  "cands": [
+   "Gunda",
+   "Gundha",
+   "Khawas"
+  ]
+ },
+ "LoC infiltration point, Rajouri sector (Nowshera/Laam area per Daily Excelsior)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.22,
+   74.9
+  ],
+  "moved_km": 57.3,
+  "cands": [
+   "LoC infiltration point",
+   "Rajouri",
+   "Nowshera",
+   "Laam per Daily Excelsior"
+  ]
+ },
+ "Manyal Gali, Thanamandi forest belt|Rajouri": {
+  "hit": {
+   "lat": 33.5388331,
+   "lon": 74.3683355,
+   "name": "Thanamandi, Rajouri, Jammu and Kashmir, 185212, India",
+   "type": "town",
+   "query": "Thanamandi",
+   "precision": "town"
+  },
+  "orig": [
+   33.43,
+   74.45
+  ],
+  "moved_km": 14.3,
+  "cands": [
+   "Manyal Gali",
+   "Thanamandi"
+  ]
+ },
+ "LoC infiltration point, Poonch sector (Operation Shivshakti)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "LoC infiltration point",
+   "Poonch",
+   "Operation Shivshakti"
+  ]
+ },
+ "LoC, Nowshera sector|Rajouri": {
+  "hit": {
+   "lat": 33.1575063,
+   "lon": 74.2403875,
+   "name": "Nowshera, Nowshehra Tehsil, Rajouri, Jammu and Kashmir, 185151, India",
+   "type": "town",
+   "query": "Nowshera",
+   "precision": "town"
+  },
+  "orig": [
+   33.22,
+   74.9
+  ],
+  "moved_km": 61.8,
+  "cands": [
+   "LoC",
+   "Nowshera"
+  ]
+ },
+ "Poonch town (cross-border shelling)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Poonch",
+   "cross-border shelling"
+  ]
+ },
+ "Gambhir Mughlan forest, Rajouri (Operation Sheruwali)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.4,
+   74.3
+  ],
+  "moved_km": 2.8,
+  "cands": [
+   "Gambhir Mughlan",
+   "Rajouri",
+   "Operation Sheruwali"
+  ]
+ },
+ "Krishna Ghati forward area, LoC|Poonch": {
+  "hit": {
+   "lat": 33.6051122,
+   "lon": 74.141407,
+   "name": "Mendhar, Mendhar Tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Mendhar",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.55,
+   74.25
+  ],
+  "moved_km": 11.8,
+  "cands": [
+   "Krishna Ghati forward",
+   "LoC"
+  ]
+ },
+ "Kot Charwal (Chalwalkote), Rajouri district|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.31
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Kot Charwal",
+   "Chalwalkote",
+   "Rajouri"
+  ]
+ },
+ "Teli Katha (Tialli Katha) village, near Surankote|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.64,
+   74.37
+  ],
+  "moved_km": 10.0,
+  "cands": [
+   "Teli Katha",
+   "Tialli Katha",
+   "Surankote"
+  ]
+ },
+ "Hill Kaka, Surankote area (Operation Sarp Vinash)|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.64,
+   74.37
+  ],
+  "moved_km": 10.0,
+  "cands": [
+   "Hill Kaka",
+   "Surankote",
+   "Operation Sarp Vinash"
+  ]
+ },
+ "Prankote and Dakikote villages (then Udhampur district, now Reasi)|Reasi": {
+  "hit": {
+   "lat": 33.0912325,
+   "lon": 74.8759611,
+   "name": "Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "railway",
+   "query": "Udhampur",
+   "precision": "village"
+  },
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": 4.1,
+  "cands": [
+   "Prankote",
+   "Dakikote",
+   "Udhampur",
+   "Reasi"
+  ]
+ },
+ "Pathria, Mahore area|Reasi": {
+  "hit": {
+   "lat": 33.3129927,
+   "lon": 74.8570418,
+   "name": "Mahore, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "village",
+   "query": "Mahore",
+   "precision": "village"
+  },
+  "orig": [
+   33.1333,
+   75.0333
+  ],
+  "moved_km": 25.8,
+  "cands": [
+   "Pathria",
+   "Mahore"
+  ]
+ },
+ "Kalwa forest area|Reasi": {
+  "hit": {
+   "lat": 33.301686,
+   "lon": 74.9029291,
+   "name": "Kalwa, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "hamlet",
+   "query": "Kalwa",
+   "precision": "village"
+  },
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": 25.1,
+  "cands": [
+   "Kalwa"
+  ]
+ },
+ "Kakriyal area, near a house in cordon-and-search zone (Jhajjar Kotli forest belt)|Reasi": {
+  "hit": {
+   "lat": 32.9924858,
+   "lon": 74.9318127,
+   "name": "Katra, Reasi, Reasi district, Jammu and Kashmir, 182301, India",
+   "type": "town",
+   "query": "Katra",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.03,
+   74.95
+  ],
+  "moved_km": 4.5,
+  "cands": [
+   "Kakriyal",
+   "a house cordon-and-search zone",
+   "Jhajjar Kotli"
+  ]
+ },
+ "Gali Sohab, Tuli, Chassana|Reasi": {
+  "hit": {
+   "lat": 33.3522276,
+   "lon": 74.6975577,
+   "name": "Tuli, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 185233, India",
+   "type": "hamlet",
+   "query": "Tuli",
+   "precision": "village"
+  },
+  "orig": [
+   33.1,
+   74.9
+  ],
+  "moved_km": 33.8,
+  "cands": [
+   "Gali Sohab",
+   "Tuli",
+   "Chassana"
+  ]
+ },
+ "Teryath village, Poni area, on Shiv Khori-Katra road|Reasi": {
+  "hit": {
+   "lat": 33.1942884,
+   "lon": 74.5261909,
+   "name": "Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and Kashmir, India",
+   "type": "primary",
+   "query": "Teryath",
+   "precision": "village"
+  },
+  "orig": [
+   33.1,
+   74.85
+  ],
+  "moved_km": 31.9,
+  "cands": [
+   "Teryath",
+   "Poni",
+   "Shiv Khori-Katra"
+  ]
+ },
+ "Shikari area, Chassana|Reasi": {
+  "hit": {
+   "lat": 33.3154314,
+   "lon": 74.8045993,
+   "name": "Shikari, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, 182315, India",
+   "type": "hamlet",
+   "query": "Shikari",
+   "precision": "village"
+  },
+  "orig": [
+   33.1,
+   74.9
+  ],
+  "moved_km": 25.5,
+  "cands": [
+   "Shikari",
+   "Chassana"
+  ]
+ },
+ "Lancha, Gool tehsil|Ramban": {
+  "hit": null,
+  "orig": [
+   33.265,
+   74.97
+  ],
+  "moved_km": null,
+  "cands": [
+   "Lancha",
+   "Gool"
+  ]
+ },
+ "Sani Top, Arnas area|Reasi": {
+  "hit": {
+   "lat": 33.1829545,
+   "lon": 74.8204951,
+   "name": "SubCentre, Arnas, Kanthan 2 Chaladh, Kanthan, Reasi, Reasi district, Jammu and Kashmir, 182313, India",
+   "type": "healthcare",
+   "query": "Arnas",
+   "precision": "village"
+  },
+  "orig": [
+   33.18,
+   74.82
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Sani",
+   "Arnas"
+  ]
+ },
+ "Batote town|Ramban": {
+  "hit": {
+   "lat": 33.1227262,
+   "lon": 75.3210211,
+   "name": "Batote, Ramban, Ramban district, Jammu and Kashmir, 182143, India",
+   "type": "town",
+   "query": "Batote",
+   "precision": "town"
+  },
+  "orig": [
+   33.118,
+   75.335
+  ],
+  "moved_km": 1.4,
+  "cands": [
+   "Batote"
+  ]
+ },
+ "Tukson (Tuksan) Dhok village|Reasi": {
+  "hit": {
+   "lat": 33.3845471,
+   "lon": 74.9075317,
+   "name": "Tuksan, Gool-Gulabgarh, Reasi district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Tuksan",
+   "precision": "village"
+  },
+  "orig": [
+   33.15,
+   74.74
+  ],
+  "moved_km": 30.4,
+  "cands": [
+   "Tukson",
+   "Tuksan",
+   "Dhok"
+  ]
+ },
+ "Sarthal area, Kishtwar-Jammu road (bus hijacked and passengers killed)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar-Jammu",
+   "precision": "town"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 0.1,
+  "cands": [
+   "Sarthal",
+   "Kishtwar-Jammu",
+   "bus hijacked",
+   "passengers killed"
+  ]
+ },
+ "Main Jammu bus stand entrance (car bomb parked at entrance)|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7266,
+   74.857
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "Main Jammu bus stand entrance",
+   "car bomb parked at entrance"
+  ]
+ },
+ "Prankote and Dakikote villages, Udhampur (now Reasi district)|Reasi": {
+  "hit": {
+   "lat": 33.0912325,
+   "lon": 74.8759611,
+   "name": "Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "railway",
+   "query": "Udhampur",
+   "precision": "village"
+  },
+  "orig": [
+   33.0,
+   74.9
+  ],
+  "moved_km": 10.4,
+  "cands": [
+   "Prankote",
+   "Dakikote",
+   "Udhampur",
+   "Reasi"
+  ]
+ },
+ "Thakrai and Sarwan villages, Doda (two attacks)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.12,
+   75.6
+  ],
+  "moved_km": 7.1,
+  "cands": [
+   "Thakrai",
+   "Sarwan",
+   "Doda",
+   "two attacks"
+  ]
+ },
+ "Lihota, Doda (militant attack repulsed by VDC resistance)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.05,
+   75.55
+  ],
+  "moved_km": 14.3,
+  "cands": [
+   "Lihota",
+   "Doda",
+   "militant attack repulsed by VDC resistance"
+  ]
+ },
+ "Rajouri district (village not named in source)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.31
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Rajouri",
+   "not named source"
+  ]
+ },
+ "Surankote town, Poonch district|Poonch": {
+  "hit": {
+   "lat": 33.6397843,
+   "lon": 74.2617936,
+   "name": "Surankote, Surankote tehsil, Poonch, Jammu and Kashmir, 185121, India",
+   "type": "town",
+   "query": "Surankote",
+   "precision": "town"
+  },
+  "orig": [
+   33.72,
+   74.28
+  ],
+  "moved_km": 9.1,
+  "cands": [
+   "Surankote",
+   "Poonch"
+  ]
+ },
+ "Rajouri district, ongoing encounter (exact village not reported in retrieved source)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.378,
+   74.31
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Rajouri",
+   "ongoing encounter",
+   "exact not reported retrieved source"
+  ]
+ },
+ "Balakote, Poonch LoC border fence|Poonch": {
+  "hit": null,
+  "orig": [
+   33.8,
+   74.25
+  ],
+  "moved_km": null,
+  "cands": [
+   "Balakote",
+   "Poonch LoC border fence"
+  ]
+ },
+ "Kathua district (gunfight, exact village not reported in snippet)|Kathua": {
+  "hit": {
+   "lat": 32.3765524,
+   "lon": 75.5243044,
+   "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+   "type": "city",
+   "query": "Kathua",
+   "precision": "town"
+  },
+  "orig": [
+   32.37,
+   75.52
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Kathua",
+   "gunfight",
+   "exact not reported snippet"
+  ]
+ },
+ "Sezan forest, Doda (attackers later reported in Ghadi Bhagwah forest bordering Kishtwar)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.2,
+   75.6
+  ],
+  "moved_km": 3.9,
+  "cands": [
+   "Sezan",
+   "Doda",
+   "attackers later reported Ghadi Bhagwah bordering Kishtwar"
+  ]
+ },
+ "Modergam village, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.38,
+   74.31
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Modergam",
+   "Rajouri"
+  ]
+ },
+ "Frisal Chinnigam area, Rajouri|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.36,
+   74.33
+  ],
+  "moved_km": 2.5,
+  "cands": [
+   "Frisal Chinnigam",
+   "Rajouri"
+  ]
+ },
+ "Jaddan Bata village, Kastigarh (fire on temporary security camp in a government school)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.15,
+   75.55
+  ],
+  "moved_km": 3.5,
+  "cands": [
+   "Jaddan Bata",
+   "Kastigarh",
+   "fire temporary security a government school"
+  ]
+ },
+ "Poonch district operation (exact village not reported in snippet)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Poonch operation",
+   "exact not reported snippet"
+  ]
+ },
+ "Battal sector, Poonch|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7,
+   74.15
+  ],
+  "moved_km": 9.0,
+  "cands": [
+   "Battal",
+   "Poonch"
+  ]
+ },
+ "Khoara border post, Samba (IB fence)|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "town"
+  },
+  "orig": [
+   32.6,
+   74.95
+  ],
+  "moved_km": 16.2,
+  "cands": [
+   "Khoara border",
+   "Samba",
+   "IB fence"
+  ]
+ },
+ "Battal sector, Akhnoor (LoC)|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.88,
+   74.75
+  ],
+  "moved_km": 2.8,
+  "cands": [
+   "Battal",
+   "Akhnoor",
+   "LoC"
+  ]
+ },
+ "Nownatta and Naagseni Peyaas forest areas, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.31,
+   75.77
+  ],
+  "moved_km": 0.1,
+  "cands": [
+   "Nownatta",
+   "Naagseni Peyaas",
+   "Kishtwar"
+  ]
+ },
+ "LoC, Poonch sector (infiltration point)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.77,
+   74.09
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "LoC",
+   "Poonch",
+   "infiltration point"
+  ]
+ },
+ "Poonch city (cross-border Pakistani shelling)|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7711,
+   74.0943
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Poonch",
+   "cross-border Pakistani shelling"
+  ]
+ },
+ "Rajouri town (shells on industrial area and on the district development commissioner's official residence)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.378,
+   74.31
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Rajouri",
+   "shells industrial",
+   "development commissioner's official residence"
+  ]
+ },
+ "Garang forest, Loran|Poonch": {
+  "hit": {
+   "lat": 33.7726818,
+   "lon": 74.2930269,
+   "name": "Garang, Tami, Mandi tehsil, Poonch, Jammu and Kashmir, 185102, India",
+   "type": "hamlet",
+   "query": "Garang",
+   "precision": "village"
+  },
+  "orig": [
+   33.75,
+   74.1
+  ],
+  "moved_km": 18.0,
+  "cands": [
+   "Garang",
+   "Loran"
+  ]
+ },
+ "Ranbir Singh Pura border area|Jammu": {
+  "hit": {
+   "lat": 32.6069839,
+   "lon": 74.7338563,
+   "name": "R S Pura, Ranbir Singh Pora, Jammu district, Jammu and Kashmir, 181102, India",
+   "type": "town",
+   "query": "R.S. Pura",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.97,
+   74.77
+  ],
+  "moved_km": 40.5,
+  "cands": [
+   "Ranbir Singh Pura border"
+  ]
+ },
+ "Kahog forest, Billawar (Kamadh Nallah area)|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.9,
+   75.6
+  ],
+  "moved_km": 31.7,
+  "cands": [
+   "Kahog",
+   "Billawar",
+   "Kamadh"
+  ]
+ },
+ "Sohan area, Udhampur|Udhampur": {
+  "hit": {
+   "lat": 32.7083755,
+   "lon": 75.470609,
+   "name": "Sohan, Majalta, Udhampur district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Sohan",
+   "precision": "village"
+  },
+  "orig": [
+   32.93,
+   75.14
+  ],
+  "moved_km": 39.5,
+  "cands": [
+   "Sohan",
+   "Udhampur"
+  ]
+ },
+ "Samba border belt, near international border|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Samba border",
+   "international border"
+  ]
+ },
+ "Najote forest, Billawar|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.9,
+   75.6
+  ],
+  "moved_km": 31.7,
+  "cands": [
+   "Najote",
+   "Billawar"
+  ]
+ },
+ "Kamaad Nallah and Kalaban forests, Billawar|Kathua": {
+  "hit": {
+   "lat": 32.6148156,
+   "lon": 75.6032967,
+   "name": "Billawar, Kathua district, Jammu and Kashmir, 184204, India",
+   "type": "town",
+   "query": "Billawar",
+   "precision": "town"
+  },
+  "orig": [
+   32.9,
+   75.6
+  ],
+  "moved_km": 31.7,
+  "cands": [
+   "Kamaad",
+   "Kalaban",
+   "Billawar"
+  ]
+ },
+ "Singhpora, Chatroo belt (12,000 ft)|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.3,
+   75.8
+  ],
+  "moved_km": null,
+  "cands": [
+   "Singhpora",
+   "Chatroo"
+  ]
+ },
+ "LoC, Rajouri sector|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.37,
+   74.3
+  ],
+  "moved_km": 1.5,
+  "cands": [
+   "LoC",
+   "Rajouri"
+  ]
+ },
+ "Kharah forward area, Akhnoor sector|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.87,
+   74.74
+  ],
+  "moved_km": 3.6,
+  "cands": [
+   "Kharah forward",
+   "Akhnoor"
+  ]
+ },
+ "Samba border area, international border|Samba": {
+  "hit": {
+   "lat": 32.5622412,
+   "lon": 75.1165585,
+   "name": "Samba, Samba district, Jammu and Kashmir, 184121, India",
+   "type": "town",
+   "query": "Samba",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.56,
+   75.12
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Samba border",
+   "international border"
+  ]
+ },
+ "Mali Dana Top, Chatroo|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.31,
+   75.78
+  ],
+  "moved_km": null,
+  "cands": [
+   "Mali Dana",
+   "Chatroo"
+  ]
+ },
+ "Janseer-Kandiwar, Chatroo|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.32,
+   75.75
+  ],
+  "moved_km": null,
+  "cands": [
+   "Janseer-Kandiwar",
+   "Chatroo"
+  ]
+ },
+ "Dolgam area, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.28,
+   75.8
+  ],
+  "moved_km": 4.4,
+  "cands": [
+   "Dolgam",
+   "Kishtwar"
+  ]
+ },
+ "Barshalla (Barshal), then Doda district|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": null,
+  "cands": [
+   "Barshalla",
+   "Barshal",
+   "Doda"
+  ]
+ },
+ "Atholi village|Doda": {
+  "hit": null,
+  "orig": [
+   33.1464,
+   75.5472
+  ],
+  "moved_km": null,
+  "cands": [
+   "Atholi"
+  ]
+ },
+ "Cheerji (Cherji), then Doda district|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": null,
+  "cands": [
+   "Cheerji",
+   "Cherji",
+   "Doda"
+  ]
+ },
+ "Tagood, Doda|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.1464,
+   75.5472
+  ],
+  "moved_km": 3.9,
+  "cands": [
+   "Tagood",
+   "Doda"
+  ]
+ },
+ "Shrotidhar / Ladder (Ludar hamlet, Paddar)|Kishtwar": {
+  "hit": {
+   "lat": 33.2682251,
+   "lon": 76.1701666,
+   "name": "Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India",
+   "type": "tourism",
+   "query": "Paddar",
+   "precision": "village"
+  },
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": 37.4,
+  "cands": [
+   "Shrotidhar",
+   "Ladder",
+   "Ludar",
+   "Paddar"
+  ]
+ },
+ "Chattergalla checkpost, Bhaderwah-Pathankot road|Doda": {
+  "hit": {
+   "lat": 32.9783699,
+   "lon": 75.7185638,
+   "name": "Bhaderwah, Doda, Jammu and Kashmir, 182222, India",
+   "type": "town",
+   "query": "Bhaderwah",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.9833,
+   75.7167
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Chattergalla checkpost",
+   "Bhaderwah-Pathankot"
+  ]
+ },
+ "Bajaad and Sinoo, Gandoh|Doda": {
+  "hit": {
+   "lat": 33.0242451,
+   "lon": 75.991841,
+   "name": "Gandoh, Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Gandoh",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.9833,
+   75.7167
+  ],
+  "moved_km": 26.1,
+  "cands": [
+   "Bajaad",
+   "Sinoo",
+   "Gandoh"
+  ]
+ },
+ "Akar / Assar forest near Patnitop (Op Assar), on Udhampur-Doda border|Doda": {
+  "hit": {
+   "lat": 33.1084172,
+   "lon": 75.3771911,
+   "name": "Akar, Doda, Jammu and Kashmir, India",
+   "type": "isolated_dwelling",
+   "query": "Akar",
+   "precision": "exact"
+  },
+  "orig": [
+   33.073,
+   75.336
+  ],
+  "moved_km": 5.5,
+  "cands": [
+   "Akar",
+   "Assar",
+   "Patnitop",
+   "Op Assar"
+  ]
+ },
+ "Chatroo|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": null,
+  "cands": [
+   "Chatroo"
+  ]
+ },
+ "Ohli Kuntwara upper reaches (Kuntwara forests)|Kishtwar": {
+  "hit": null,
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": null,
+  "cands": [
+   "Ohli Kuntwara reaches",
+   "Kuntwara"
+  ]
+ },
+ "Keshwan forests, Kishtwar|Kishtwar": {
+  "hit": {
+   "lat": 33.3045644,
+   "lon": 75.6807375,
+   "name": "Keshwan, Samsar, Kishtwar, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Keshwan",
+   "precision": "village"
+  },
+  "orig": [
+   33.3136,
+   75.7716
+  ],
+  "moved_km": 8.5,
+  "cands": [
+   "Keshwan",
+   "Kishtwar"
+  ]
+ },
+ "Seoj Dhar forest, Dudu-Basantgarh border (Udhampur-Doda)|Udhampur": {
+  "hit": {
+   "lat": 32.8926346,
+   "lon": 75.5485051,
+   "name": "Seoj Dhar to Duddu, Agar, Dudu, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "road",
+   "query": "Seoj Dhar",
+   "precision": "village"
+  },
+  "orig": [
+   32.9165,
+   75.1412
+  ],
+  "moved_km": 38.1,
+  "cands": [
+   "Seoj Dhar",
+   "Dudu-Basantgarh border",
+   "Udhampur-Doda"
+  ]
+ },
+ "Narsoo nallah, Jammu-Srinagar highway (BSF convoy)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.93,
+   75.16
+  ],
+  "moved_km": 2.7,
+  "cands": [
+   "Narsoo",
+   "Jammu-Srinagar",
+   "BSF convoy"
+  ]
+ },
+ "Chochru Gala heights, Basantgarh|Udhampur": {
+  "hit": {
+   "lat": 32.7677823,
+   "lon": 75.5988503,
+   "name": "Chochru gala, Khaned, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "mountain_pass",
+   "query": "Chochru Gala",
+   "precision": "village"
+  },
+  "orig": [
+   32.87,
+   75.29
+  ],
+  "moved_km": 31.0,
+  "cands": [
+   "Chochru Gala",
+   "Basantgarh"
+  ]
+ },
+ "Chill village, Dudu-Basantgarh area (also reported as Cheel, Ramnagar)|Udhampur": {
+  "hit": {
+   "lat": 32.8448856,
+   "lon": 75.150971,
+   "name": "Ramnagar (J&K), Samba-Udhampur Highway, Udhampur, Udhampur district, Jammu and Kashmir, 182124, India",
+   "type": "railway",
+   "query": "Ramnagar",
+   "precision": "village"
+  },
+  "orig": [
+   32.95,
+   75.2
+  ],
+  "moved_km": 12.6,
+  "cands": [
+   "Chill",
+   "Dudu-Basantgarh",
+   "also reported as Cheel",
+   "Ramnagar"
+  ]
+ },
+ "Khandara Top, Basantgarh area (near Kathua-Udhampur border)|Udhampur": {
+  "hit": {
+   "lat": 32.8105476,
+   "lon": 75.5514632,
+   "name": "Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Basantgarh",
+   "precision": "village"
+  },
+  "orig": [
+   32.87,
+   75.28
+  ],
+  "moved_km": 26.2,
+  "cands": [
+   "Khandara",
+   "Basantgarh",
+   "Kathua-Udhampur border"
+  ]
+ },
+ "Jopher village, Ramnagar (Marta forest area followed)|Udhampur": {
+  "hit": {
+   "lat": 32.8448856,
+   "lon": 75.150971,
+   "name": "Ramnagar (J&K), Samba-Udhampur Highway, Udhampur, Udhampur district, Jammu and Kashmir, 182124, India",
+   "type": "railway",
+   "query": "Ramnagar",
+   "precision": "village"
+  },
+  "orig": [
+   32.92,
+   75.21
+  ],
+  "moved_km": 10.0,
+  "cands": [
+   "Jopher",
+   "Ramnagar",
+   "Marta followed"
+  ]
+ },
+ "Dudu-Basantgarh forest area|Udhampur": {
+  "hit": {
+   "lat": 32.8758708,
+   "lon": 75.517843,
+   "name": "Dudu Valley Glamping Resort, Dudu, Seoj Dhar to Duddu, Agar, Dudu, Udhampur, Udhampur district, Jammu and Kashmir, 18212",
+   "type": "tourism",
+   "query": "Dudu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.88,
+   75.25
+  ],
+  "moved_km": 25.0,
+  "cands": [
+   "Dudu-Basantgarh"
+  ]
+ },
+ "Bihali forest near Kuru nallah, Basantgarh|Udhampur": {
+  "hit": {
+   "lat": 32.8105476,
+   "lon": 75.5514632,
+   "name": "Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Basantgarh",
+   "precision": "village"
+  },
+  "orig": [
+   32.85,
+   75.27
+  ],
+  "moved_km": 26.7,
+  "cands": [
+   "Bihali",
+   "Kuru",
+   "Basantgarh"
+  ]
+ },
+ "Kanji, Seoj Dhar forest (Dudu-Basantgarh/Doda border)|Udhampur": {
+  "hit": {
+   "lat": 32.9064942,
+   "lon": 75.6301232,
+   "name": "Kanji, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "isolated_dwelling",
+   "query": "Kanji",
+   "precision": "exact"
+  },
+  "orig": [
+   32.96,
+   75.4
+  ],
+  "moved_km": 22.3,
+  "cands": [
+   "Kanji",
+   "Seoj Dhar",
+   "Dudu-Basantgarh",
+   "Doda border"
+  ]
+ },
+ "Soan village, Majalta|Udhampur": {
+  "hit": {
+   "lat": 32.7225008,
+   "lon": 75.1751392,
+   "name": "Majalta, Samba-Udhampur Highway, Battal, Udhampur, Udhampur district, Jammu and Kashmir, 182127, India",
+   "type": "amenity",
+   "query": "Majalta",
+   "precision": "exact"
+  },
+  "orig": [
+   32.84,
+   75.1
+  ],
+  "moved_km": 14.8,
+  "cands": [
+   "Soan",
+   "Majalta"
+  ]
+ },
+ "Cave in forest, Basantgarh/Ramnagar/Majalta belt (location disputed in reports)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Cave",
+   "precision": "town"
+  },
+  "orig": [
+   32.88,
+   75.24
+  ],
+  "moved_km": 11.0,
+  "cands": [
+   "Cave",
+   "Basantgarh",
+   "Ramnagar",
+   "Majalta"
+  ]
+ },
+ "Sohan/Brattal forests, Majalta (Khubban forest also reported)|Udhampur": {
+  "hit": {
+   "lat": 32.7083755,
+   "lon": 75.470609,
+   "name": "Sohan, Majalta, Udhampur district, Jammu and Kashmir, India",
+   "type": "hamlet",
+   "query": "Sohan",
+   "precision": "village"
+  },
+  "orig": [
+   32.83,
+   75.11
+  ],
+  "moved_km": 36.3,
+  "cands": [
+   "Sohan",
+   "Brattal",
+   "Majalta",
+   "Khubban also reported"
+  ]
+ },
+ "Teryath village, bus route from Shiv Khori to Katra|Reasi": {
+  "hit": {
+   "lat": 33.1942884,
+   "lon": 74.5261909,
+   "name": "Moghla-Teryath road, sangheri, Kalakote, Rajouri, Jammu and Kashmir, India",
+   "type": "primary",
+   "query": "Teryath",
+   "precision": "village"
+  },
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": 31.1,
+  "cands": [
+   "Teryath",
+   "bus route from Shiv Khori to Katra"
+  ]
+ },
+ "Dangri village|Rajouri": {
+  "hit": null,
+  "orig": [
+   33.378,
+   74.31
+  ],
+  "moved_km": null,
+  "cands": [
+   "Dangri"
+  ]
+ },
+ "Sunjuwan Military Station (36th Brigade HQ)|Jammu": {
+  "hit": null,
+  "orig": [
+   32.701389,
+   74.922
+  ],
+  "moved_km": null,
+  "cands": [
+   "Sunjuwan Military Station",
+   "th Brigade HQ"
+  ]
+ },
+ "166 Field Regiment unit, Nagrota army base|Jammu": {
+  "hit": null,
+  "orig": [
+   32.81667,
+   74.91667
+  ],
+  "moved_km": null,
+  "cands": [
+   "Field Regiment unit",
+   "Nagrota army base"
+  ]
+ },
+ "Udhampur town, BSF convoy attack|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "town"
+  },
+  "orig": [
+   32.9229,
+   75.1388
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Udhampur",
+   "BSF convoy attack"
+  ]
+ },
+ "Thawa village (Kulhand area)|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5458
+  ],
+  "moved_km": null,
+  "cands": [
+   "Thawa",
+   "Kulhand"
+  ]
+ },
+ "Lalon Galla village (Basantgarh area)|Udhampur": {
+  "hit": {
+   "lat": 32.8105476,
+   "lon": 75.5514632,
+   "name": "Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Basantgarh",
+   "precision": "village"
+  },
+  "orig": [
+   32.97,
+   75.42
+  ],
+  "moved_km": 21.6,
+  "cands": [
+   "Lalon Galla",
+   "Basantgarh"
+  ]
+ },
+ "Kaluchak (HRTC bus and Army family quarters)|Jammu": {
+  "hit": {
+   "lat": 32.6655618,
+   "lon": 74.8814151,
+   "name": "Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu district, Jammu and Kashmir, 180010, India",
+   "type": "amenity",
+   "query": "Kaluchak",
+   "precision": "exact"
+  },
+  "orig": [
+   32.66,
+   74.88
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Kaluchak",
+   "HRTC bus",
+   "Army family quarters"
+  ]
+ },
+ "Raghunath Temple, Jammu city|Jammu": {
+  "hit": {
+   "lat": 32.7317607,
+   "lon": 74.8584316,
+   "name": "Raghunath Temple Station, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "railway",
+   "query": "Raghunath Temple",
+   "precision": "village"
+  },
+  "orig": [
+   32.7272,
+   74.8602
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Raghunath Temple"
+  ]
+ },
+ "Atholi village, Paddar valley (then Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.3147491,
+   "lon": 76.3885479,
+   "name": "Atholi (Paddar), Kishtwar, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Atholi",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.3167,
+   75.7667
+  ],
+  "moved_km": 57.8,
+  "cands": [
+   "Atholi",
+   "Paddar valley",
+   "Doda"
+  ]
+ },
+ "Cheerji village, Paddar valley (then Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.2682251,
+   "lon": 76.1701666,
+   "name": "Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India",
+   "type": "tourism",
+   "query": "Paddar valley",
+   "precision": "village"
+  },
+  "orig": [
+   33.3167,
+   75.7667
+  ],
+  "moved_km": 37.9,
+  "cands": [
+   "Cheerji",
+   "Paddar valley",
+   "Doda"
+  ]
+ },
+ "Tagood village, Paddar valley (then Doda district)|Kishtwar": {
+  "hit": {
+   "lat": 33.2682251,
+   "lon": 76.1701666,
+   "name": "Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India",
+   "type": "tourism",
+   "query": "Paddar valley",
+   "precision": "village"
+  },
+  "orig": [
+   33.3167,
+   75.7667
+  ],
+  "moved_km": 37.9,
+  "cands": [
+   "Tagood",
+   "Paddar valley",
+   "Doda"
+  ]
+ },
+ "Shrotidhar village (Ladder village shepherds), Paddar valley|Kishtwar": {
+  "hit": {
+   "lat": 33.2682251,
+   "lon": 76.1701666,
+   "name": "Paddar, 2, Kishtwar- Killar Road, Mat, Gulabgarh, Atholi (Paddar), Kishtwar, Jammu and Kashmir, India",
+   "type": "tourism",
+   "query": "Paddar valley",
+   "precision": "village"
+  },
+  "orig": [
+   33.3167,
+   75.7667
+  ],
+  "moved_km": 37.9,
+  "cands": [
+   "Shrotidhar",
+   "Ladder shepherds",
+   "Paddar valley"
+  ]
+ },
+ "Prankote and Dakikote villages (then Udhampur district)|Reasi": {
+  "hit": {
+   "lat": 33.0912325,
+   "lon": 74.8759611,
+   "name": "Reasi Road, Chenani to Panjar, Kaohwal, Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "railway",
+   "query": "Udhampur",
+   "precision": "village"
+  },
+  "orig": [
+   33.1,
+   74.8
+  ],
+  "moved_km": 7.1,
+  "cands": [
+   "Prankote",
+   "Dakikote",
+   "Udhampur"
+  ]
+ },
+ "Chapnari village|Doda": {
+  "hit": null,
+  "orig": [
+   33.1,
+   75.55
+  ],
+  "moved_km": null,
+  "cands": [
+   "Chapnari"
+  ]
+ },
+ "Sarthal meadow near Kishtwar town (bus hijacking)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.27,
+   75.8
+  ],
+  "moved_km": 5.4,
+  "cands": [
+   "Sarthal meadow",
+   "Kishtwar",
+   "bus hijacking"
+  ]
+ },
+ "Betar Nala, Poonch sector|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7712,
+   74.094
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Betar Nala",
+   "Poonch"
+  ]
+ },
+ "Sunderbani sector|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.3426,
+   74.6474
+  ],
+  "moved_km": 36.0,
+  "cands": [
+   "Sunderbani"
+  ]
+ },
+ "Sunderbani|Rajouri": {
+  "hit": {
+   "lat": 33.0531518,
+   "lon": 74.4736426,
+   "name": "Sunderbani, Rajouri, Jammu and Kashmir, 185153, India",
+   "type": "county",
+   "query": "Sunderbani",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.3426,
+   74.6474
+  ],
+  "moved_km": 36.0,
+  "cands": [
+   "Sunderbani"
+  ]
+ },
+ "Jhajjar-Kotli forest|Reasi": {
+  "hit": null,
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": null,
+  "cands": [
+   "Jhajjar-Kotli"
+  ]
+ },
+ "Akhnoor sector|Jammu": {
+  "hit": {
+   "lat": 32.9019451,
+   "lon": 74.7347398,
+   "name": "Akhnoor, Jammu district, Jammu and Kashmir, 181201, India",
+   "type": "town",
+   "query": "Akhnoor",
+   "precision": "town"
+  },
+  "orig": [
+   32.8736,
+   74.7483
+  ],
+  "moved_km": 3.4,
+  "cands": [
+   "Akhnoor"
+  ]
+ },
+ "Tantna village|Doda": {
+  "hit": {
+   "lat": 33.2024943,
+   "lon": 75.6223941,
+   "name": "Tantna, Doda, Jammu and Kashmir, 182202, India",
+   "type": "hamlet",
+   "query": "Tantna",
+   "precision": "village"
+  },
+  "orig": [
+   33.2,
+   75.5
+  ],
+  "moved_km": 11.4,
+  "cands": [
+   "Tantna"
+  ]
+ },
+ "Hilkaka (Hill Kaka), Pir Panjal range, Poonch-Surankote area|Poonch": {
+  "hit": {
+   "lat": 33.807216,
+   "lon": 74.4377743,
+   "name": "Pir Panjal Range, Mandi tehsil, Poonch, Jammu and Kashmir, India",
+   "type": "locality",
+   "query": "Pir Panjal",
+   "precision": "village"
+  },
+  "orig": [
+   33.64,
+   74.39
+  ],
+  "moved_km": 19.1,
+  "cands": [
+   "Hilkaka",
+   "Hill Kaka",
+   "Pir Panjal",
+   "Poonch-Surankote"
+  ]
+ },
+ "Kishtwar (bus interception)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.3137,
+   75.7747
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Kishtwar",
+   "bus interception"
+  ]
+ },
+ "Kishtwar (series of four massacres)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.3137,
+   75.7747
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Kishtwar",
+   "series four massacres"
+  ]
+ },
+ "Qasim Nagar, Jammu|Jammu": {
+  "hit": {
+   "lat": 32.7237757,
+   "lon": 74.864288,
+   "name": "Qasim Nagar Road, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "primary",
+   "query": "Qasim Nagar",
+   "precision": "village"
+  },
+  "orig": [
+   32.718,
+   74.866
+  ],
+  "moved_km": 0.7,
+  "cands": [
+   "Qasim Nagar"
+  ]
+ },
+ "Doda (remote areas)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.1462,
+   75.557
+  ],
+  "moved_km": 3.6,
+  "cands": [
+   "Doda",
+   "remote"
+  ]
+ },
+ "Police station attack (location disputed: Jammu vs Udhampur)|Udhampur": {
+  "hit": {
+   "lat": 32.9219726,
+   "lon": 75.1331482,
+   "name": "Udhampur, Udhampur district, Jammu and Kashmir, 182101, India",
+   "type": "city",
+   "query": "Udhampur",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.9257,
+   75.1412
+  ],
+  "moved_km": 0.9,
+  "cands": [
+   "attack",
+   "location disputed Jammu vs Udhampur"
+  ]
+ },
+ "Nagrota Army base|Jammu": {
+  "hit": {
+   "lat": 32.7908465,
+   "lon": 74.9047599,
+   "name": "Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+   "type": "suburb",
+   "query": "Nagrota",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.7167,
+   74.9
+  ],
+  "moved_km": 8.3,
+  "cands": [
+   "Nagrota Army base"
+  ]
+ },
+ "Sunjuwan Army camp|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6667,
+   74.9167
+  ],
+  "moved_km": 8.0,
+  "cands": [
+   "Sunjuwan"
+  ]
+ },
+ "Jammu bus stand|Jammu": {
+  "hit": {
+   "lat": 32.7296473,
+   "lon": 74.8594142,
+   "name": "General Bus Stand Jammu, Jammu Flyover, Prem Nagar, Jammu, Jammu district, Jammu and Kashmir, 180016, India",
+   "type": "amenity",
+   "query": "Jammu bus stand",
+   "precision": "exact"
+  },
+  "orig": [
+   32.725,
+   74.865
+  ],
+  "moved_km": 0.7,
+  "cands": [
+   "Jammu bus stand"
+  ]
+ },
+ "Doda (encounter)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.1462,
+   75.557
+  ],
+  "moved_km": 3.6,
+  "cands": [
+   "Doda",
+   "encounter"
+  ]
+ },
+ "Jammu Airport technical area|Jammu": {
+  "hit": {
+   "lat": 32.7185614,
+   "lon": 74.8580917,
+   "name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+   "type": "city",
+   "query": "Jammu",
+   "precision": "tehsil"
+  },
+  "orig": [
+   32.6891,
+   74.8374
+  ],
+  "moved_km": 3.8,
+  "cands": [
+   "Jammu Airport technical"
+  ]
+ },
+ "Rajouri (series of attacks)|Rajouri": {
+  "hit": {
+   "lat": 33.3772495,
+   "lon": 74.3132332,
+   "name": "Rajouri, Rajauri, Rajouri, Jammu and Kashmir, 185131, India",
+   "type": "town",
+   "query": "Rajouri",
+   "precision": "town"
+  },
+  "orig": [
+   33.376,
+   74.31
+  ],
+  "moved_km": 0.3,
+  "cands": [
+   "Rajouri",
+   "series attacks"
+  ]
+ },
+ "Reasi district (pilgrim bus ambush)|Reasi": {
+  "hit": {
+   "lat": 33.0791771,
+   "lon": 74.8362947,
+   "name": "Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "town",
+   "query": "Reasi",
+   "precision": "town"
+  },
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Reasi",
+   "pilgrim bus ambush"
+  ]
+ },
+ "Basantgarh area, Udhampur|Udhampur": {
+  "hit": {
+   "lat": 32.8105476,
+   "lon": 75.5514632,
+   "name": "Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Basantgarh",
+   "precision": "village"
+  },
+  "orig": [
+   32.9,
+   75.3
+  ],
+  "moved_km": 25.5,
+  "cands": [
+   "Basantgarh",
+   "Udhampur"
+  ]
+ },
+ "Poonch town and vicinity|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7706,
+   74.094
+  ],
+  "moved_km": 0.4,
+  "cands": [
+   "Poonch",
+   "vicinity"
+  ]
+ },
+ "Rajouri, Poonch and Jammu districts (combined figure)|Jammu": {
+  "hit": {
+   "lat": 32.7374128,
+   "lon": 74.8257319,
+   "name": "Institute of Music and Fine Arts, Poonch House, Talab Tillo, Talab Tillo Rd, Jammu, Jammu district, Jammu and Kashmir, 1",
+   "type": "building",
+   "query": "Poonch",
+   "precision": "exact"
+  },
+  "orig": [
+   33.0,
+   74.5
+  ],
+  "moved_km": 42.2,
+  "cands": [
+   "Rajouri",
+   "Poonch",
+   "Jammu districts",
+   "combined figure"
+  ]
+ },
+ "Sarthal area near Kishtwar town|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.3134,
+   75.7997
+  ],
+  "moved_km": 2.8,
+  "cands": [
+   "Sarthal",
+   "Kishtwar"
+  ]
+ },
+ "Prankote and Dakikote villages (Udhampur district at time, now Reasi)|Reasi": {
+  "hit": {
+   "lat": 33.0791771,
+   "lon": 74.8362947,
+   "name": "Reasi, Reasi district, Jammu and Kashmir, 182311, India",
+   "type": "town",
+   "query": "Reasi",
+   "precision": "town"
+  },
+  "orig": [
+   33.0833,
+   74.8333
+  ],
+  "moved_km": 0.5,
+  "cands": [
+   "Prankote",
+   "Dakikote",
+   "Udhampur at time",
+   "Reasi"
+  ]
+ },
+ "Karada village|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": null,
+  "cands": [
+   "Karada"
+  ]
+ },
+ "Doda town (specific place not given)|Doda": {
+  "hit": {
+   "lat": 33.1774307,
+   "lon": 75.5675228,
+   "name": "Doda, Jammu and Kashmir, India",
+   "type": "county",
+   "query": "Doda",
+   "precision": "tehsil"
+  },
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": 4.0,
+  "cands": [
+   "Doda",
+   "specific place not given"
+  ]
+ },
+ "Chalwalkote (Kot Charwal)|Rajouri": {
+  "hit": null,
+  "orig": [
+   33.378,
+   74.312
+  ],
+  "moved_km": null,
+  "cands": [
+   "Chalwalkote",
+   "Kot Charwal"
+  ]
+ },
+ "Kishtwar (multiple incidents, May-Aug 2001)|Kishtwar": {
+  "hit": {
+   "lat": 33.3107908,
+   "lon": 75.7694213,
+   "name": "Kishtwar, Jammu and Kashmir, 182204, India",
+   "type": "town",
+   "query": "Kishtwar",
+   "precision": "town"
+  },
+  "orig": [
+   33.3134,
+   75.7997
+  ],
+  "moved_km": 2.8,
+  "cands": [
+   "Kishtwar",
+   "multiple incidents",
+   "May-Aug"
+  ]
+ },
+ "Ladder village|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": null,
+  "cands": [
+   "Ladder"
+  ]
+ },
+ "Kaluchak (Army family quarters and bus)|Jammu": {
+  "hit": {
+   "lat": 32.6655618,
+   "lon": 74.8814151,
+   "name": "Army Public School Kaluchak, NH44, Narwal, Jammu, Jammu district, Jammu and Kashmir, 180010, India",
+   "type": "amenity",
+   "query": "Kaluchak",
+   "precision": "exact"
+  },
+  "orig": [
+   32.66,
+   74.88
+  ],
+  "moved_km": 0.6,
+  "cands": [
+   "Kaluchak",
+   "Army family quarters",
+   "bus"
+  ]
+ },
+ "Thawa village, Kulhand area|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": null,
+  "cands": [
+   "Thawa",
+   "Kulhand"
+  ]
+ },
+ "Thawa village|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": null,
+  "cands": [
+   "Thawa"
+  ]
+ },
+ "Lalon Galla village, Basantgarh area|Udhampur": {
+  "hit": {
+   "lat": 32.8105476,
+   "lon": 75.5514632,
+   "name": "Basantgarh, Ramnagar, Udhampur district, Jammu and Kashmir, India",
+   "type": "village",
+   "query": "Basantgarh",
+   "precision": "village"
+  },
+  "orig": [
+   32.9,
+   75.4
+  ],
+  "moved_km": 17.3,
+  "cands": [
+   "Lalon Galla",
+   "Basantgarh"
+  ]
+ },
+ "Not specified (Army cordon of hideout)|Doda": {
+  "hit": null,
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": null,
+  "cands": [
+   "Not specified",
+   "Army cordon hideout"
+  ]
+ },
+ "Dhari Gote Urarbagi, Desa forest belt (~55 km from Doda town)|Doda": {
+  "hit": {
+   "lat": 33.2624865,
+   "lon": 75.458005,
+   "name": "Lidar Nala, Panjan, Doda, Jammu and Kashmir, India",
+   "type": "river",
+   "query": "Desa",
+   "precision": "village"
+  },
+  "orig": [
+   33.1456,
+   75.5469
+  ],
+  "moved_km": 15.4,
+  "cands": [
+   "Dhari Gote Urarbagi",
+   "Desa",
+   "km from Doda"
+  ]
+ },
+ "Poonch town and LoC border areas|Poonch": {
+  "hit": {
+   "lat": 33.7670004,
+   "lon": 74.0957143,
+   "name": "Poonch, Haveli tehsil, Poonch, Jammu and Kashmir, 185101, India",
+   "type": "town",
+   "query": "Poonch",
+   "precision": "town"
+  },
+  "orig": [
+   33.7738,
+   74.0942
+  ],
+  "moved_km": 0.8,
+  "cands": [
+   "Poonch",
+   "LoC border"
+  ]
+ }
+}
